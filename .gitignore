@@ -5,5 +5,7 @@ dist
 .vite-inspect
 .remote-assets
 components.d.ts
-literature.txt
-lesetexte/
+
+# Lokale Quellen (TOPSIM-Berichte, Vorlesungsfolien, Altmaterial) – nicht committen
+quellen/
+*.pdf

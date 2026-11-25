@@ -2,12 +2,12 @@
 
 ## Scope
 
-This repository is a reusable Slidev theme/layout base for study module presentations.
+Slidev deck for the TOPSIM supervisory board meeting of Unternehmen 1. Read `AGENTS.md` first.
 
 ## Priority workflow
 
 1. Read `README.md`.
-2. Read `docs/AI_AGENT_GUIDE.md`.
+2. Read `AGENTS.md`, `docs/GLIEDERUNG.md` and `docs/KENNZAHLEN.md`.
 3. Read `docs/COMPONENT_API.md`.
 4. Edit `slides.md` for content generation tasks.
 

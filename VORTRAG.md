@@ -1,38 +1,32 @@
-# Vortrag: Gewinn als Unternehmensziel? (Gruppe 1)
+# Vortrag: Aufsichtsratssitzung Unternehmen 1 (Stand Periode 3)
 
-Quelle: Rappaport, A. (1999): *Shareholder Value*, 2. Aufl., Stuttgart, S. 15–24.
-Ziel: ca. 5 Minuten, 2 Inhaltsfolien; Anhang nur für Rückfragen.
+20 Minuten · Ausführliche Sprechernotizen stehen in `slides.md` (Presenter-Modus) · Zahlenbasis: `docs/KENNZAHLEN.md`.
 
-## Folie 2 – Unzulänglichkeiten & Beliebtheit (~2 Min.)
+## Aufteilung und Zeitplan
 
-**Klick 1:** linke Spalte vollständig einblenden und erläutern. **Klick 2:** rechte Spalte vollständig einblenden. Beide Spalten erscheinen nur mit einer kurzen Überblendung.
+| Person | Folien | Thema | Zeit |
+| --- | --- | --- | --- |
+| 1 | Titel, Agenda, 1–3 | Ziele, Produktentwicklung, Europa | ca. 5 Min. |
+| 2 | 4–5 | Nordamerika: Eintritt P2, Anpassung P3 | ca. 3 Min. |
+| 3 | 6–8 | Südamerika, Versorgung, regionale Bilanz | ca. 5 Min. |
+| 4 | 9–11 | Konzernergebnis, Zusammenfassung, Ausblick | ca. 5 Min. |
 
-- Leitfrage nach Rappaport: Misst der Gewinn die Veränderung des ökonomischen Unternehmenswerts? Antwort: nein.
-- **Bewertungswahlrechte:** LIFO/FIFO, lineare oder degressive Abschreibung, Goodwill-Behandlung. Der Gewinn ändert sich, der Cashflow nicht, also auch nicht der Wert. Beispiel IBM/Lotus: Mehr als die Hälfte von 3,2 Mrd. $ wurde sofort als F&E abgeschrieben.
-- **Investitionen fehlen:** Wachstum bindet Kapital in Forderungen, Vorräten und Anlagen. Diese Investitionen sind kein Aufwand und mindern den Gewinn deshalb nicht.
-- **Zeitwert des Geldes:** Ein Dollar heute ist mehr wert als ein Dollar morgen. Der Gewinn wird nicht abgezinst.
-- **Risiko:** Der Gewinn enthält weder das Geschäfts- noch das Finanzierungsrisiko und auch keine Kapitalkosten.
-- **Warum trotzdem beliebt?** Der Gewinn ist einfach, liegt für jede Periode vor und ist gesetzlich normiert und geprüft (HGB/IFRS). Analysten und Presse berichten über EPS und KGV. Außerdem ist er die Grundlage für Ausschüttung, Steuern und Boni.
+Zuordnung Person 1–4 zu Namen: noch offen.
 
-## Folie 3 – Gewinn ≠ Shareholder Value (~3 Min.)
+## Roter Faden
 
-Der Inhaltsbereich ist zunächst leer. **Klick 1: Gamma heute → Klick 2: Szenario A → Klick 3: Szenario B**. Mit der normalen Slidev-Steuerung fortschalten (Pfeiltaste rechts oder Leertaste); Pfeiltaste links geht zurück. Die gestrichelten Markierungen in den Balken zeigen den Status quo. Gewinn und Shareholder Value haben unterschiedliche, jeweils feststehende Skalen.
+1. **Ziele:** Unternehmenswert steigern durch profitables Wachstum, ohne die Finanzierung zu überdehnen.
+2. **Strategien:** Starkes Produkt und Premiumposition in Europa, dazu zwei Auslandsmärkte mit wenig Kapital. Nordamerika erschließen wir mit eigenem Vertrieb, Südamerika über einen Partner. Beliefert wird alles aus dem Werk Deutschland.
+3. **Ergebnisse:** Überschuss 24,37 Mio. € statt geplanter 17,00 Mio. €, Umsatzrendite auf Platz 1 der Branche, Aktienkurs auf Platz 2. Nordamerika liegt noch im Minus (Projekte).
+4. **Zusammenfassung:** Die Expansion schafft Absatz und baute das Lager ab. Nordamerika und der Europa-Absatz bleiben Baustellen.
+5. **Ausblick:** Europa absichern, Südamerika verstetigen, Kriterien für ein Werk in Nordamerika festlegen.
 
-- **Gamma Inc.:** Das Unternehmen hat kein Fremdkapital, 40 % Steuern, Vollausschüttung und Eigenkapitalkosten von 12 %. Der Wert ergibt sich als Cashflow / 0,12.
-  - Status quo: 18 / 0,12 = **150 Mio.**
-  - A: 15 Mio. Investition, Umsatz +10 %, Gewinn 19,8 (**+10 %**). Wert = 165 − 15 = **150**, also unverändert. Die Grenzrendite beträgt 1,8 / 15 = 12 % und entspricht genau den Kapitalkosten.
-  - B: 30 Mio. Investition, Umsatz +20 %, Gewinn 20,4 (**+13,3 %**). Wert = 170 − 30 = **140**, also **−10 Mio.** Die Grenzrendite beträgt 2,4 / 30 = 8 % und liegt unter den Kapitalkosten.
-  - Fazit: Bei Gewinnmaximierung würde man B wählen, bei Wertmaximierung A oder den Status quo. Die beiden Ziele führen also zu **unterschiedlichen Entscheidungen**.
-- **Kernaussage:** Wert entsteht nur, wenn neue Investitionen mehr verdienen als die Kapitalkosten.
+## Mögliche Fragen des Aufsichtsrats
 
-**Zusätzliche Belege für Rückfragen (Anhang B):**
-
-- **Gewinn ≠ Cashflow (Tab. 2-1):** Einem Reingewinn von 500.000 $ steht nur ein Cashflow von 40.000 $ gegenüber, weil Working Capital aufgebaut und investiert wurde.
-- **Empirie S&P 500 (Tab. 2-2):** 1994 stieg der EPS um 39,9 %, die Aktionärsrendite betrug nur 1,3 %. 1991 sank der EPS um 25,2 %, die Rendite lag trotzdem bei 30,6 %. Ein systematischer Zusammenhang ist nicht erkennbar.
-
-## Mögliche Rückfragen
-
-- *Ist der Shareholder Value nicht auch manipulierbar?* Ja, über die Annahmen zu Cashflow-Prognosen und Kapitalkosten. Er basiert aber auf Zahlungsströmen und nicht auf Bilanzierungswahlrechten.
-- *Warum weicht die Umsatzrendite in B ab?* Rappaport nennt 10 %. Das ist die Rendite auf den **Zusatzumsatz** (4 / 40). Auf den Gesamtumsatz bezogen ergibt sich 34 / 240 ≈ 14 %.
-- *Wie verhält es sich mit ROI und ROE?* Beide sind ebenfalls buchhalterische Größen und haben dieselben Schwächen (Rappaport behandelt sie im selben Kapitel).
-- *Kann der Kurs trotz Gewinnwachstum fallen?* Ja, wenn das Ergebnis unter den Markterwartungen liegt. Kurse bilden Erwartungen über künftigen Wert ab.
+- *Warum ist Nordamerika defizitär?* Projekte über 12,5 Mio. € für Image, Marktwissen und Marktbarrieren. Ohne sie läge das Regionsergebnis bei rund +2,65 Mio. €. Strukturell bleibt der Index mit 21 gegenüber 98 bei U2 jedoch schwach, vor allem bei Werbung (5 vs. 11 Mio. €) und Vertriebspersonal (25 vs. 130).
+- *Warum kein Werk im Ausland?* Bei rund 95.000 Stück in Nordamerika wäre ein Werk (USA: 390.000 Stück Kapazität, 98,5 Mio. € Investition, 13,5 Mio. € Fixkosten je Periode) kaum ausgelastet. Die Kasse liegt bei 37,92 Mio. €. Der Transport aus Europa kostet 17 €/Stück.
+- *Warum ist der Europa-Absatz gesunken?* Das Marktvolumen sinkt leicht (1.283 → 1.258 Mio. €), der Restmarkt hat technisch auf Ø 4/4 aufgeholt, und U2 drängt mit 5/4 in den Markt. Gleichzeitig wurde Ware in die Auslandsmärkte umverteilt.
+- *Warum lag der Überschuss so deutlich über Plan?* Absatz in Nord- und Südamerika weit über Plan (94.871 statt 75.000 bzw. 104.374 statt 80.000 Stück). Dazu kam der vollständige Lagerabbau ohne Abwertung und der Verzicht auf Forschungs-Upgrades in P3.
+- *Wie nachhaltig ist das Ergebnis?* Der Lagerabbau (87.379 Stück) war ein Einmaleffekt. Ab P4 muss der gesamte Absatz aus laufender Produktion kommen, und das Werk Deutschland ist bereits zu 91 % ausgelastet.
+- *Was passiert, wenn die Kooperation in Südamerika ausläuft?* Kooperationen laufen zwei Perioden. Vertrieb ist in Südamerika das wichtigste Kaufkriterium. Ein eigener Vertrieb kostet 3,0 Mio. € Eröffnung und 2,2 Mio. € Fixkosten je Periode.
+- *Wie ist die Finanzlage?* Kein Überziehungskredit, nur 50 Mio. € langfristiger Kredit. EK-Quote 69,4 %, Rating A (Zinsen −0,25 Pp.), Free Cashflow 32,93 Mio. €, EVA 15,66 Mio. €.

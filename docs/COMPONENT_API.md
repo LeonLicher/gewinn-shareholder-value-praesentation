@@ -13,7 +13,7 @@ Use these existing layouts and components before considering new design primitiv
 
 ### `team`
 - Uses `presentationInfo.authors` without changing the frontmatter schema.
-- Shows names and initials in blue cards: three on top, two centered below.
+- Shows names and initials in blue cards, centered and wrapping for any number of authors.
 
 ### `chapter-intro`
 - Expects per-slide `chapter` in frontmatter.
@@ -37,13 +37,18 @@ Use these existing layouts and components before considering new design primitiv
 
 ## Components
 
-### `GammaComparison`
-- Animierter Vergleich von Gamma Inc.: zunächst leer → Klick 1: Status quo → Klick 2: Szenario A → Klick 3: Szenario B.
-- Keine Props; Zahlen und Quellenbezug nach Rappaport (1999), S. 21–23.
-- Mit `<GammaComparison v-click="1" />` und `clicks: 3` im Folien-Frontmatter verwenden; nutzt den Slidev-Klickzustand und die normale Präsentationssteuerung einschließlich Presenter-Synchronisation. Keine eigenen Navigationselemente.
-- Blendet die Fußnote vor dem ersten Klick ebenfalls aus und reserviert den Platz für einen unveränderten Aufbau beim Einblenden.
-- Animiert Kennzahlen und Balken; markiert den Status quo auf getrennt beschrifteten Skalen.
-- Berücksichtigt `prefers-reduced-motion`; animiert nur in Präsentationsansichten.
+### `BarChart`
+- Horizontal bar chart with a zero line; negative values extend left in orange.
+- Props: `items: Array<{ label, value, sub?, highlight? }>` (required), `title?`, `unit?`, `decimals?` (default 2), `signed?` (prefix `+`), `max?` (domain upper bound), `labelWidth?` (default `7.5rem`).
+- When any item has `highlight`, all other bars are greyed out. Values are formatted `de-DE`.
+
+### `KpiTile`
+- Headline number tile. Props: `label`, `value` (preformatted string), `unit?`, `note?` (HTML allowed), `tone?: 'default' | 'positive' | 'negative'` (negative = orange accent).
+- Use 3–4 tiles in `<div class="grid grid-cols-4 gap-3">`.
+
+### `SupplyFlow`
+- SVG flow diagram: one source box → several target boxes, link width proportional to `volume`.
+- Props: `source: { title, lines: string[] }` (last line rendered bold as total), `targets: Array<{ title, value, note?, link, linkSub?, volume }>`, `crossLinks?: Array<{ from, to, label }>` (vertical arrow between target indices).
 
 ### `BulletedList`
 - Props: `title?: string`

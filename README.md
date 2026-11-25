@@ -1,26 +1,27 @@
-# Gewinn als Unternehmensziel? – Shareholder Value
+# Aufsichtsratssitzung Unternehmen 1 – TOPSIM Mastering Global Expansion
 
-Slidev-Präsentation zur Aufgabe **„Finanzwirtschaftliche Zielsetzungen: Shareholder Value – Am Rechnungswesen orientierte Zielsetzungen“ (Gruppe 1)**, Prof. Dr. Juliane Wolf, FH Münster.
+Slidev-Präsentation für die Aufsichtsratssitzung von **Unternehmen 1** im Planspiel TOPSIM *Mastering Global Expansion*
+(Unternehmensführung, Prof. Dr. Martin Schreiber, FH Münster, WiSe 2026/27).
 
-## Aufgabenstellung
-
-1. Unzulänglichkeiten der **Gewinngröße als Unternehmensziel** erklären und Gründe für ihre Beliebtheit finden.
-2. Erklären, warum Gewinn und Shareholder Value als Ziele nicht (immer) zu identischen Entscheidungen führen.
-3. Überlegungen mit Beispielen untermauern – übersichtlich auf **1–2 Folien**.
-
-Literatur: Rappaport, Alfred (1999): *Shareholder Value*, 2. Aufl., Stuttgart, S. 15–24.
+- **Termin:** 01.12.2026, 20 Minuten
+- **Stand:** Periode 3
+- **Gruppe:** Mathis Arends, Leon Licher, Daniel Fischer, Matteo Krandick
 
 ## Aufbau
 
-| Folie | Inhalt |
-| --- | --- |
-| 1 | Titel |
-| 2 | Unzulänglichkeiten des Gewinns & Gründe für seine Beliebtheit |
-| 3 | Gewinn ≠ Shareholder Value: Beispiel Gamma Inc., Gewinn vs. Cashflow, Empirie |
-| 4 | Abschluss / Fragen |
-| Anhang | Detailrechnung Gamma Inc., Tabellen 2-1/2-2, Literatur |
+| Folie | Kapitel | Inhalt |
+| --- | --- | --- |
+| – | | Titel, Vorstellung, Agenda |
+| 1 | Ziele | Zielsystem und Messgrößen P0 → P3 |
+| 2–7 | Strategien | Produktentwicklung, Europa, Nordamerika (Eintritt P2, Anpassung P3), Südamerika (Partner P3), Versorgung |
+| 8–9 | Ergebnisse | Regionale Bilanz, Konzernergebnis mit Aktienkursvergleich |
+| 10 | Zusammenfassung | Was gut lief, wo wir nachsteuern |
+| 11 | Ausblick | Europa absichern, Südamerika verstetigen, Werk in Nordamerika? |
+| Anhang | | Branchenvergleich, wertorientierte Kennzahlen, Quellen |
 
-Sprechernotizen stehen in den Folien (Presenter-Modus) und in `VORTRAG.md`.
+Gliederung und Aufteilung: `docs/GLIEDERUNG.md` · Zahlen: `docs/KENNZAHLEN.md` · Aufgabe: `docs/AUFGABE.md` · Sprechertext: `VORTRAG.md`.
+
+Die TOPSIM-Berichte liegen lokal in `quellen/` (nicht im Git).
 
 ## Nutzung
 

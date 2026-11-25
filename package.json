@@ -1,7 +1,7 @@
 {
-  "name": "slidev-theme-booky",
+  "name": "aufsichtsrat-u1",
   "version": "0.1.0",
-  "description": "Reusable Slidev theme/layout foundation extracted from the Booky presentation",
+  "description": "Aufsichtsratssitzung Unternehmen 1 – TOPSIM Mastering Global Expansion (WiSe 2026/27)",
   "type": "module",
   "private": false,
   "scripts": {

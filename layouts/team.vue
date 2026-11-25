@@ -27,25 +27,22 @@ const initials = name =>
 
 <style scoped>
 .team-grid {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 2rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem 2.5rem;
   width: 100%;
-  max-width: 38rem;
+  max-width: 46rem;
 }
 
 .team-card {
-  grid-column: span 2;
   display: flex;
+  flex: 0 0 9rem;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
   text-align: center;
-}
-
-.team-card:nth-child(4) {
-  grid-column: 2 / span 2;
 }
 
 .team-initials {
