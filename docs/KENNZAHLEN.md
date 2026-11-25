@@ -1,11 +1,49 @@
 # Kennzahlen Unternehmen 1 – Stand Periode 3
 
-Hauptquelle: TOPSIM-Sammelbericht **Periode 3**, Unternehmen 1 (`quellen/Sammelbericht_P3_U1.pdf`, Text: `quellen/text/Sammelbericht_P3_U1_raw.txt`).
-Startwerte: Sammelbericht P0. Seitenangaben beziehen sich auf die TNB-Berichtsnummern.
+Quellen: TOPSIM-Sammelberichte **P0–P3**, Unternehmen 1 (`quellen/Sammelbericht_P{0..3}_U1.pdf`, Texte in `quellen/text/*_raw.txt`,
+Einzelberichte P1/P2 in `quellen/einzelberichte/`). Seitenangaben beziehen sich auf die TNB-Berichtsnummern.
 
 > **Achtung, Testrunden:** `quellen/testrunden/Testrunde_P1_U1.pdf` und `Testrunde_P2_U1.pdf` stammen aus den beiden Testrunden
-> und gehören **nicht** zum echten Spiel. Echte Werte für P1 und P2 stehen nur in den Zeitreihen des P3-Berichts (unten).
-> Regionale Werte für das echte P1/P2 (z. B. Europa-Absatz) fehlen noch.
+> und gehören **nicht** zum echten Spiel.
+
+## Verlauf P0–P3 (echtes Spiel)
+
+| | P0 | P1 | P2 | P3 |
+| --- | ---: | ---: | ---: | ---: |
+| Plan-Überschuss [Mio. €] (TNB19) | – | 15,00 | 20,00 | 17,00 |
+| Periodenüberschuss [Mio. €] | 20,86 | 10,42 | 13,82 | 24,37 |
+| Rang Überschuss / Aktienkurs (von 5, TNB16) | – | 5 / 5 | 5 / 5 | 2 / 2 |
+| Technologie / Ökologie | 1/1 | 3/3 | 4/3 | 4/3 |
+| Fixe F&E-Kosten [Mio. €] | 14,30 | 32,80 | 11,10 | 0,00 |
+| Fertigung Werk DE [Stück] | 425.000 | 460.000 | 460.000 | 503.000 |
+| Herstellkosten [€/Stück] | 246,75 | 238,77 | 241,35 | 226,50 |
+| Auslastung Werk [%] | 77,27 | 83,64 | 83,64 | 91,45 |
+| Endbestand Fertigerzeugnisse [Stück] | 12.494 | 47.901 | 87.379 | 0 |
+| **Europa** Preis [€] | 510 | 520 | 532 | 525 |
+| Europa Absatz [Stück] | 412.506 | 424.593 | 400.261 | 391.134 |
+| Europa Marktanteil [%] | 17,61 | 17,83 | 16,60 | 16,32 |
+| Europa Regionsergebnis [Mio. €] | 34,10 | 18,03 | 38,06 | 49,17 |
+| Europa Marktvolumen [Mio. €] | 1.194,50 | 1.238,56 | 1.282,99 | 1.258,10 |
+| Europa aktive Unternehmen | 6 | 6 | 8 | 8 |
+| **Nordamerika** Preis / Werbung | – | – | 530 € / 4,00 | 530 € / 5,00 |
+| Nordamerika geliefert / Plan / Absatz [Stück] | – | – | 68.000 / 65.000 / 20.261 | – / 75.000 / 94.871 |
+| Nordamerika Image / Marktwissen / Barrieren | – | – | 43 / 24 / −30 | 58 / 35 / −25 |
+| Nordamerika Competitiveness-Index (U2) | – | – | 3 (96) | 21 (98) |
+| Nordamerika Marktanteil [%] | – | – | 0,91 | 4,42 |
+| Nordamerika Regionsergebnis [Mio. €] | – | – | −14,80 | −9,85 |
+
+Branchenvergleich P1/P2 (TNB16):
+
+| | U1 | U2 | U3 | U4 | U5 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Überschuss P1 [Mio. €] | 10,42 | 21,30 | 32,14 | 32,96 | 37,89 |
+| Überschuss P2 [Mio. €] | 13,82 | 24,48 | 28,60 | 27,07 | 33,87 |
+| Überschuss P3 [Mio. €] | 24,37 | 22,32 | 21,30 | 26,54 | 21,62 |
+| **kumuliert P1–P3** | **48,61** | 68,10 | 82,04 | 86,57 | 93,38 |
+| Aktienkurs P1 [€] | 398,95 | 448,39 | 465,40 | 436,67 | 494,86 |
+| Aktienkurs P2 [€] | 418,40 | 503,95 | 500,03 | 444,74 | 509,33 |
+
+Fixe F&E-Kosten P0: 8,30 (Technologie) + 6,00 (Ökologie) = 14,30 Mio. €.
 
 ## Konzern-Zeitreihe (TNB01 Executive Summary)
 
@@ -140,7 +178,7 @@ Spaltenzuordnung U3–U5 in Südamerika aus der Spaltenlage der Werbungs- und Ab
 
 - In P3 gab es keine weiteren Upgrades, daher fielen keine fixen Forschungskosten an. Die variablen Kosten liegen bei 35 € (Technologie) und 18 € (Ökologie) pro Stück, in Summe 31,29 Mio. €.
 - Wettbewerb: U2 liegt bei Stufe 5/4, der Restmarkt Europa bei Ø 4/4 und der Restmarkt Nordamerika bei Ø 5/3.
-- Zwischenschritte P1/P2 fehlen noch (Entscheidungsprotokolle P1/P2).
+- Upgrades (TNB19): P1 Technologie +2 und Ökologie +2, P2 Technologie +1, P3 keine.
 
 ## Produktion, Lager, Logistik P3 (TNB05–TNB08, TNB19)
 
@@ -185,6 +223,6 @@ Rangfolge P3: Aktienkurs **Platz 2** (hinter U2), Überschuss **Platz 2** (hinte
 
 ## Auffälligkeiten / offene Punkte
 
-- In den regionalen Planwerten (TNB19) steht für Asien-Pazifik ein geplanter Absatz von 95.000 Stück, obwohl wir dort nicht aktiv sind. Vermutlich ein Eingabefehler, der in die Planungsqualität einfließen könnte.
-- Europa-Absatz P0 412.506 → P3 391.134 (−5,2 %). Werte für das echte P1/P2 fehlen.
+- (Zurückgestellt) In den regionalen Planwerten P3 (TNB19) steht für Asien-Pazifik ein geplanter Absatz von 95.000 Stück, obwohl wir dort nicht aktiv sind. Unklar, nicht auf den Folien.
+- Europa-Absatz seit P1 rückläufig: 424.593 → 391.134 (−7,9 %).
 - Das Marktvolumen sinkt in allen drei Regionen leicht (P2 → P3).

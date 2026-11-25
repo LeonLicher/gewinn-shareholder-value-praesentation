@@ -24,4 +24,4 @@ Summe der angegebenen Zeiten: 16½ Min. (+ Ausblick). Vorgabe laut Einführung: 
 | 3 | 6–8 | Südamerika, Lieferstrategie und regionale Ergebnisse |
 | 4 | 9–11 | Konzernergebnisse, Zusammenfassung und Ausblick |
 
-Zuordnung der Personen zu Namen: noch offen (Mathis Arends, Leon Licher, Daniel Fischer, Matteo Krandick).
+Zuordnung: Person 1 Leon Licher · Person 2 Mathis Arends · Person 3 Daniel Fischer · Person 4 Matteo Krandick (2–4 beliebig getauscht möglich).

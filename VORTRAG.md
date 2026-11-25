@@ -4,14 +4,14 @@
 
 ## Aufteilung und Zeitplan
 
-| Person | Folien | Thema | Zeit |
+| Sprecher | Folien | Thema | Zeit |
 | --- | --- | --- | --- |
-| 1 | Titel, Agenda, 1–3 | Ziele, Produktentwicklung, Europa | ca. 5 Min. |
-| 2 | 4–5 | Nordamerika: Eintritt P2, Anpassung P3 | ca. 3 Min. |
-| 3 | 6–8 | Südamerika, Versorgung, regionale Bilanz | ca. 5 Min. |
-| 4 | 9–11 | Konzernergebnis, Zusammenfassung, Ausblick | ca. 5 Min. |
+| Leon Licher | Titel, Agenda, 1–3 | Ziele, Produktentwicklung, Europa | ca. 5 Min. |
+| Mathis Arends | 4–5 | Nordamerika: Eintritt P2, Anpassung P3 | ca. 3 Min. |
+| Daniel Fischer | 6–8 | Südamerika, Versorgung, regionale Bilanz | ca. 5 Min. |
+| Matteo Krandick | 9–11 | Konzernergebnis, Zusammenfassung, Ausblick | ca. 5 Min. |
 
-Zuordnung Person 1–4 zu Namen: noch offen.
+Personen 2–4 sind frei zugeordnet und können getauscht werden (Notizen in `slides.md` anpassen).
 
 ## Roter Faden
 
@@ -23,9 +23,12 @@ Zuordnung Person 1–4 zu Namen: noch offen.
 
 ## Mögliche Fragen des Aufsichtsrats
 
+- *Welche Ziele hatten Sie sich gesetzt?* Ehrlich antworten: Wir haben anfangs keine formalen Ziele festgelegt. Das Zielsystem auf Folie 1 ist rückblickend aus unseren Entscheidungen abgeleitet. Konkrete Planwerte gab es nur für den Überschuss: P1 15,00, P2 20,00 und P3 17,00 Mio. €.
+- *Warum lagen Sie in P1/P2 hinten?* In P1 haben wir hohe F&E-Fixkosten getragen (32,80 Mio. € für Technologie und Ökologie +2), in P2 kam der Anlaufverlust in Nordamerika dazu (−14,80 Mio. €). In beiden Perioden waren wir beim Überschuss und beim Aktienkurs Letzter. In P3 sind wir in beiden Kategorien auf Platz 2. Kumuliert liegen wir mit 48,61 Mio. € noch auf Platz 5.
+- *Warum ist der Nordamerika-Start in P2 misslungen?* Der Competitiveness-Index lag bei 3 (Marktwissen 24, Barrieren −30). Wir haben 68.000 Stück geliefert, aber nur 20.261 verkauft.
 - *Warum ist Nordamerika defizitär?* Projekte über 12,5 Mio. € für Image, Marktwissen und Marktbarrieren. Ohne sie läge das Regionsergebnis bei rund +2,65 Mio. €. Strukturell bleibt der Index mit 21 gegenüber 98 bei U2 jedoch schwach, vor allem bei Werbung (5 vs. 11 Mio. €) und Vertriebspersonal (25 vs. 130).
 - *Warum kein Werk im Ausland?* Bei rund 95.000 Stück in Nordamerika wäre ein Werk (USA: 390.000 Stück Kapazität, 98,5 Mio. € Investition, 13,5 Mio. € Fixkosten je Periode) kaum ausgelastet. Die Kasse liegt bei 37,92 Mio. €. Der Transport aus Europa kostet 17 €/Stück.
-- *Warum ist der Europa-Absatz gesunken?* Das Marktvolumen sinkt leicht (1.283 → 1.258 Mio. €), der Restmarkt hat technisch auf Ø 4/4 aufgeholt, und U2 drängt mit 5/4 in den Markt. Gleichzeitig wurde Ware in die Auslandsmärkte umverteilt.
+- *Warum ist der Europa-Absatz gesunken?* Seit P1 von 424.593 auf 391.134 Stück. Gründe: Preiserhöhung auf 532 € in P2, U2 und U4 sind ab P2 in Europa aktiv, der Restmarkt hat technisch auf Ø 4/4 aufgeholt, und das Marktvolumen sinkt seit P2 leicht.
 - *Warum lag der Überschuss so deutlich über Plan?* Absatz in Nord- und Südamerika weit über Plan (94.871 statt 75.000 bzw. 104.374 statt 80.000 Stück). Dazu kam der vollständige Lagerabbau ohne Abwertung und der Verzicht auf Forschungs-Upgrades in P3.
 - *Wie nachhaltig ist das Ergebnis?* Der Lagerabbau (87.379 Stück) war ein Einmaleffekt. Ab P4 muss der gesamte Absatz aus laufender Produktion kommen, und das Werk Deutschland ist bereits zu 91 % ausgelastet.
 - *Was passiert, wenn die Kooperation in Südamerika ausläuft?* Kooperationen laufen zwei Perioden. Vertrieb ist in Südamerika das wichtigste Kaufkriterium. Ein eigener Vertrieb kostet 3,0 Mio. € Eröffnung und 2,2 Mio. € Fixkosten je Periode.

@@ -13,8 +13,8 @@ presentationInfo:
   subtitle: 'Ziele, Strategien und Ergebnisse bis Periode 3'
   semester: 'WiSe 2026/27 · Unternehmensführung · Unternehmen 1'
   authors:
-    - name: 'Mathis Arends'
     - name: 'Leon Licher'
+    - name: 'Mathis Arends'
     - name: 'Daniel Fischer'
     - name: 'Matteo Krandick'
   chapters:
@@ -99,9 +99,9 @@ chapter: 1
 </Columns>
 
 <!--
-Sprecher: Person 1 · ca. 2 Min.
+Sprecher: Leon Licher · ca. 2 Min.
 
-ENTWURF – Ziele mit dem Team abgleichen (aus den Berichten sind nur die Messgrößen ableitbar, nicht unsere tatsächlich beschlossenen Ziele).
+Die Ziele wurden zu Spielbeginn nicht formal festgelegt und sind rückblickend aus unserem Handeln und den Bewertungskriterien des Planspiels abgeleitet. Falls der Aufsichtsrat fragt, offen so sagen.
 
 Zusammenhang: Wachstum über neue Märkte bringt Absatz, der Absatz lastet das Werk aus und senkt die Stückkosten, das steigert das Ergebnis und damit den Unternehmenswert. Finanzielle Stabilität ist die Nebenbedingung: Expansion ohne Überziehungskredit.
 
@@ -112,83 +112,89 @@ Quelle: Sammelberichte P0 und P3, TNB01.
 
 ---
 title: Produktentwicklung P1–P3
-subtitle: FlexWash von Stufe 1/1 auf Technologie 4 und Ökologie 3
+subtitle: Früh in Technologie und Ökologie investiert, in P3 bewusst pausiert
 chapter: 2
 ---
 
-<Columns columns="1fr 1fr" gap="2rem">
-  <div class="flex flex-col gap-5">
-    <BarChart
-      title="Technologiestufe P3"
-      :decimals="0"
-      :max="6"
-      label-width="8.5rem"
-      :items="[
-        { label: 'U1 (wir)', value: 4, highlight: true },
-        { label: 'U2', value: 5 },
-        { label: 'Restmarkt Europa', value: 4 },
-        { label: 'Restmarkt N.-Amerika', value: 5 }
+<Columns columns="1.05fr 0.95fr" gap="1.75rem">
+  <div class="flex flex-col gap-3">
+    <Table
+      :headers="['Periode', 'Technologie', 'Ökologie', 'Fixe F&amp;E-Kosten']"
+      :rows="[
+        ['P0 (Start)', '1', '1', '–'],
+        ['P1', '<b>3</b> (+2)', '<b>3</b> (+2)', '32,80 Mio. €'],
+        ['P2', '<b>4</b> (+1)', '3', '11,10 Mio. €'],
+        ['P3', '4', '3', '0,00 Mio. €']
       ]"
+      :columnWidths="['25%', '23%', '23%', '29%']"
+      accent="blue"
+      size="md"
     />
-    <BarChart
-      title="Ökologiestufe P3"
-      :decimals="0"
-      :max="6"
-      label-width="8.5rem"
-      :items="[
-        { label: 'U1 (wir)', value: 3, highlight: true },
-        { label: 'U2', value: 4 },
-        { label: 'Restmarkt Europa', value: 4 },
-        { label: 'Restmarkt N.-Amerika', value: 3 }
-      ]"
+    <Table
+      :headers="['Stand P3', 'U1 (wir)', 'U2', 'Restmarkt EU', 'Restmarkt NA']"
+      :rows="[['Technologie/Ökologie', '<b>4/3</b>', '5/4', 'Ø 4/4', 'Ø 5/3']]"
+      :columnWidths="['32%', '17%', '17%', '17%', '17%']"
+      accent="gray"
+      size="sm"
     />
   </div>
 
   <BulletedList title="Strategie">
     <li>
-      <b>Start bei Stufe 1/1</b><Footnote text="TOPSIM-Sammelbericht P0 und P3, Unternehmen 1, TNB10 und TNB2 (Marktforschung)." />
-      <SubText>Schrittweise Upgrades in P1 und P2 auf 4/3</SubText>
+      <b>Großer Sprung in P1</b><Footnote text="TOPSIM-Sammelberichte P1–P3, Unternehmen 1, TNB10, TNB16, TNB19 und TNB2 (Marktforschung)." />
+      <SubText>Europas Kunden gewichten Technologie und Ökologie hoch. Die Fixkosten drückten den Überschuss auf 10,42 Mio. € (Plan: 15,00).</SubText>
     </li>
     <li>
-      <b>Kundenwunsch als Kompass</b>
-      <SubText>Europa: Technologie und Ökologie hoch; Nordamerika: Technologie hoch</SubText>
+      <b>Technologie 4 für Nordamerika</b>
+      <SubText>Dort zählt Technologie am meisten – Upgrade zum Markteintritt in P2</SubText>
     </li>
     <li>
-      <b>P3 bewusst ohne Upgrade</b>
-      <SubText>Keine fixen Forschungskosten; nur variable Kosten von 53 €/Stück (31,29 Mio. €)</SubText>
+      <b>Pause in P3</b>
+      <SubText>Keine Fixkosten; nur variable Kosten von 53 €/Stück</SubText>
     </li>
     <li>
-      <b>Rückstand zur Spitze</b>
-      <SubText>U2 liegt mit 5/4 eine Stufe vor uns</SubText>
+      <b>U2 zieht vorbei</b>
+      <SubText>In P2 gleichauf (4/3), in P3 bei 5/4</SubText>
     </li>
   </BulletedList>
 </Columns>
 
-<Todo text="Upgrade-Schritte in P1 und P2 aus den Entscheidungsprotokollen ergänzen" />
-
 <!--
-Sprecher: Person 1 · ca. 1,5 Min.
+Sprecher: Leon Licher · ca. 1,5 Min.
 
-- P0: Technologie 1, Ökologie 1 (Sammelbericht P0, TNB10). P3: Technologie 4, Ökologie 3 (P3, TNB10).
-- Fixe Forschungskosten fallen nur im Jahr des Upgrades an (Stufe 4 Technologie: 8,90 Mio. €; Stufe 4 Ökologie: 6,40 Mio. €, TNB20). Variable Kosten: 35 €/Stück (Technologie 4) + 18 €/Stück (Ökologie 3).
-- Kundenpräferenzen: Europa (P0-Marktforschung) Technologie hoch, Ökologie hoch; Nordamerika (P3) Technologie hoch, Ökologie mittel; Südamerika Technologie mittel, Ökologie niedrig.
-- Überleitung: Das Produkt ist die Basis – zuerst für den Heimatmarkt Europa.
+- Upgrades laut Entscheidungsprotokollen (TNB19): P1 Technologie +2, Ökologie +2; P2 Technologie +1; P3 keine.
+- Fixe Forschungskosten (TNB10): P1 19,20 (Technologie) + 13,60 (Ökologie) = 32,80 Mio. €; P2 11,10 Mio. €; P3 0.
+- Variable Kosten P3: 35 €/Stück (Technologie 4) + 18 €/Stück (Ökologie 3) = 53 €/Stück, in Summe 31,29 Mio. €.
+- Kundenpräferenzen: Europa Technologie hoch, Ökologie hoch; Nordamerika Technologie hoch, Ökologie mittel; Südamerika Technologie mittel, Ökologie niedrig.
+- Restmarkt Europa: P0 Ø 1/2 → P3 Ø 4/4. Der Markt zieht technisch nach.
 -->
 
 ---
 title: Europa als Heimatmarkt
-subtitle: Stärkste Wettbewerbsposition und wichtigste Ertragsquelle
+subtitle: Wichtigste Ertragsquelle mit stärkster Position – aber sinkendem Absatz
 chapter: 2
 ---
 
 <div class="grid grid-cols-4 gap-3">
-  <KpiTile label="Absatz P3" value="391.134" unit="Stück" note="P0: 412.506 (−5,2 %)" tone="negative" />
-  <KpiTile label="Marktanteil" value="16,3" unit="%" note="P0: 17,6 %" />
+  <KpiTile label="Absatz P3" value="391.134" unit="Stück" note="P1: 424.593 (−7,9 %)" tone="negative" />
+  <KpiTile label="Marktanteil" value="16,3" unit="%" note="P1: 17,8 %" tone="negative" />
   <KpiTile label="Competitiveness-Index" value="96" note="U2: 32 · U4: 17 · Restmarkt Ø 90" />
-  <KpiTile label="Regionsergebnis" value="+49,17" unit="Mio. €" note="67 % des Konzernumsatzes" />
+  <KpiTile label="Regionsergebnis" value="+49,17" unit="Mio. €" note="P2: 38,06 · P1: 18,03" />
 </div>
 
-<Columns columns="1.2fr 0.8fr" gap="1.75rem">
+<Columns columns="1fr 1fr" gap="1.75rem">
+  <BarChart
+    title="Absatz Europa [Stück] und Preis"
+    :decimals="0"
+    label-width="4.5rem"
+    :items="[
+      { label: 'P0', sub: '510 €', value: 412506 },
+      { label: 'P1', sub: '520 €', value: 424593 },
+      { label: 'P2', sub: '532 €', value: 400261 },
+      { label: 'P3', sub: '525 €', value: 391134, highlight: true }
+    ]"
+  />
+
   <Table
     :headers="['Europa P3', 'U1 (wir)', 'U2', 'U4', 'Restmarkt Ø']"
     :rows="[
@@ -202,31 +208,17 @@ chapter: 2
     accent="blue"
     size="sm"
   />
-
-  <BulletedList title="Strategie">
-    <li>
-      <b>Premiumposition halten</b><Footnote text="TOPSIM-Sammelbericht P3, Unternehmen 1, TNB01, TNB03 und TNB2 (Marktforschung Europa); P0: TNB01." />
-      <SubText>Preis über Ø, starker eigener Vertrieb</SubText>
-    </li>
-    <li>
-      <b>Produktionsbasis für alle Märkte</b>
-      <SubText>Einziges Werk steht in Deutschland</SubText>
-    </li>
-    <li>
-      <b>Markt schrumpft leicht</b>
-      <SubText>1.283 → 1.258 Mio. € (P2 → P3)</SubText>
-    </li>
-  </BulletedList>
 </Columns>
 
 <!--
-Sprecher: Person 1 · ca. 1,5 Min.
+Sprecher: Leon Licher · ca. 1,5 Min.
 
-- Europa ist unser Heimatmarkt (Heimatregion-Bonus im Image) und trägt 67 % des Umsatzes.
+- Strategie: Premiumanbieter im Heimatmarkt. Preis über dem Restmarkt (P3: 525 € vs. Ø 515 €), starker eigener Vertrieb (130 Personen), Werbung auf Marktniveau. Europa ist zugleich die Produktionsbasis für alle Märkte.
+- Verlauf (TNB01/TNB03 P0–P3): Absatz 412.506 → 424.593 → 400.261 → 391.134; Marktanteil 17,6 → 17,8 → 16,6 → 16,3 %.
+- Gründe für den Rückgang: Preiserhöhung auf 532 € in P2 (in P3 wieder auf 525 € gesenkt). Ab P2 neue Wettbewerber: U2 und U4 sind in Europa eingestiegen (8 statt 6 aktive Unternehmen). Der Restmarkt hat technisch aufgeholt (Ø 4/4). Das Marktvolumen sinkt seit P2 (1.283 → 1.258 Mio. €).
+- Gleichzeitig steigt das Regionsergebnis kräftig (18,03 → 38,06 → 49,17 Mio. €), weil die F&E-Fixkosten wegfallen und die Herstellkosten sinken.
 - Competitiveness-Index 96: Image 92, Marktwissen 100, keine Marktbarrieren.
-- Wettbewerber mit eigenen Marktaktivitäten: U2 (eigener Vertrieb, technisch vorne mit 5/4) und U4 (Kooperation, Niedrigpreis 483 €).
-- Achtung: Absatz liegt unter P0 (412.506) und unter Plan (405.000). Der Restmarkt hat technisch aufgeholt (Ø 4/4).
-- Die echten Europa-Werte für P1 und P2 fehlen noch (nur in den Sammelberichten P1/P2 der echten Runden).
+Quelle: Sammelberichte P0–P3, TNB01, TNB03, TNB2 (Marktforschung Europa).
 -->
 
 ---
@@ -235,48 +227,49 @@ subtitle: Eigener Vertrieb in einem großen, technologieorientierten Markt
 chapter: 2
 ---
 
+<div class="grid grid-cols-4 gap-3">
+  <KpiTile label="Geliefert" value="68.000" unit="Stück" note="Plan-Absatz: 65.000" />
+  <KpiTile label="Verkauft" value="20.261" unit="Stück" note="Marktanteil 0,9 %" tone="negative" />
+  <KpiTile label="Competitiveness-Index" value="3" note="U2: 96" tone="negative" />
+  <KpiTile label="Regionsergebnis" value="−14,80" unit="Mio. €" note="Europa P2: +38,06" tone="negative" />
+</div>
+
 <Columns columns="1fr 1fr" gap="2rem">
-  <BulletedList title="Warum Nordamerika?">
+  <BulletedList title="Warum Nordamerika – und wie?">
     <li>
-      <b>Großer Markt</b><Footnote text="TOPSIM-Sammelbericht P3, Unternehmen 1, TNB2 (Marktforschung Nordamerika), TNB06 und TNB09." />
-      <SubText>Marktvolumen 1.165 Mio. € in P2 – nahezu so groß wie Europa</SubText>
+      <b>Großer Markt, passende Kunden</b><Footnote text="TOPSIM-Sammelbericht P2, Unternehmen 1, TNB01, TNB03, TNB04, TNB06, TNB19 und TNB2 (Marktforschung Nordamerika)." />
+      <SubText>1.165 Mio. € Marktvolumen; Technologie hoch, Preis niedrig gewichtet</SubText>
     </li>
     <li>
-      <b>Passende Kundenpräferenzen</b>
-      <SubText>Technologie hoch, Preis niedrig: unsere Stärken zählen</SubText>
-    </li>
-    <li>
-      <b>Hohes Preisniveau</b>
-      <SubText>Restmarkt Ø 522 €; Belieferung aus Deutschland für 17 €/Stück</SubText>
+      <b>Eigener Vertrieb, kein Werk</b>
+      <SubText>25 Vertriebsmitarbeitende, Preis 530 €, Ware aus Deutschland</SubText>
     </li>
   </BulletedList>
 
-  <BulletedList title="Wie sind wir eingestiegen?">
+  <BulletedList title="Warum der Start misslang">
     <li>
-      <b>Eigener Vertrieb statt Kooperation</b>
-      <SubText>Marktwissen selbst aufbauen, keine Provision, volle Preishoheit</SubText>
+      <b>Kaum Marktwissen, hohe Barrieren</b>
+      <SubText>Marktwissen 24, Marktbarrieren −30 – U2 ist hier zu Hause</SubText>
     </li>
     <li>
-      <b>Schlanker Start</b>
-      <SubText>25 Vertriebsmitarbeitende, kein eigenes Werk</SubText>
+      <b>Zu wenig Werbung</b>
+      <SubText>4 Mio. € gegenüber 11 Mio. € bei U2 – Werbung zählt hier viel</SubText>
     </li>
     <li>
-      <b>Lehrgeld in P2</b>
-      <SubText>47.739 Stück blieben als Lager in Nordamerika</SubText>
+      <b>47.739 Stück blieben auf Lager</b>
     </li>
   </BulletedList>
 </Columns>
 
-<Todo text="P2-Werte Nordamerika ergänzen (Preis, Absatz, Regionsergebnis P2)" />
-
 <!--
-Sprecher: Person 2 · ca. 1,5 Min.
+Sprecher: Mathis Arends · ca. 1,5 Min.
 
-- Marktvolumen Nordamerika P2: 1.165,17 Mio. € (P3: 1.138,23). Europa P2: 1.282,99 Mio. €.
 - Kundenpräferenzen Nordamerika: Technologie hoch, Werbung hoch, Ökologie mittel, Preis niedrig, Vertrieb niedrig.
-- Kosten eigener Vertrieb laut Marktforschung (Stand P3): Eröffnung 3,5 Mio. €, Geschäftsausstattung 2,5 Mio. €, Fixkosten 3,0 Mio. € und Miete 0,75 Mio. € je Periode.
-- Lager: Zu Beginn von P3 lagen 47.739 Stück in Nordamerika (TNB06, Anfangsbestand) → der P2-Absatz blieb hinter der gelieferten Menge zurück.
-- Vertriebspersonal Nordamerika: 25 (TNB09).
+- Marktvolumen P2: 1.165,17 Mio. € (Europa P2: 1.282,99 Mio. €). Restmarkt-Preis Ø 522 €.
+- Kosten P2 (TNB04): eigener Vertrieb 7,50 Mio. € (inkl. Eröffnung), Werbung 4,00, Marktforschung 2,50, Vertriebspersonal 2,10 Mio. €.
+- Competitiveness-Index 3 = (Image 43 × 0,5 + Marktwissen 24 × 0,5) − 30 Barrieren. U2: Image 94, Marktwissen 97, keine Barrieren → 96.
+- Lager (TNB06): 68.000 Stück geliefert, 20.261 verkauft, 47.739 Stück Endbestand in Nordamerika.
+- Lehre: Der Competitiveness-Index bestimmt den Absatz. Ohne Marktwissen und mit Barrieren hilft das gute Produkt wenig.
 -->
 
 ---
@@ -285,21 +278,21 @@ subtitle: Kundenpräferenzen und Wettbewerb mit U2 bestimmen den Kurs
 chapter: 2
 ---
 
-<Columns columns="1.1fr 0.9fr" gap="1.75rem">
+<Columns columns="1.15fr 0.85fr" gap="1.75rem">
   <div class="flex flex-col gap-3">
     <Table
-      :headers="['Nordamerika P3', 'U1 (wir)', 'U2 (Heimatmarkt)']"
+      :headers="['Nordamerika', 'U1 P2', 'U1 P3', 'U2 P3']"
       :rows="[
-        ['Preis [€]', '<b>530</b>', '536'],
-        ['Werbung [Mio. €]', '<b>5,00</b>', '11,00'],
-        ['Technologie/Ökologie', '<b>4/3</b>', '5/4'],
-        ['Vertriebspersonal', '<b>25</b>', '130'],
-        ['Image / Marktwissen', '<b>58 / 35</b>', '95 / 100'],
-        ['Competitiveness-Index', '<b>21</b>', '98'],
-        ['Absatz [Stück]', '<b>94.871</b>', '445.210'],
-        ['Marktanteil [%]', '<b>4,4</b>', '20,6']
+        ['Preis [€]', '530', '<b>530</b>', '536'],
+        ['Werbung [Mio. €]', '4,00', '<b>5,00</b>', '11,00'],
+        ['Projekte [Mio. €]', '–', '<b>12,50</b>', '–'],
+        ['Image / Marktwissen', '43 / 24', '<b>58 / 35</b>', '95 / 100'],
+        ['Marktbarrieren', '−30', '<b>−25</b>', '0'],
+        ['Competitiveness-Index', '3', '<b>21</b>', '98'],
+        ['Absatz [Stück]', '20.261', '<b>94.871</b>', '445.210'],
+        ['Regionsergebnis [Mio. €]', '−14,80', '<b>−9,85</b>', '–']
       ]"
-      :columnWidths="['44%', '28%', '28%']"
+      :columnWidths="['40%', '20%', '20%', '20%']"
       accent="blue"
       size="sm"
     />
@@ -308,28 +301,28 @@ chapter: 2
 
   <BulletedList title="Unsere Anpassungen in P3">
     <li>
-      <b>Preis knapp unter U2</b><Footnote text="TOPSIM-Sammelbericht P3, Unternehmen 1, TNB2 (Marktforschung Nordamerika), TNB11 und TNB19." />
-      <SubText>530 € statt 536 € – Preis ist hier wenig entscheidend</SubText>
+      <b>Index gezielt aufbauen</b><Footnote text="TOPSIM-Sammelberichte P2 und P3, Unternehmen 1, TNB2 (Marktforschung Nordamerika), TNB03, TNB11 und TNB19." />
+      <SubText>Drei Projekte: Marktstudie (+7 Marktwissen), Waschmittel-Kooperation (+9 Image), begleiteter Markteinstieg (+5 Barrierenabbau)</SubText>
     </li>
     <li>
-      <b>Drei Projekte für 12,5 Mio. €</b>
-      <SubText>Marktstudie (Marktwissen +7), Waschmittel-Kooperation (Image +9), begleiteter Markteinstieg (Barrieren −30 → −25)</SubText>
+      <b>Mehr Werbung</b>
+      <SubText>4 → 5 Mio. € – Werbung ist hier kaufentscheidend</SubText>
     </li>
     <li>
       <b>Ergebnis</b>
-      <SubText>Absatz 94.871 Stück statt geplanter 75.000</SubText>
+      <SubText>Absatz fast verfünffacht (Plan: 75.000), Verlust um 4,95 Mio. € kleiner</SubText>
     </li>
   </BulletedList>
 </Columns>
 
 <!--
-Sprecher: Person 2 · ca. 1,5 Min.
+Sprecher: Mathis Arends · ca. 1,5 Min.
 
-- U2 hat Nordamerika als Heimatmarkt: Image 95, Marktwissen 100, keine Barrieren → Competitiveness-Index 98.
-- Wir setzen dort an, wo der Kunde Gewicht legt (Technologie, Werbung) und wo unser Index am schwächsten ist (Marktwissen 35, Barrieren −25).
-- Die drei Projekte (TNB11): Studie Haushaltsgroßgeräte 3,5 Mio. €, Kooperation mit Waschmittelhersteller 5 Mio. €, begleiteter Markteinstieg 4 Mio. €. Alle seit P3 aktiv.
-- Kritisch: Werbung (5 vs. 11 Mio. €) und Vertriebspersonal (25 vs. 130) liegen weit unter U2 – Index 21 bleibt niedrig.
-- U4 ist mit Kooperation und 490 € ebenfalls im Markt (Absatz 48.402).
+- Projekte (TNB11, alle seit P3 aktiv): Studie Haushaltsgroßgeräte 3,5 Mio. €, Kooperation mit Waschmittelhersteller 5 Mio. €, begleiteter Markteinstieg 4 Mio. €.
+- Der Preis blieb bei 530 € knapp unter U2 (536 €), weil Preis hier wenig zählt.
+- U2 hat Nordamerika als Heimatmarkt und hat in P3 auf Technologie 5 / Ökologie 4 aufgerüstet. In P2 lagen wir mit 4/3 noch gleichauf.
+- Kritisch: Werbung (5 vs. 11 Mio. €) und Vertriebspersonal (25 vs. 130) liegen weit unter U2. Der Index bleibt mit 21 niedrig.
+- Absatz: 94.871 / 20.261 = Faktor 4,7. Davon stammten 47.739 Stück aus dem Lager von P2.
 -->
 
 ---
@@ -376,7 +369,7 @@ chapter: 2
 </Columns>
 
 <!--
-Sprecher: Person 3 · ca. 1,5 Min.
+Sprecher: Daniel Fischer · ca. 1,5 Min.
 
 - Kundenpräferenzen Südamerika: Vertrieb hoch, Preis mittel, Werbung mittel, Technologie mittel, Ökologie niedrig.
 - Kooperation Alternative 1 (TNB19: „Kooperation 1"); Kooperationen laufen zwei Perioden. Kosten der Kooperation in P3: 5,30 Mio. € (TNB04).
@@ -413,11 +406,11 @@ chapter: 2
 </Columns>
 
 <!--
-Sprecher: Person 3 · ca. 1,5 Min.
+Sprecher: Daniel Fischer · ca. 1,5 Min.
 
 - Kein Auslandswerk: Wir sparen Investitionen (Werk USA laut Marktforschung 98,5 Mio. €, Kanada 62,0 Mio. €) und halten das Anlagevermögen niedrig (60,2 Mio. € – niedrigster Wert der Branche).
 - Transportkosten von Europa: 17 €/Stück nach Nordamerika, 21 €/Stück nach Südamerika (TNB20). Transport & Zoll gesamt: 8,50 Mio. €.
-- Lagerabbau: Zu Beginn von P3 lagen 87.379 Stück (39.640 Europa, 47.739 Nordamerika). Am Ende von P3: 0 Stück in allen Regionen (TNB06).
+- Lagerhistorie (TNB06): Endbestand P0 12.494 → P1 47.901 → P2 87.379 (39.640 Europa, 47.739 Nordamerika) → P3 0. In P1/P2 wurde je 460.000 Stück produziert, aber weniger verkauft. P3 hat den Überhang vollständig abgebaut.
 - Planung: Die automatische Umverteilung hat zusätzlich 24.245 Stück aus Europa in die Auslandsmärkte geschoben (Priorität Europa 1, Nordamerika 2, Südamerika 3). In Südamerika fehlten trotzdem 11.174 Stück → die Nachfrage war höher als geplant.
 - Fertigung: 630 Mitarbeitende; Produktivität 848 Stück je Mitarbeitenden (TNB07). Maschinenkapazität 550.000 Stück.
 -->
@@ -471,13 +464,13 @@ chapter: 3
       size="sm"
     />
     <ExampleBox title="Ohne Projekte">
-      Nordamerika läge bei rund <b>+2,65 Mio. €</b>. Die Projekte sind Investitionen in Image, Marktwissen und Marktbarrieren.
+      Nordamerika läge bei rund <b>+2,65 Mio. €</b>. Gegenüber P2 (−14,80 Mio. €) ist der Verlust bereits um 4,95 Mio. € kleiner.
     </ExampleBox>
   </div>
 </Columns>
 
 <!--
-Sprecher: Person 3 · ca. 2 Min.
+Sprecher: Daniel Fischer · ca. 2 Min.
 
 - Summe der Regionsergebnisse = Betriebsergebnis 39,49 Mio. € (globale Kosten wie F&E, Verwaltung und Logistik sind auf die Regionen umgelegt).
 - Nordamerika im Detail (TNB04): Vertriebspersonal 1,87 + eigener Vertrieb 4,00 + Werbung 5,00 + Marktforschung 2,50 = 13,37; variable F&E 5,03 + Gemeinkosten 5,17 = 10,20.
@@ -488,7 +481,7 @@ Quelle: Sammelbericht P3, TNB03, TNB04, TNB19.
 
 ---
 title: Konzernergebnis P3
-subtitle: Überschuss über Plan, höchste Umsatzrendite der Branche
+subtitle: Die Wende in P3 – Überschuss über Plan, Aktienkurs von Platz 5 auf Platz 2
 chapter: 3
 ---
 
@@ -517,9 +510,10 @@ chapter: 3
     :rows="[
       ['Umsatz [Mio. €]', '210,38', '220,79', '223,68', '<b>306,25</b>'],
       ['Überschuss [Mio. €]', '20,86', '10,42', '13,82', '<b>24,37</b>'],
+      ['Plan [Mio. €]', '–', '15,00', '20,00', '<b>17,00</b>'],
       ['Umsatzrendite [%]', '9,92', '4,72', '6,18', '<b>7,96</b>'],
       ['Aktienkurs [€]', '342,53', '398,95', '418,40', '<b>457,34</b>'],
-      ['EK-Quote [%]', '63,57', '63,57', '65,72', '<b>69,39</b>']
+      ['Rang Aktienkurs (von 5)', '–', '5', '5', '<b>2</b>']
     ]"
     :columnWidths="['32%', '17%', '17%', '17%', '17%']"
     accent="blue"
@@ -528,13 +522,14 @@ chapter: 3
 </Columns>
 
 <!--
-Sprecher: Person 4 · ca. 2 Min.
+Sprecher: Matteo Krandick · ca. 2 Min.
 
 - Umsatz +37 % gegenüber P2 (223,68 → 306,25) durch die zwei Auslandsmärkte.
 - Branchenvergleich P3 (TNB16): Überschuss U4 26,54 (Platz 1), U1 24,37 (Platz 2). EBIT-Marge U1 12,90 % = Platz 1. Umsatz U1 306,25 = Platz 5 → wir verdienen pro Euro Umsatz am meisten.
 - Bilanz: kein Überziehungskredit, nur der langfristige Kredit (50 Mio. €), Rating von BBB auf A verbessert (Zinsen −0,25 Pp. in P4).
 - Wertorientiert: EVA 15,66 Mio. € (Vorperiode 4,83), ROCE 20,47 %, WACC 7,98 % (TNB18).
-- Kumulierter Jahresüberschuss P1–P3: 48,61 Mio. €.
+- P1 und P2: Plan verfehlt (10,42 statt 15,00 bzw. 13,82 statt 20,00 Mio. €), Aktienkurs und Überschuss jeweils auf Platz 5 der Branche (TNB16 P1/P2). Ursachen: F&E-Fixkosten in P1 (32,80 Mio. €), Anlaufverlust Nordamerika in P2 (−14,80 Mio. €).
+- Kumulierter Jahresüberschuss P1–P3: 48,61 Mio. € – kumuliert immer noch Platz 5 (U5: 93,38 Mio. €). Offen ansprechen, falls gefragt.
 -->
 
 ---
@@ -554,8 +549,8 @@ chapter: 4
       <SubText>Endbestand 0, Auslastung 91 %, Herstellkosten 226,50 €/Stück</SubText>
     </li>
     <li>
-      <b>Ergebnis über Plan</b>
-      <SubText>24,37 statt 17,00 Mio. €; Umsatzrendite Branchen-Platz 1; Rating A</SubText>
+      <b>Wende in P3</b>
+      <SubText>Überschuss 24,37 statt 17,00 Mio. € Plan; Aktienkurs von Platz 5 auf 2; Rating A</SubText>
     </li>
   </BulletedList>
 
@@ -566,21 +561,23 @@ chapter: 4
     </li>
     <li>
       <b>Europa-Absatz rückläufig</b>
-      <SubText>−5,2 % gegenüber P0 in unserer wichtigsten Ertragsquelle</SubText>
+      <SubText>−7,9 % seit P1 in unserer wichtigsten Ertragsquelle</SubText>
     </li>
     <li>
-      <b>Planung der Liefermengen</b>
-      <SubText>24.245 Stück automatisch umverteilt, 11.174 Stück Fehlmenge in Südamerika</SubText>
+      <b>Kumuliert noch Letzter</b>
+      <SubText>48,61 Mio. € Überschuss P1–P3 – Rückstand aus P1/P2 aufholen</SubText>
     </li>
   </BulletedList>
 </Columns>
 
 <!--
-Sprecher: Person 4 · ca. 1,5 Min.
+Sprecher: Matteo Krandick · ca. 1,5 Min.
 
 - Nord- und Südamerika zusammen: 94.871 + 104.374 = 199.245 Stück.
 - Der Lagerabbau hat das Ergebnis in P3 gestützt; dieser Effekt wiederholt sich nicht. Ab P4 muss der Auslandsabsatz vollständig aus der laufenden Produktion kommen.
 - Technologisch liegen wir eine Stufe hinter U2 (5/4).
+- Planung: In P1/P2 wurde zu viel produziert (Lager stieg auf 87.379 Stück), in P3 fehlten 11.174 Stück in Südamerika, und 24.245 Stück wurden automatisch umverteilt.
+- Kumulierter Überschuss P1–P3: U1 48,61 · U2 68,10 · U3 82,04 · U4 86,57 · U5 93,38 Mio. €.
 -->
 
 ---
@@ -609,7 +606,7 @@ chapter: 5
 </div>
 
 <!--
-Sprecher: Person 4 · ca. 1,5 Min.
+Sprecher: Matteo Krandick · ca. 1,5 Min.
 
 - Europa: Ökologie-Stufe 4 kostet einmalig 6,40 Mio. € fix plus 3 €/Stück mehr variabel (21 statt 18 €). Technologie 5: 10,10 Mio. € fix, 40 statt 35 €/Stück (TNB20).
 - Südamerika: Kooperationen laufen laut Marktforschung zwei Perioden. Vertrieb ist dort das wichtigste Kaufkriterium → eigener Vertrieb (Eröffnung 3,0 Mio. €, Fixkosten 2,2 Mio. €) als Option.
@@ -635,6 +632,7 @@ chapter: 6
     ['Betriebsergebnis [Mio. €]', '<b>39,49</b>', '37,48', '36,44', '44,25', '37,68'],
     ['EBIT-Marge [%]', '<b>12,90</b>', '10,10', '10,16', '10,91', '10,43'],
     ['Periodenüberschuss [Mio. €]', '<b>24,37</b>', '22,32', '21,30', '26,54', '21,62'],
+    ['Überschuss kumuliert P1–P3 [Mio. €]', '<b>48,61</b>', '68,10', '82,04', '86,57', '93,38'],
     ['Umsatzrendite [%]', '<b>7,96</b>', '6,01', '5,94', '6,54', '5,98'],
     ['Aktienkurs [€]', '<b>457,34</b>', '472,91', '423,39', '452,48', '407,93'],
     ['F&amp;E-Aufwand [% vom Umsatz]', '<b>10,22</b>', '16,24', '8,89', '10,98', '8,43'],
@@ -648,7 +646,7 @@ chapter: 6
   size="sm"
 />
 
-<div class="text-xs text-gray-500">Umsatzrendite U2–U5 berechnet als Periodenüberschuss / Umsatz.<Footnote text="TOPSIM-Sammelbericht P3, Unternehmen 1, TNB16 (Geschäftsberichte der Branche)." /></div>
+<div class="text-xs text-gray-500">Umsatzrendite U2–U5 und kumulierte Überschüsse selbst berechnet.<Footnote text="TOPSIM-Sammelberichte P1–P3, Unternehmen 1, TNB16 (Geschäftsberichte der Branche)." /></div>
 
 ---
 title: Anhang B – Wertorientierte Kennzahlen und Cashflow
@@ -703,7 +701,7 @@ chapter: 6
 <CitationTable
   :citations="[
     { id: '1', text: 'TOPSIM GmbH (2026): Mastering Global Expansion, Sammelbericht Periode 3, Unternehmen 1, Version 8.1.' },
-    { id: '2', text: 'TOPSIM GmbH (2026): Mastering Global Expansion, Sammelbericht Periode 0, Unternehmen 1, Version 8.1.' },
+    { id: '2', text: 'TOPSIM GmbH (2026): Mastering Global Expansion, Sammelberichte Periode 0, 1 und 2, Unternehmen 1, Version 8.1.' },
     { id: '3', text: 'Schreiber, Martin (2026): Planspiel TOPSIM Mastering Global Expansion – Einführung, Unternehmensführung, WiSe 2026/27, FH Münster.' }
   ]"
   idWidth="10%"
