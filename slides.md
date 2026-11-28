@@ -6,6 +6,8 @@ title: Aufsichtsratssitzung Unternehmen 1
 lang: de
 defaults:
   useChapterHeading: true
+  outlineSize: md
+  outlineTitle: Aufsichtsratssitzung
 fonts:
   sans: 'Nunito Sans'
   serif: 'Nunito Sans'
@@ -54,7 +56,7 @@ Kurz: Wir berichten dem Aufsichtsrat zum Stand nach Periode 3. Fünf Kapitel, wi
 
 ---
 title: Ziele
-subtitle: Unternehmenswert steigern durch profitables, solide finanziertes Wachstum
+subtitle: Unternehmenswert durch profitables Wachstum steigern
 chapter: 1
 ---
 
@@ -111,13 +113,6 @@ Quelle: Sammelberichte P0 und P3, TNB01.
 layout: chapter-intro
 title: Kapitel 2 – Strategien
 chapter: 2
----
-
----
-layout: section
-title: 2.1 Produkt und Europa
-chapter: 2
-lead: Produktentwicklung und Position im Heimatmarkt
 ---
 
 ---
@@ -234,13 +229,6 @@ Quelle: Sammelberichte P0–P3, TNB01, TNB03, TNB2 (Marktforschung Europa).
 -->
 
 ---
-layout: section
-title: 2.2 Nordamerika
-chapter: 2
-lead: Markteintritt mit eigenem Vertrieb und Anpassung in P3
----
-
----
 title: Nordamerika – Markteintritt in P2
 subtitle: Nordamerika – Markteintritt mit eigenem Vertrieb in P2
 chapter: 2
@@ -345,13 +333,6 @@ Sprecher: Mathis Arends · ca. 1,5 Min.
 - Kritisch: Werbung (5 vs. 11 Mio. €) und Vertriebspersonal (25 vs. 130) liegen weit unter U2. Der Index bleibt mit 21 niedrig.
 - Absatz: 94.871 / 20.261 = Faktor 4,7. Davon stammten 47.739 Stück aus dem Lager von P2.
 -->
-
----
-layout: section
-title: 2.3 Südamerika und Versorgung
-chapter: 2
-lead: Markteintritt über einen Partner und Belieferung aus Deutschland
----
 
 ---
 title: Südamerika – Markteintritt in P3
@@ -697,8 +678,8 @@ chapter: 6
 <div class="text-xs text-gray-500">Umsatzrendite U2–U5 und kumulierte Überschüsse selbst berechnet.<Footnote text="TOPSIM-Sammelberichte P1–P3, Unternehmen 1, TNB16 (Geschäftsberichte der Branche)." /></div>
 
 ---
-title: Anhang B – Wertorientierte Kennzahlen und Cashflow
-subtitle: Periode 3 im Vergleich zur Vorperiode (TNB17, TNB18)
+title: Anhang B – Kennzahlen und Cashflow
+subtitle: Wertorientierte Kennzahlen im Vergleich P2–P3 (TNB17, TNB18)
 chapter: 6
 ---
 

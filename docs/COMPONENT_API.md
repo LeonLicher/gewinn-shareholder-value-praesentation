@@ -18,6 +18,8 @@ Use these existing layouts and components before considering new design primitiv
 ### `chapter-intro`
 - Expects per-slide `chapter` in frontmatter.
 - Renders chapter progress with `ChapterOutline`.
+- Optional `outlineSize: 'sm' | 'md'` controls the size of the text and badges.
+- Optional `outlineTitle` overrides the heading on the chapter overview.
 
 ### `section`
 - Uses per-slide `title`, `chapter` and optional `lead`.
@@ -130,14 +132,14 @@ Use these existing layouts and components before considering new design primitiv
 
 ### `ChapterOutline`
 - Reads `number` and `title` from `presentationInfo.chapters`.
-- Highlights the optional `chapter: number`.
+- Props: `chapter?: number` for the active chapter and `size?: 'sm' | 'md'` (default `sm`).
 - Chapters with `showInOutline: false` are omitted from the outline.
 
 ### `Outline`
 - Slot: outline item components
 
 ### `OutlineItem`
-- Props: `number: number | string`, `active?: boolean`, `disabled?: boolean`
+- Props: `number: number | string`, `active?: boolean`, `disabled?: boolean`, `size?: 'sm' | 'md'`
 - Slot: label text
 
 ### `NumberBadge`

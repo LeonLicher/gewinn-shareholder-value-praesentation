@@ -13,12 +13,12 @@ const frontmatter = computed(() => props.frontmatter || $frontmatter)
 const currentChapter = computed(() => frontmatter.value.chapter || 1)
 
 const info = $slidev.configs?.presentationInfo || {}
-const title = info.title || ''
+const title = computed(() => frontmatter.value.outlineTitle ?? info.title ?? '')
 const subtitle = info.subtitle
 </script>
 
 <template>
   <SlideLayout :title="title" :subtitle="subtitle" :frontmatter="frontmatter">
-    <ChapterOutline :chapter="currentChapter" />
+    <ChapterOutline :chapter="currentChapter" :size="frontmatter.outlineSize" />
   </SlideLayout>
 </template>

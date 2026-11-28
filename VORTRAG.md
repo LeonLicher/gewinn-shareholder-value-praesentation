@@ -11,7 +11,7 @@
 | Daniel Fischer | 6–8 | Südamerika, Versorgung, regionale Bilanz | ca. 5 Min. |
 | Matteo Krandick | 9–11 | Konzernergebnis, Zusammenfassung, Ausblick | ca. 5 Min. |
 
-Die Abschnittsfolien „Nordamerika“ und „Südamerika und Versorgung“ markieren die Übergaben an Mathis und Daniel. Die Nummern zählen die 11 Inhaltsfolien.
+Bei der ersten Nordamerika-Folie übernimmt Mathis. Bei der ersten Südamerika-Folie übernimmt Daniel. Die Nummern zählen die 11 Inhaltsfolien.
 
 Personen 2–4 sind frei zugeordnet und können getauscht werden (Notizen in `slides.md` anpassen).
 

@@ -7,6 +7,10 @@ const props = defineProps({
   chapter: {
     type: Number,
     default: undefined
+  },
+  size: {
+    type: String,
+    default: 'sm'
   }
 })
 
@@ -17,11 +21,12 @@ const chapters = ($slidev.configs?.presentationInfo?.chapters ?? []).filter(
 </script>
 
 <template>
-  <Outline role="list" aria-label="Kapitel">
+  <Outline role="list" aria-label="Kapitel" :class="{ 'chapter-outline': props.size === 'md' }">
     <OutlineItem
       v-for="chapterItem in chapters"
       :key="chapterItem.number"
       :number="chapterItem.number"
+      :size="props.size"
       :active="chapterItem.number === props.chapter"
       :disabled="props.chapter !== undefined && chapterItem.number > props.chapter"
       role="listitem"
@@ -31,3 +36,9 @@ const chapters = ($slidev.configs?.presentationInfo?.chapters ?? []).filter(
     </OutlineItem>
   </Outline>
 </template>
+
+<style scoped>
+.chapter-outline {
+  gap: 0.875rem;
+}
+</style>

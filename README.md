@@ -19,7 +19,7 @@ Slidev-Präsentation für die Aufsichtsratssitzung von **Unternehmen 1** im Plan
 | 11 | Ausblick | Europa absichern, Südamerika verstetigen, Werk in Nordamerika? |
 | Anhang | | Branchenvergleich, wertorientierte Kennzahlen, Quellen |
 
-Das Inhaltsverzeichnis leitet zu den Zielen über. Ab den Strategien beginnt jedes Hauptkapitel mit einer Gliederungsfolie. Die Strategien gliedern sich in Produkt und Europa, Nordamerika sowie Südamerika und Versorgung. Jeder Abschnitt beginnt mit einer eigenen Einleitungsfolie.
+Das Inhaltsverzeichnis leitet zu den Zielen über. Ab den Strategien beginnt jedes Hauptkapitel mit einer Gliederungsfolie. Im Strategiekapitel folgen Produkt und Europa, Nordamerika sowie Südamerika und Versorgung direkt aufeinander.
 
 Gliederung und Aufteilung: `docs/GLIEDERUNG.md` · Zahlen: `docs/KENNZAHLEN.md` · Aufgabe: `docs/AUFGABE.md` · Sprechertext: `VORTRAG.md`.
 

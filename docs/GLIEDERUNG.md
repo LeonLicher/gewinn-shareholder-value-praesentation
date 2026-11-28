@@ -15,7 +15,7 @@ Die Zahlen stammen aus dem Entwurf und sind noch gegen den Sammelbericht P3 zu p
 
 Summe der angegebenen Zeiten: 16½ Min. (+ Ausblick). Vorgabe laut Einführung: 20 Min. pro Gruppe.
 
-Nach dem Inhaltsverzeichnis folgen die Ziele. Ab den Strategien beginnt jedes Hauptkapitel mit einer Gliederungsfolie. Die Einleitungen zu Produkt und Europa (2.1), Nordamerika (2.2) sowie Südamerika und Versorgung (2.3) gliedern das Strategiekapitel. Die Nummern in den Tabellen zählen die 11 Inhaltsfolien.
+Nach dem Inhaltsverzeichnis folgen die Ziele. Ab den Strategien beginnt jedes Hauptkapitel mit einer Gliederungsfolie. Innerhalb der Strategien beginnt jeder Themenblock direkt mit der ersten Inhaltsfolie. Die Nummern in den Tabellen zählen die 11 Inhaltsfolien.
 
 ## Aufteilung
 
