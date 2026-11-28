@@ -1,19 +1,19 @@
 # Vortrag: Aufsichtsratssitzung Unternehmen 1 (Stand Periode 3)
 
-20 Minuten · Ausführliche Sprechernotizen stehen in `slides.md` (Presenter-Modus) · Zahlenbasis: `docs/KENNZAHLEN.md`.
+20 Minuten · Sprechernotizen in `slides.md` (Presenter-Modus) gibt es nur für Leons Folien · Zahlenbasis: `docs/KENNZAHLEN.md`.
 
 ## Aufteilung und Zeitplan
 
 | Sprecher | Inhaltsfolien | Thema | Zeit |
 | --- | --- | --- | --- |
 | Leon Licher | Titel, Inhaltsverzeichnis, 1–3 | Ziele, Produktentwicklung, Europa | ca. 5 Min. |
-| Mathis Arends | 4–5 | Nordamerika: Eintritt P2, Anpassung P3 | ca. 3 Min. |
+| Matteo Krandick | 4–5 | Nordamerika: Eintritt P2, Anpassung P3 | ca. 3 Min. |
 | Daniel Fischer | 6–8 | Südamerika, Versorgung, regionale Bilanz | ca. 5 Min. |
-| Matteo Krandick | 9–13 | Konzernergebnis, Zusammenfassung, Ausblick | ca. 6½ Min., davon ca. 4½ Min. für die Folien 10–13 |
+| Mathis Arends | 9–14 | Konzernergebnis, Zusammenfassung, Ausblick | ca. 6½ Min., davon ca. 4½ Min. für die Folien 10–14 |
 
-Bei der ersten Nordamerika-Folie übernimmt Mathis. Bei der ersten Südamerika-Folie übernimmt Daniel. Die Nummern zählen die 13 Inhaltsfolien.
+Bei der ersten Nordamerika-Folie übernimmt Matteo. Bei der ersten Südamerika-Folie übernimmt Daniel. Beim Konzernergebnis übernimmt Mathis. Die Nummern zählen die 14 Inhaltsfolien.
 
-Personen 2–4 sind frei zugeordnet und können getauscht werden (Notizen in `slides.md` anpassen).
+Personen 2–4 sind frei zugeordnet und können getauscht werden.
 
 ## Roter Faden
 

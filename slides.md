@@ -286,16 +286,6 @@ source: 'TOPSIM-Sammelbericht P2, Unternehmen 1, TNB01, TNB03, TNB04, TNB06, TNB
   </div>
 </Columns>
 
-<!--
-Sprecher: Mathis Arends · ca. 1,5 Min.
-
-- Kundenpräferenzen Nordamerika: Technologie hoch, Werbung hoch, Ökologie mittel, Preis niedrig, Vertrieb niedrig.
-- Marktvolumen P2: 1.165,17 Mio. € (Europa P2: 1.282,99 Mio. €). Restmarkt-Preis Ø 522 €.
-- Kosten P2 (TNB04): eigener Vertrieb 7,50 Mio. € (inkl. Eröffnung), Werbung 4,00, Marktforschung 2,50, Vertriebspersonal 2,10 Mio. €.
-- Competitiveness-Index 3 = (Image 43 × 0,5 + Marktwissen 24 × 0,5) − 30 Barrieren. U2: Image 94, Marktwissen 97, keine Barrieren → 96.
-- Lager (TNB06): 68.000 Stück geliefert (Plan-Absatz 65.000), 20.261 verkauft, 47.739 Stück Endbestand in Nordamerika. Marktanteil 0,9 %.
-- Lehre: Der Competitiveness-Index bestimmt den Absatz. Ohne Marktwissen und mit Barrieren hilft das gute Produkt wenig.
--->
 
 ---
 title: Nordamerika – Anpassung in P3
@@ -341,15 +331,6 @@ source: 'TOPSIM-Sammelberichte P2 und P3, Unternehmen 1, TNB2 (Marktforschung No
   </BulletedList>
 </Columns>
 
-<!--
-Sprecher: Mathis Arends · ca. 1,5 Min.
-
-- Projekte (TNB11, alle seit P3 aktiv): Studie Haushaltsgroßgeräte 3,5 Mio. €, Kooperation mit Waschmittelhersteller 5 Mio. €, begleiteter Markteinstieg 4 Mio. €.
-- Der Preis blieb bei 530 € knapp unter U2 (536 €), weil Preis hier wenig zählt. Die drei Projekte kosteten zusammen 12,50 Mio. €.
-- U2 hat Nordamerika als Heimatmarkt und hat in P3 auf Technologie 5 / Ökologie 4 aufgerüstet. In P2 lagen wir mit 4/3 noch gleichauf.
-- Kritisch: Werbung (5 vs. 11 Mio. €) und Vertriebspersonal (25 vs. 130) liegen weit unter U2. Der Index bleibt mit 21 niedrig.
-- Absatz: 94.871 / 20.261 = Faktor 4,7. Davon stammten 47.739 Stück aus dem Lager von P2.
--->
 
 ---
 title: Südamerika – Markteintritt in P3
@@ -397,15 +378,6 @@ source: 'TOPSIM-Sammelbericht P3, Unternehmen 1, TNB01, TNB03, TNB04 und TNB2 (M
   />
 </Columns>
 
-<!--
-Sprecher: Daniel Fischer · ca. 1,5 Min.
-
-- Kundenpräferenzen Südamerika: Vertrieb hoch, Preis mittel, Werbung mittel, Technologie mittel, Ökologie niedrig.
-- Kooperation Alternative 1 (TNB19: „Kooperation 1"); Kooperationen laufen zwei Perioden. Kosten der Kooperation in P3: 5,30 Mio. € (TNB04).
-- Marktforschung Bericht 3 kostet in Südamerika 5,0 Mio. € – das ist der teuerste Bericht aller Regionen.
-- Wir haben technisch den Vorsprung (4/3 gegenüber 3/2 bei U3), aber Image (47) und Marktwissen (55) sind noch niedrig, die Barrieren liegen bei −25.
-- Spaltenzuordnung U3/U4/U5 aus der Marktforschung am PDF gegenprüfen.
--->
 
 ---
 title: Versorgung der Auslandsmärkte
@@ -435,15 +407,6 @@ section: Südamerika und Versorgung
   </div>
 </Columns>
 
-<!--
-Sprecher: Daniel Fischer · ca. 1,5 Min.
-
-- Kein Auslandswerk: Wir sparen Investitionen (Werk USA laut Marktforschung 98,5 Mio. €, Kanada 62,0 Mio. €) und halten das Anlagevermögen niedrig (60,2 Mio. € – niedrigster Wert der Branche).
-- Transportkosten von Europa: 17 €/Stück nach Nordamerika, 21 €/Stück nach Südamerika (TNB20). Transport & Zoll gesamt: 8,50 Mio. €.
-- Lagerhistorie (TNB06): Endbestand P0 12.494 → P1 47.901 → P2 87.379 (39.640 Europa, 47.739 Nordamerika) → P3 0. In P1/P2 wurde je 460.000 Stück produziert, aber weniger verkauft. P3 hat den Überhang vollständig abgebaut.
-- Planung: Die automatische Umverteilung hat zusätzlich 24.245 Stück aus Europa in die Auslandsmärkte geschoben (Priorität Europa 1, Nordamerika 2, Südamerika 3). In Südamerika fehlten trotzdem 11.174 Stück → die Nachfrage war höher als geplant.
-- Fertigung: 630 Mitarbeitende; Produktivität 848 Stück je Mitarbeitenden (TNB07). Maschinenkapazität 550.000 Stück.
--->
 
 ---
 layout: chapter-intro
@@ -503,15 +466,6 @@ chapter: 3
   </div>
 </Columns>
 
-<!--
-Sprecher: Daniel Fischer · ca. 2 Min.
-
-- Summe der Regionsergebnisse = Betriebsergebnis 39,49 Mio. € (globale Kosten wie F&E, Verwaltung und Logistik sind auf die Regionen umgelegt).
-- Nordamerika im Detail (TNB04): Vertriebspersonal 1,87 + eigener Vertrieb 4,00 + Werbung 5,00 + Marktforschung 2,50 = 13,37; variable F&E 5,03 + Gemeinkosten 5,17 = 10,20.
-- Südamerika: Kosten der Kooperation 5,30 Mio. €, Marktforschung 5,00 Mio. € → trotzdem knapp positiv.
-- Alle drei Regionen haben den geplanten Absatz übertroffen bzw. (Europa) knapp verfehlt. Marktanteile P3: Europa 16,32 %, Nordamerika 4,42 %, Südamerika 4,93 %.
-Quelle: Sammelbericht P3, TNB03, TNB04, TNB19.
--->
 
 ---
 title: Konzernergebnis P3
@@ -551,17 +505,6 @@ chapter: 3
   />
 </Columns>
 
-<!--
-Sprecher: Matteo Krandick · ca. 2 Min.
-
-- Umsatz +37 % gegenüber P2 (223,68 → 306,25) durch die zwei Auslandsmärkte. Verlauf P0–P3: Umsatz 210,38 → 220,79 → 223,68 → 306,25 Mio. €; Umsatzrendite 9,92 → 4,72 → 6,18 → 7,96 %.
-- Aktienkurse der Branche in P3: U2 472,91 · U1 457,34 · U4 452,48 · U3 423,39 · U5 407,93 € (Tabelle in Anhang A2).
-- Branchenvergleich P3 (TNB16): Überschuss U4 26,54 (Platz 1), U1 24,37 (Platz 2). EBIT-Marge U1 12,90 % = Platz 1. Umsatz U1 306,25 = Platz 5 → wir verdienen pro Euro Umsatz am meisten.
-- Bilanz: kein Überziehungskredit, nur der langfristige Kredit (50 Mio. €), Rating von BBB auf A verbessert (Zinsen −0,25 Pp. in P4).
-- Wertorientiert: EVA 15,66 Mio. € (Vorperiode 4,83), ROCE 20,47 %, WACC 7,98 % (TNB18).
-- P1 und P2: Plan verfehlt (10,42 statt 15,00 bzw. 13,82 statt 20,00 Mio. €), Aktienkurs und Überschuss jeweils auf Platz 5 der Branche (TNB16 P1/P2). Ursachen: F&E-Fixkosten in P1 (32,80 Mio. €), Anlaufverlust Nordamerika in P2 (−14,80 Mio. €).
-- Kumulierter Jahresüberschuss P1–P3: 48,61 Mio. € – kumuliert immer noch Platz 5 (U5: 93,38 Mio. €). Offen ansprechen, falls gefragt.
--->
 
 ---
 layout: chapter-intro
@@ -594,20 +537,6 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01, TNB03, TNB04, TNB0
   Das Ergebnis von P3 tragen Europa und der einmalige Lagerabbau. Die Auslandsmärkte verdienen noch kein Geld.
 </Callout>
 
-<!--
-Sprechzeit: ca. 1:00 Min.
-
-Frage des Aufsichtsrats: Was ist aus unseren Zielen geworden?
-
-- Wir gehen die vier Ziele von Folie 1 durch: Was lief gut, was nicht?
-- Unternehmenswert: Der Aktienkurs stieg um 33,5 % auf 457,34 €, Platz 2. Er bewertet vor allem unsere Zukunftsaussichten. Beim kumulierten Überschuss P1–P3 liegen wir mit 48,61 Mio. € aber nur auf Platz 5 (U5: 93,38 Mio. €), weil P1 und P2 schwach waren.
-- Profitables Wachstum: Absatz von 412.506 auf 590.379 Geräte, 199.245 davon in Nord- und Südamerika. Wir können also im Ausland verkaufen. Verdient haben wir dort noch nichts: Nordamerika −9,85, Südamerika +0,17, zusammen −9,68 Mio. €. Und Europa verliert seit P1 Absatz (424.593 → 391.134).
-- Kosteneffizienz: erreicht. Herstellkosten seit P0 von 246,75 auf 226,50 € je Gerät, Auslastung von 77 auf 91,5 %. Die Kehrseite: Das Werk ist fast voll, in Südamerika konnten wir 11.174 Geräte nicht liefern.
-- Finanzielle Stabilität: Kein Überziehungskredit, Rating von BBB auf A. Aber wir setzen unser Kapital kaum ein: EK-Quote 69,4 %, nur 50 Mio. € Kredit, 37,92 Mio. € Kasse.
-- Fazit: Der Überschuss von 24,37 Mio. € (Plan 17,00) enthält einen Einmaleffekt, den Verkauf von 87.379 Geräten aus dem Lager. Das wiederholt sich in P4 nicht.
-- Übergang: „Woran liegt das? Wir sehen drei Probleme mit einer gemeinsamen Ursache.“
-- Quellen: Sammelberichte P0 und P3, TNB01, TNB03, TNB04, TNB06; Rang kumulierter Überschuss aus TNB16 P1–P3 selbst berechnet.
--->
 
 ---
 title: Wo liegen unsere Probleme?
@@ -651,18 +580,6 @@ source: 'TOPSIM-Sammelberichte P2 und P3, Unternehmen 1, TNB01, TNB03, TNB06, TN
   Wir haben zu wenig in Marktaufbau und Kapazität investiert. Das brachte kurzfristig Marge und Cashflow, aber zu wenig Wachstum.
 </Callout>
 
-<!--
-Sprechzeit: ca. 1:00 Min.
-
-Frage des Aufsichtsrats: Wo liegt das Problem?
-
-- Problem 1, Absatz: Mit 306,25 Mio. € haben wir den kleinsten Umsatz der Branche. Der Absatz hängt am Competitiveness-Index. In Nordamerika sind wir mit Index 3 gestartet, weil wir kaum Marktwissen hatten und die Barrieren bei −30 lagen. Deshalb haben wir in P2 nur 20.261 von 65.000 geplanten Geräten verkauft, 47.739 blieben im Lager. Jetzt liegen wir bei 21, U2 bei 98 und verkauft 445.210 Geräte.
-- Problem 2, Kapazität: Das Werk in Deutschland lief mit 91,5 % fast voll. Das Lager ist nach P3 leer. In Südamerika hätten wir 11.174 Geräte mehr verkaufen können, rund 5,4 Mio. € Umsatz (Durchschnittspreis rund 485 €).
-- Problem 3, Kapital: Kasse 37,92 Mio. € (Wettbewerber 1–12), Verbindlichkeiten 50 Mio. € (Wettbewerber 68–105), Anlagevermögen 60,20 Mio. € (Wettbewerber 67–132). Wir haben am wenigsten investiert.
-- Gemeinsame Ursache: Wir sind zu vorsichtig eingestiegen. Das zeigt sich in der besten EBIT-Marge der Branche (12,90 %), aber auch im kleinsten Umsatz. Für den Unternehmenswert über mehrere Perioden reicht das nicht.
-- Übergang: „Im Ausblick zeigen wir, wie wir bei allen drei Problemen gegensteuern.“
-- Quellen: Sammelbericht P2, TNB03, TNB06, TNB19, Marktforschung Nordamerika. Sammelbericht P3, TNB01, TNB03, TNB06, TNB16, Marktforschung Nordamerika und Südamerika. Umsatzwert der Fehlmenge selbst berechnet (Umsatz Südamerika 50,62 Mio. € / 104.374 Geräte).
--->
 
 ---
 layout: chapter-intro
@@ -711,21 +628,6 @@ source: 'TOPSIM-Sammelbericht P3, Unternehmen 1, TNB03, TNB11 und TNB2 (Marktfor
   Ein Indexpunkt brachte in P3 rund 4.400 Geräte: Ab 70 ist Kanada ausgelastet, 100 entspräche rund 444.000.
 </Callout>
 
-<!--
-Sprechzeit: ca. 1:00 Min.
-
-Frage des Aufsichtsrats: Wie lösen Sie das Absatzproblem?
-
-- Kernbotschaft: Wir müssen den Absatz steigern, und der Absatz folgt dem Competitiveness-Index. Den Index haben wir von 3 auf 21 gebracht. Unser Ziel: so schnell wie möglich Richtung 100, dem Grenzwert. U2 liegt schon bei 98. Weil Projekte über mehrere Perioden wirken und das Spiel bis P9 läuft, zahlt sich jeder früh gewonnene Punkt in jeder Folgeperiode aus. Deshalb investieren wir jetzt und nicht erst später.
-- Index 100 heißt: Image 100, Marktwissen 100 und keine Marktbarrieren mehr. Darum ist der Barrierenabbau so wichtig.
-- Die Markierung bei 70: Ab diesem Wert reicht die Nachfrage, um das Werk Kanada mit 300.000 Geräten voll auszulasten.
-- Index = 0,5 × Image + 0,5 × Marktwissen + Marktbarrieren. P3: 0,5 × 58 + 0,5 × 35 − 25 = 21,5.
-- Projekte P4 (Projektangebote P4): Universität (Marktwissen, 2,5 Mio. € je Periode P4–P6), PR-Abteilung (Image, 2,0 Mio. € je Periode P4–P6), Top-Arbeitgeber (Marktbarrieren, 3,5 Mio. € einmalig). Laut Angebot bis zu +15 Punkte für Image und Marktwissen und bis zu 10 Punkte weniger Barrieren. Dazu 4,0 Mio. € zweite Rate für den begleiteten Markteinstieg aus P3. Die drei P3-Projekte brachten +9 Image, +7 Marktwissen und 5 Punkte weniger Barrieren (TNB11).
-- Marktbarrieren: Sie sind unser größter Bremsklotz. Solange sie bei −25 bleiben, kommen wir selbst mit Image und Marktwissen 100 nicht über Index 75. Lokale Produktion senkt laut Teilnehmerhandbuch die Barrieren. In der Testrunde hat der Werkauftrag für Kanada die Barrieren schon in der Bauperiode um 10 Punkte gesenkt (−30 → −20), bevor das Werk produziert hat. Dazu kommt die Top-Arbeitgeber-Initiative, laut Angebot bis zu 10 Punkte. Zusammen von −25 auf bis zu −5. Die Wirkung im echten Spiel sehen wir erst im P4-Bericht.
-- Werbung und Vertrieb: In P3 hatte U2 11 Mio. € Werbung und 130 Vertriebsmitarbeitende, wir 5 Mio. € und 25.
-- Rechnung zum Callout: 94.871 Geräte bei Index 21,47 ergeben rund 4.400 Geräte je Indexpunkt (mit Markterwartung P4: 4.441). 70 × 4.441 = rund 310.000, 100 × 4.441 = rund 444.000. Das ist eine Rechenreferenz, keine Prognose. Konkurrenz und Marktvolumen können sich ändern. Über 300.000 Geräte hinaus liefern wir aus Deutschland oder Südamerika zu.
-- Übergang: „Wenn der Absatz wächst, brauchen wir die Geräte dafür.“
--->
 
 ---
 title: Woher kommen die Geräte?
@@ -776,17 +678,6 @@ source: 'TOPSIM-Sammelbericht P3, Unternehmen 1, TNB02, TNB06, TNB07 und TNB20 �
   Ohne Zukauf hätten wir in P4 weniger Geräte als in P3 verkauft. Kanada lohnt sich erst nahe der Vollauslastung.
 </Callout>
 
-<!--
-Sprechzeit: ca. 1:00 Min.
-
-Frage des Aufsichtsrats: Haben Sie genug Kapazität?
-
-- Oben P3: 590.379 Geräte verkauft, davon 503.000 aus der Fertigung und 87.379 aus dem Lager. Das Lager ist jetzt leer. Das Werk Deutschland schafft höchstens 550.000 Geräte, also 40.379 weniger als in P3 verkauft.
-- Unten P4: Deutschland läuft voll, dazu kommt die Fertigungskooperation 2 in Südamerika mit 220.000 Geräten zu 224 € je Gerät. Sie ist sofort verfügbar, läuft eine Periode und ist günstiger als unsere Herstellkosten (226,50 €) plus Fracht aus Europa (21 €). Die Mindestabnahme ist fix. Was Südamerika nicht abnimmt, liefern wir nach Nordamerika (16 € Fracht).
-- Rechts Kanada: Grundstück 7 + Gebäude 35 + Maschinen 20 = 62 Mio. €, eine Periode Vorlauf, Produktion ab P5. Fixkosten 10 Mio. € plus 3,75 Mio. € Abschreibung = 13,75 Mio. € je Periode. Je mehr Geräte, desto geringer der Fixkostenanteil: 80,88 € bei 170.000, 45,83 € bei 300.000 (Fixkostendegression).
-- Kritisch: Im Anlauf kostet ein Gerät aus Kanada in unserem Modell rund 359 € (Einstellung und Training von bis zu 380 Mitarbeitenden). Fertigungspartner in Nordamerika bieten 243–253 €. Kostengleichheit erst bei rund 280.000–300.000 Geräten. Deshalb muss der Absatz aus der vorigen Folie kommen.
-- Übergang: „Das Werk müssen wir finanzieren, und das wollen wir bewusst mit Fremdkapital tun.“
--->
 
 ---
 title: Wie finanzieren wir das Wachstum?
@@ -827,22 +718,6 @@ source: 'TOPSIM-Sammelbericht P3, Unternehmen 1, TNB01, TNB02, TNB04, TNB16 und 
   Nordamerika liegt bei −9,85&nbsp;Mio.&nbsp;€, Kanada ist im Anlauf teurer als ein Partner. Ab P5 fallen rund 14,7&nbsp;Mio.&nbsp;€ Werkfixkosten und Zinsen je Periode an, auch wenn der Absatz ausbleibt.
 </Callout>
 
-<!--
-Sprechzeit: ca. 1:00 Min.
-
-Frage des Aufsichtsrats: Warum verschulden Sie sich, wenn Sie Geld verdienen?
-
-- Gerade weil wir operativ gut verdienen. Unser eingesetztes Kapital verzinst sich mit 20,47 % (ROCE P3, Return on Capital Employed). Ein langfristiger Kredit kostet in P4 3,5 % minus 0,25 Pp. für Rating A = 3,25 %, nach 35 % Steuer rund 2,1 %.
-- Die eigentliche Hürde ist nicht der Kreditzins, sondern der WACC von 7,98 %: Auch unsere Eigenkapitalgeber erwarten eine Rendite, und mit mehr Schulden steigt ihr Risiko. Wert schaffen wir nur, wenn das neue Geschäft mehr als 7,98 % verdient (EVA P3: 15,66 Mio. €).
-- Leverage-Effekt: EK-Rendite = Gesamtkapitalrendite + (Gesamtkapitalrendite − Fremdkapitalzins) × FK/EK. Solange die Rendite über dem Zins liegt, steigt die EK-Rendite mit jedem Euro Fremdkapital. Unsere EK-Rendite lag in P3 bei 27,40 % (Vorperiode 16,85 %).
-- Finanzierungsbedarf: Das Werk wird bei Eröffnung in P5 bezahlt (62 Mio. €). Die Kasse lag Ende P3 bei 37,92 Mio. €. Unsere Modellrechnung ergibt einen Kreditbedarf von rund 25–30 Mio. €, je nach Absatz in P4. Ohne Kredit droht ein Überziehungskredit zu 10 %.
-- Spielraum: EK-Quote 69,4 %, Verbindlichkeiten 50 Mio. € (Wettbewerber 68–105 Mio. €), Rating A. Ungenutztes Geld bringt in Wertpapieren nur 2,5 %.
-- Risiko einordnen: Die 20,47 % sind ein Konzerndurchschnitt, und den verdient Europa (Regionsergebnis 49,17 Mio. € bei einem Betriebsergebnis von 39,49 Mio. €). Der Kredit fließt aber nach Nordamerika, und dort liegt das Regionsergebnis bei −9,85 Mio. €. Für den Hebel zählt die Rendite des neuen Geschäfts, nicht der Durchschnitt.
-- Fixkosten ab P5: Werk Kanada 10 Mio. € Fixkosten + 3,75 Mio. € Abschreibung + rund 1 Mio. € Zinsen (30 Mio. € × 3,25 %) = rund 14,7 Mio. € je Periode. Sie fallen unabhängig von der Absatzmenge an. Im Anlauf kostet ein Gerät aus Kanada in unserem Modell rund 359 €, ein Fertigungspartner in Nordamerika 243–253 €.
-- Das meint „der Hebel wirkt in beide Richtungen“: Steigt der Absatz, verteilen sich die Fixkosten auf mehr Geräte und die EK-Rendite steigt. Bleibt er aus, drücken dieselben Fixkosten das Ergebnis. Deshalb hängt alles an der Steigerung des Index auf der Folie „Wie steigern wir den Absatz?“.
-- Abschluss: „Unsere Strategie: Absatz über den Index steigern, Kapazität mit Kooperation und eigenem Werk sichern, das Wachstum mit günstigem Fremdkapital finanzieren. Vielen Dank.“
-- Quellen: Sammelbericht P3, TNB01 (Zinssätze, Rating), TNB04 (Regionsergebnisse), TNB16 (Branchenvergleich), TNB18 (EK-Rendite, ROCE, WACC, EVA), TNB02 (Werk Kanada). Kreditrahmen und Stückkosten im Anlauf aus eigener Planung.
--->
 
 ---
 layout: closing
