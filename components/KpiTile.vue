@@ -39,8 +39,6 @@ defineProps({
   display: flex;
   flex-direction: column;
   gap: 0.1rem;
-  padding-top: 0.5rem;
-  border-top: 1px solid var(--c-neutral);
 }
 
 .kpi-label {

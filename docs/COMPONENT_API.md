@@ -69,7 +69,7 @@ Use these existing layouts and components before considering new design primitiv
 - The first item opens the bridge, each further `value` is added to the running sum, and an item with `total: true` draws the running sum from zero. `highlight` marks the step the slide is about.
 
 ### `KpiTile`
-- Headline figure under a hairline. Props: `label`, `value` (preformatted string), `unit?`, `note?` (HTML allowed), `tone?: 'default' | 'positive' | 'negative'` (negative = orange value).
+- Headline figure without frame or rule. Props: `label`, `value` (preformatted string), `unit?`, `note?` (HTML allowed), `tone?: 'default' | 'positive' | 'negative'` (negative = orange value).
 - Use 2–4 tiles in `<div class="grid grid-cols-4 gap-6">`.
 
 ### `Callout`
