@@ -5,7 +5,7 @@ Die Zahlen stammen aus dem Entwurf und sind noch gegen den Sammelbericht P3 zu p
 
 ## Präsentation in fünf Kapiteln
 
-| Kapitel | Folien | Was der Aufsichtsrat hier erfährt | Zeit |
+| Kapitel | Inhaltsfolien | Was der Aufsichtsrat hier erfährt | Zeit |
 | --- | --- | --- | --- |
 | **Ziele** | 1 | Was wir erreichen wollen, wie die Ziele zusammenhängen und woran wir sie messen. | 2 Min. |
 | **Strategien** | 2–7 | **2** Produktentwicklung P1–P3. **3** Europa als Heimatmarkt. **4** Nordamerika-Einstieg mit eigenem Vertrieb in P2. **5** Anpassung in P3 anhand von Kundenpräferenzen und Wettbewerb mit U2. **6** Südamerika-Einstieg über einen Vertriebspartner in P3. **7** Versorgung beider Auslandsmärkte aus deutscher Produktion und Lagerbestand. | 9 Min. |
@@ -15,9 +15,11 @@ Die Zahlen stammen aus dem Entwurf und sind noch gegen den Sammelbericht P3 zu p
 
 Summe der angegebenen Zeiten: 16½ Min. (+ Ausblick). Vorgabe laut Einführung: 20 Min. pro Gruppe.
 
+Nach dem Inhaltsverzeichnis folgen die Ziele. Ab den Strategien beginnt jedes Hauptkapitel mit einer Gliederungsfolie. Die Einleitungen zu Produkt und Europa (2.1), Nordamerika (2.2) sowie Südamerika und Versorgung (2.3) gliedern das Strategiekapitel. Die Nummern in den Tabellen zählen die 11 Inhaltsfolien.
+
 ## Aufteilung
 
-| Person | Folien | Verantwortung |
+| Person | Inhaltsfolien | Verantwortung |
 | --- | --- | --- |
 | 1 | 1–3 | Ziele, Produktentwicklung und Europa |
 | 2 | 4–5 | Nordamerika vom Markteintritt bis zum Wettbewerbsvergleich |

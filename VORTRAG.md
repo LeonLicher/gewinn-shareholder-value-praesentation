@@ -4,12 +4,14 @@
 
 ## Aufteilung und Zeitplan
 
-| Sprecher | Folien | Thema | Zeit |
+| Sprecher | Inhaltsfolien | Thema | Zeit |
 | --- | --- | --- | --- |
-| Leon Licher | Titel, Agenda, 1–3 | Ziele, Produktentwicklung, Europa | ca. 5 Min. |
+| Leon Licher | Titel, Inhaltsverzeichnis, 1–3 | Ziele, Produktentwicklung, Europa | ca. 5 Min. |
 | Mathis Arends | 4–5 | Nordamerika: Eintritt P2, Anpassung P3 | ca. 3 Min. |
 | Daniel Fischer | 6–8 | Südamerika, Versorgung, regionale Bilanz | ca. 5 Min. |
 | Matteo Krandick | 9–11 | Konzernergebnis, Zusammenfassung, Ausblick | ca. 5 Min. |
+
+Die Abschnittsfolien „Nordamerika“ und „Südamerika und Versorgung“ markieren die Übergaben an Mathis und Daniel. Die Nummern zählen die 11 Inhaltsfolien.
 
 Personen 2–4 sind frei zugeordnet und können getauscht werden (Notizen in `slides.md` anpassen).
 

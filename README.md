@@ -9,15 +9,17 @@ Slidev-Präsentation für die Aufsichtsratssitzung von **Unternehmen 1** im Plan
 
 ## Aufbau
 
-| Folie | Kapitel | Inhalt |
+| Inhaltsfolie | Kapitel | Inhalt |
 | --- | --- | --- |
-| – | | Titel, Vorstellung, Agenda |
+| – | | Titel, Vorstellung, Inhaltsverzeichnis |
 | 1 | Ziele | Zielsystem und Messgrößen P0 → P3 |
 | 2–7 | Strategien | Produktentwicklung, Europa, Nordamerika (Eintritt P2, Anpassung P3), Südamerika (Partner P3), Versorgung |
 | 8–9 | Ergebnisse | Regionale Bilanz, Konzernergebnis mit Aktienkursvergleich |
 | 10 | Zusammenfassung | Was gut lief, wo wir nachsteuern |
 | 11 | Ausblick | Europa absichern, Südamerika verstetigen, Werk in Nordamerika? |
 | Anhang | | Branchenvergleich, wertorientierte Kennzahlen, Quellen |
+
+Das Inhaltsverzeichnis leitet zu den Zielen über. Ab den Strategien beginnt jedes Hauptkapitel mit einer Gliederungsfolie. Die Strategien gliedern sich in Produkt und Europa, Nordamerika sowie Südamerika und Versorgung. Jeder Abschnitt beginnt mit einer eigenen Einleitungsfolie.
 
 Gliederung und Aufteilung: `docs/GLIEDERUNG.md` · Zahlen: `docs/KENNZAHLEN.md` · Aufgabe: `docs/AUFGABE.md` · Sprechertext: `VORTRAG.md`.
 

@@ -21,7 +21,7 @@ defineProps({
   <div class="flex items-center gap-2.5">
     <OutlineBadge :number="number" :active="active" :disabled="disabled" :size="'sm'" />
     <span
-      class="text-lg"
+      class="text-lg font-medium"
       :class="{
         'text-fh-orange': active,
         'text-gray-400': disabled,

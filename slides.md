@@ -3,11 +3,14 @@ theme: default
 highlighter: shiki
 favicon: /images/favicon.png
 title: Aufsichtsratssitzung Unternehmen 1
+lang: de
+defaults:
+  useChapterHeading: true
 fonts:
   sans: 'Nunito Sans'
   serif: 'Nunito Sans'
   mono: 'Fira Code'
-  weights: '400, 500, 600,700'
+  weights: '400,600,700'
 presentationInfo:
   title: 'Aufsichtsratssitzung U1'
   subtitle: 'Ziele, Strategien und Ergebnisse bis Periode 3'
@@ -30,6 +33,7 @@ presentationInfo:
       title: 'Ausblick'
     - number: 6
       title: 'Anhang'
+      showInOutline: false
 ---
 layout: cover
 
@@ -39,17 +43,10 @@ title: Vorstellung
 ---
 
 ---
-title: Agenda
-subtitle: Aufsichtsratssitzung Unternehmen 1 · Stand Periode 3
+layout: chapter-intro
+title: Inhaltsverzeichnis
+chapter: 1
 ---
-
-<div class="agenda">
-  <div class="agenda-row"><NumberBadge :number="1" size="sm" /><span class="agenda-title">Ziele</span><span class="agenda-detail">Was wir erreichen wollen und woran wir es messen</span></div>
-  <div class="agenda-row"><NumberBadge :number="2" size="sm" /><span class="agenda-title">Strategien</span><span class="agenda-detail">Produkt, Europa, Nordamerika, Südamerika, Versorgung</span></div>
-  <div class="agenda-row"><NumberBadge :number="3" size="sm" /><span class="agenda-title">Ergebnisse</span><span class="agenda-detail">Regionen und Konzern in Periode 3</span></div>
-  <div class="agenda-row"><NumberBadge :number="4" size="sm" /><span class="agenda-title">Zusammenfassung</span><span class="agenda-detail">Was gut lief, wo wir nachsteuern</span></div>
-  <div class="agenda-row"><NumberBadge :number="5" size="sm" /><span class="agenda-title">Ausblick</span><span class="agenda-detail">Was wir ab Periode 4 prüfen und steuern</span></div>
-</div>
 
 <!--
 Kurz: Wir berichten dem Aufsichtsrat zum Stand nach Periode 3. Fünf Kapitel, wie in der Einführung vorgegeben. Die Zahlen stammen aus den TOPSIM-Sammelberichten; Details stehen im Anhang.
@@ -111,9 +108,23 @@ Quelle: Sammelberichte P0 und P3, TNB01.
 -->
 
 ---
-title: Produktentwicklung P1–P3
-subtitle: Früh in Technologie und Ökologie investiert, in P3 bewusst pausiert
+layout: chapter-intro
+title: Kapitel 2 – Strategien
 chapter: 2
+---
+
+---
+layout: section
+title: 2.1 Produkt und Europa
+chapter: 2
+lead: Produktentwicklung und Position im Heimatmarkt
+---
+
+---
+title: Produktentwicklung P1–P3
+subtitle: Produktentwicklung P1–P3 und Investitionen in Technologie und Ökologie
+chapter: 2
+section: Produkt und Europa
 ---
 
 <Columns columns="1.05fr 0.95fr" gap="1.75rem">
@@ -171,8 +182,9 @@ Sprecher: Leon Licher · ca. 1,5 Min.
 
 ---
 title: Europa als Heimatmarkt
-subtitle: Wichtigste Ertragsquelle mit stärkster Position – aber sinkendem Absatz
+subtitle: Europa als wichtigste Ertragsquelle bei sinkendem Absatz
 chapter: 2
+section: Produkt und Europa
 ---
 
 <div class="grid grid-cols-4 gap-3">
@@ -222,9 +234,17 @@ Quelle: Sammelberichte P0–P3, TNB01, TNB03, TNB2 (Marktforschung Europa).
 -->
 
 ---
-title: Nordamerika – Markteintritt in P2
-subtitle: Eigener Vertrieb in einem großen, technologieorientierten Markt
+layout: section
+title: 2.2 Nordamerika
 chapter: 2
+lead: Markteintritt mit eigenem Vertrieb und Anpassung in P3
+---
+
+---
+title: Nordamerika – Markteintritt in P2
+subtitle: Nordamerika – Markteintritt mit eigenem Vertrieb in P2
+chapter: 2
+section: Nordamerika
 ---
 
 <div class="grid grid-cols-4 gap-3">
@@ -274,8 +294,9 @@ Sprecher: Mathis Arends · ca. 1,5 Min.
 
 ---
 title: Nordamerika – Anpassung in P3
-subtitle: Kundenpräferenzen und Wettbewerb mit U2 bestimmen den Kurs
+subtitle: Nordamerika – Anpassung an Kundenpräferenzen und Wettbewerb in P3
 chapter: 2
+section: Nordamerika
 ---
 
 <Columns columns="1.15fr 0.85fr" gap="1.75rem">
@@ -326,9 +347,17 @@ Sprecher: Mathis Arends · ca. 1,5 Min.
 -->
 
 ---
-title: Südamerika – Markteintritt in P3
-subtitle: Einstieg über einen Vertriebspartner
+layout: section
+title: 2.3 Südamerika und Versorgung
 chapter: 2
+lead: Markteintritt über einen Partner und Belieferung aus Deutschland
+---
+
+---
+title: Südamerika – Markteintritt in P3
+subtitle: Südamerika – Markteintritt über einen Vertriebspartner in P3
+chapter: 2
+section: Südamerika und Versorgung
 ---
 
 <div class="grid grid-cols-4 gap-3">
@@ -380,8 +409,9 @@ Sprecher: Daniel Fischer · ca. 1,5 Min.
 
 ---
 title: Versorgung der Auslandsmärkte
-subtitle: Ein Werk in Deutschland beliefert drei Märkte – Lager vollständig abgebaut
+subtitle: Versorgung der Auslandsmärkte aus dem Werk in Deutschland
 chapter: 2
+section: Südamerika und Versorgung
 ---
 
 <Columns columns="1.45fr 0.55fr" gap="1.5rem">
@@ -416,8 +446,14 @@ Sprecher: Daniel Fischer · ca. 1,5 Min.
 -->
 
 ---
+layout: chapter-intro
+title: Kapitel 3 – Ergebnisse
+chapter: 3
+---
+
+---
 title: Regionale Bilanz P3
-subtitle: Europa trägt das Ergebnis – Nordamerika durch Anlaufprojekte belastet
+subtitle: Regionale Bilanz P3 – Europa trägt das Ergebnis
 chapter: 3
 ---
 
@@ -481,7 +517,7 @@ Quelle: Sammelbericht P3, TNB03, TNB04, TNB19.
 
 ---
 title: Konzernergebnis P3
-subtitle: Die Wende in P3 – Überschuss über Plan, Aktienkurs von Platz 5 auf Platz 2
+subtitle: Konzernergebnis P3 – Überschuss über Plan und Aktienkurs auf Platz 2
 chapter: 3
 ---
 
@@ -533,6 +569,12 @@ Sprecher: Matteo Krandick · ca. 2 Min.
 -->
 
 ---
+layout: chapter-intro
+title: Kapitel 4 – Zusammenfassung
+chapter: 4
+---
+
+---
 title: Zusammenfassung
 subtitle: Was gut lief – und wo wir nachsteuern müssen
 chapter: 4
@@ -581,8 +623,14 @@ Sprecher: Matteo Krandick · ca. 1,5 Min.
 -->
 
 ---
+layout: chapter-intro
+title: Kapitel 5 – Ausblick
+chapter: 5
+---
+
+---
 title: Ausblick ab Periode 4
-subtitle: Was wir prüfen und steuern
+subtitle: Was wir ab Periode 4 prüfen und steuern
 chapter: 5
 ---
 

@@ -25,11 +25,11 @@ const info = $slidev.configs?.presentationInfo || {
           {{ info.semester }}
         </p>
 
-        <h1 class="text-[4rem] leading-[0.95] font-black text-fh-navy tracking-tight mb-6">
+        <h1 class="text-[4.75rem] leading-[0.95] font-black text-fh-navy tracking-tight mb-6">
           {{ info.title }}
         </h1>
 
-        <h2 class="text-3xl font-normal text-fh-slate leading-snug max-w-2xl">
+        <h2 class="text-3xl font-normal text-fh-slate leading-snug max-w-xl">
           {{ info.subtitle }}
         </h2>
       </div>

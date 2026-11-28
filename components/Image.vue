@@ -12,7 +12,7 @@ const props = defineProps({
   maxWidth: { type: String, default: '100%' },
   figureId: { type: String, default: '' },
   height: { type: String, default: 'auto' },
-  captionAlign: { type: String as () => 'left' | 'center' | 'right', default: 'left' }
+  captionAlign: { type: String as () => 'left' | 'center' | 'right', default: 'center' }
 })
 
 const { registerFigure } = useFigures()
@@ -59,7 +59,7 @@ const figureInfo =
 .image-figure {
   display: inline-flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
   margin: 0;
   width: fit-content;
   max-width: 100%;
@@ -73,7 +73,7 @@ const figureInfo =
   width: 100%;
   max-width: 100%;
   object-fit: contain;
-  object-position: left;
+  object-position: center;
   min-height: 0;
   flex-shrink: 1;
 }

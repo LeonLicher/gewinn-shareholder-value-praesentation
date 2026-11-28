@@ -19,9 +19,17 @@ Use these existing layouts and components before considering new design primitiv
 - Expects per-slide `chapter` in frontmatter.
 - Renders chapter progress with `ChapterOutline`.
 
+### `section`
+- Uses per-slide `title`, `chapter` and optional `lead`.
+- Shows the chapter name in the header and the section title in large type.
+
 ### `default`
 - Uses per-slide `title`, `subtitle`, `chapter`.
 - Wraps content in `SlideLayout` (header, divider, footer, footnotes).
+- With `useChapterHeading: true`, displays the chapter name as the main heading and the slide topic as the subtitle. Chapters hidden from the outline keep their own headings.
+
+### `narrow`
+- Uses the same header and footer as `default`, with a narrower body for text and outlines.
 
 ### `closing`
 - Shows “Vielen Dank” and “Gibt es noch Fragen?” with `CoverLogo` and `CoverBackdrop`.
@@ -94,7 +102,7 @@ Use these existing layouts and components before considering new design primitiv
   - `title?: string`, `alt?: string`, `caption?: string`, `source?: string`
   - `width?: string`, `maxWidth?: string`, `height?: string`
   - `figureId?: string`
-  - `captionAlign?: 'left' | 'center' | 'right'`
+  - `captionAlign?: 'left' | 'center' | 'right'` (default `center`)
 - Registers figure numbering when `caption` or `source` is set.
 
 ### `FigureList`
@@ -121,8 +129,9 @@ Use these existing layouts and components before considering new design primitiv
 - Optional slot below table.
 
 ### `ChapterOutline`
-- Props: `chapter: number` (required)
-- Reads chapter labels from `presentationInfo.chapters`.
+- Reads `number` and `title` from `presentationInfo.chapters`.
+- Highlights the optional `chapter: number`.
+- Chapters with `showInOutline: false` are omitted from the outline.
 
 ### `Outline`
 - Slot: outline item components
@@ -139,7 +148,8 @@ Use these existing layouts and components before considering new design primitiv
 - Slot: title override
 
 ### `SlideLayout`
-- Props: `title?: string`, `subtitle?: string`
+- Props: `title?: string`, `subtitle?: string`, `frontmatter?: object`, `narrow?: boolean`
+- `centerContent: true` in frontmatter centers the body vertically when it fits.
 - Slot: slide body
 
 ### `Todo`

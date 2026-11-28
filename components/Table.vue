@@ -11,9 +11,9 @@ try {
 }
 
 const paddingMap = {
-  sm: 'py-0.5 px-1',
-  md: 'py-1.5 px-1.5',
-  lg: 'py-2.25 px-2.25'
+  sm: 'px-1.5 py-0.5',
+  md: 'px-2 py-1.5',
+  lg: 'px-2.5 py-2'
 }
 
 const accentMap = {
@@ -27,9 +27,9 @@ const borderMap = {
 }
 
 const fontSizeMap = {
-  sm: 'text-xs',
-  md: 'text-xs',
-  lg: 'text-sm'
+  sm: 'text-[0.8rem] leading-[1.3]',
+  md: 'text-[0.88rem] leading-[1.38]',
+  lg: 'text-[0.94rem] leading-[1.4]'
 }
 
 const props = defineProps({
@@ -93,7 +93,7 @@ const getColumnWidth = (index, header) => {
 
 <template>
   <figure class="table-figure">
-    <table :class="['w-full border-collapse leading-relaxed text-gray-700', fontSize]">
+    <table :class="['w-full border-collapse text-gray-800', fontSize]">
       <colgroup>
         <col
           v-for="(header, index) in headers"
@@ -102,11 +102,15 @@ const getColumnWidth = (index, header) => {
         />
       </colgroup>
       <thead>
-        <tr :class="['border-b-2', accentBorder]">
+        <tr :class="['border-b', accentBg, accentBorder]">
           <th
             v-for="(header, index) in headers"
             :key="index"
-            :class="[cellPadding, 'text-left font-semibold text-gray-800']"
+            scope="col"
+            :class="[
+              cellPadding,
+              'border-r border-gray-300 text-left text-[0.8rem] font-semibold tracking-[0.01em] text-fh-dark-blue last:border-r-0'
+            ]"
           >
             {{ getHeaderText(header) }}
           </th>
@@ -117,7 +121,7 @@ const getColumnWidth = (index, header) => {
           v-for="(row, rowIndex) in rows"
           :key="rowIndex"
           :class="[
-            rowIndex % 2 === 0 ? accentBg : 'bg-white',
+            rowIndex % 2 === 0 ? 'bg-gray-50' : 'bg-white',
             'highlight-row',
             isRowHighlighted(rowIndex) && 'highlighted'
           ]"
@@ -125,7 +129,7 @@ const getColumnWidth = (index, header) => {
           <td
             v-for="(cell, cellIndex) in row"
             :key="cellIndex"
-            :class="[cellPadding, 'align-top text-gray-700']"
+            :class="[cellPadding, 'border-r border-gray-300 align-top last:border-r-0']"
             v-html="cell"
           ></td>
         </tr>
@@ -143,8 +147,9 @@ const getColumnWidth = (index, header) => {
 
 .table-caption {
   margin-top: 0.5rem;
-  font-size: 0.7rem;
-  color: #9ca3af;
+  font-size: 0.74rem;
+  line-height: 1.3;
+  color: #6b7280;
   font-style: italic;
 }
 

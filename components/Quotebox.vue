@@ -8,11 +8,11 @@ defineProps({
 </script>
 
 <template>
-  <div class="bg-gray-100 border-l-4 border-fh-blue py-2 px-3 relative">
-    <p class="text-gray-700 m-0 pr-20" style="font-size: 0.9rem">
+  <div class="bg-gray-100 border-l-4 border-fh-blue py-2.5 px-4 relative">
+    <p class="text-gray-700 text-base leading-normal m-0 pr-24">
       <slot />
     </p>
-    <span v-if="source" class="absolute bottom-2 right-3 text-gray-500" style="font-size: 0.7rem">
+    <span v-if="source" class="absolute bottom-3 right-4 text-gray-500 text-xs">
       {{ source }}
     </span>
   </div>
