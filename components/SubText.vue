@@ -1,5 +1,18 @@
 <template>
-  <span class="mt-0.5 block w-full text-[0.9rem] leading-[1.38] text-gray-500">
+  <span class="subtext">
     <slot />
   </span>
 </template>
+
+<style scoped>
+.subtext {
+  display: block;
+  width: 100%;
+  margin-top: 0.18rem;
+  color: var(--c-detail);
+  font-size: 0.84rem;
+  font-weight: 400;
+  line-height: 1.42;
+  text-wrap: pretty;
+}
+</style>

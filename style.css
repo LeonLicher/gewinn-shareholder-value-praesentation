@@ -5,6 +5,7 @@
   --c-ink: #10245e;
   --c-text: #1f2937;
   --c-muted: #6b7280;
+  --c-detail: #4b5563;
   --c-slate: #4a6f94;
   --c-line: #dfe3ea;
   --c-blue: #0066b3;
@@ -36,6 +37,94 @@
   color: var(--c-muted);
   font-size: 0.74rem;
   line-height: 1.35;
+}
+
+/* Shared list look for BulletedList and NumberedList: neutral lead statement,
+   detail line below, a quiet marker on the middle of the first line. Lists stay
+   free of accent colour so they do not compete with tables and charts.
+   The doubled class keeps the theme's default list styles out. */
+.clean-list.clean-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.clean-list.clean-list li {
+  position: relative;
+  display: block;
+  margin: 0;
+  padding: 0 0 0 1rem;
+  color: var(--c-text);
+  font-size: 0.92rem;
+  font-weight: 400;
+  line-height: 1.42;
+  list-style: none;
+}
+
+.clean-list.clean-list li::before {
+  content: '';
+  position: absolute;
+  top: 0.5rem;
+  left: 0;
+  width: 0.3rem;
+  height: 0.3rem;
+  background: var(--c-slate);
+}
+
+/* Lead statement of an item. */
+.clean-list > li > :is(b, strong):first-child {
+  display: block;
+  color: var(--c-text);
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.32;
+}
+
+.clean-list.is-numbered > li {
+  padding-left: 1.7rem;
+  counter-increment: clean-item;
+}
+
+.clean-list.is-numbered > li::before {
+  content: counter(clean-item);
+  top: 0.08rem;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 1.14rem;
+  height: 1.14rem;
+  border-radius: 50%;
+  background: var(--c-tint);
+  color: var(--c-slate);
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Second level: smaller, grey marker. */
+.clean-list.clean-list li > :is(ul, ol) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.clean-list.clean-list li li {
+  color: var(--c-detail);
+  font-size: 0.84rem;
+}
+
+.clean-list.clean-list li li::before {
+  top: 0.48rem;
+  width: 0.24rem;
+  height: 0.24rem;
+  background: var(--c-neutral);
 }
 
 .slidev-code,

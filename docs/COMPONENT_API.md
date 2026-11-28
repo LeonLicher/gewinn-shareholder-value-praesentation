@@ -87,9 +87,11 @@ Use these existing layouts and components before considering new design primitiv
 ### `BulletedList`
 - Props: `title?: string`
 - Slot: list items (`<li>` expected)
+- Start an item with `<b>` for the lead statement and add the detail as `<SubText>`. The look is shared with
+  `NumberedList` (`.clean-list` in `style.css`).
 
 ### `NumberedList`
-- Props: `title?: string`, `size?: 'sm' | 'md'`, `start?: number`
+- Props: `title?: string`, `size?: 'sm' | 'md'` (kept for compatibility, no visual effect), `start?: number`
 - Slot: list items (`<li>` expected)
 
 ### `Text`

@@ -246,7 +246,7 @@ source: 'TOPSIM-Sammelbericht P2, Unternehmen 1, TNB01, TNB03, TNB04, TNB06, TNB
 ---
 
 <Columns columns="1fr 1fr" gap="2.5rem">
-  <div class="flex flex-col gap-5">
+  <div class="flex flex-col gap-9">
     <BulletedList title="Warum Nordamerika – und wie?">
       <li>
         <b>Großer Markt, passende Kunden</b>
@@ -265,9 +265,6 @@ source: 'TOPSIM-Sammelbericht P2, Unternehmen 1, TNB01, TNB03, TNB04, TNB06, TNB
       <li>
         <b>Zu wenig Werbung</b>
         <SubText>4 Mio. € gegenüber 11 Mio. € bei U2 – Werbung zählt hier viel</SubText>
-      </li>
-      <li>
-        <b>47.739 Stück blieben auf Lager</b>
       </li>
     </BulletedList>
   </div>
