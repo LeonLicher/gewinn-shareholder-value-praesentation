@@ -17,9 +17,9 @@ const props = defineProps({
 })
 
 const WIDTH = 640
-const HEIGHT = 270
-const SOURCE = { x: 8, y: 62, w: 178, h: 146 }
-const TARGET = { x: 448, w: 184, h: 66 }
+const HEIGHT = 322
+const SOURCE = { x: 2, y: 86, w: 184, h: 150 }
+const TARGET = { x: 448, w: 190, h: 76 }
 
 const maxVolume = computed(() => Math.max(...props.targets.map(t => t.volume || 0), 1))
 
@@ -117,9 +117,9 @@ const cross = computed(() =>
 
     <g v-for="node in nodes" :key="node.title">
       <rect :x="TARGET.x" :y="node.y" :width="TARGET.w" :height="TARGET.h" rx="6" class="target" />
-      <text :x="TARGET.x + 12" :y="node.y + 20" class="target-title">{{ node.title }}</text>
-      <text :x="TARGET.x + 12" :y="node.y + 42" class="target-value">{{ node.value }}</text>
-      <text v-if="node.note" :x="TARGET.x + 12" :y="node.y + 58" class="target-note">
+      <text :x="TARGET.x + 14" :y="node.y + 23" class="target-title">{{ node.title }}</text>
+      <text :x="TARGET.x + 14" :y="node.y + 46" class="target-value">{{ node.value }}</text>
+      <text v-if="node.note" :x="TARGET.x + 14" :y="node.y + 64" class="target-note">
         {{ node.note }}
       </text>
     </g>
@@ -160,7 +160,7 @@ const cross = computed(() =>
 
 .link-sub {
   fill: #6b7280;
-  font-size: 10.5px;
+  font-size: 11px;
   text-anchor: end;
 }
 
@@ -185,27 +185,25 @@ const cross = computed(() =>
 }
 
 .target {
-  fill: #f3f5f8;
-  stroke: #dfe3ea;
+  fill: #ffffff;
+  stroke: #c5ccd6;
 }
 
 .target-title {
   fill: #4a6f94;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
 }
 
 .target-value {
   fill: #10245e;
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 800;
 }
 
 .target-note {
   fill: #6b7280;
-  font-size: 10px;
+  font-size: 11px;
 }
 
 .cross {

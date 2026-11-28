@@ -12,16 +12,26 @@ defineProps({
 </script>
 
 <template>
-  <div class="footnote-item flex gap-1.5 items-start">
-    <span class="text-fh-blue text-[9px] leading-tight">{{ number }}</span>
-    <span class="text-gray-600 text-[9px] leading-tight flex-1">
+  <p class="footnote-item">
+    <span class="footnote-number">{{ number }}</span>
+    <span>
       <slot>{{ text }}</slot>
     </span>
-  </div>
+  </p>
 </template>
 
 <style scoped>
 .footnote-item {
+  display: flex;
+  gap: 0.375rem;
+  margin: 0;
+  color: #4b5563;
+  font-size: 9px;
   line-height: 1.3;
+}
+
+.footnote-number {
+  color: var(--c-blue);
+  font-variant-numeric: tabular-nums;
 }
 </style>

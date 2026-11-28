@@ -1,5 +1,18 @@
 :root {
   --slide-padding-x: 2.5rem;
+
+  /* Body palette: one ink, one accent, one warning tone, the rest is neutral. */
+  --c-ink: #10245e;
+  --c-text: #1f2937;
+  --c-muted: #6b7280;
+  --c-slate: #4a6f94;
+  --c-line: #dfe3ea;
+  --c-blue: #0066b3;
+  --c-blue-soft: #a9c7e8;
+  --c-orange: #f79646;
+  --c-orange-ink: #c9560f;
+  --c-neutral: #c5ccd6;
+  --c-tint: #eef4fa;
 }
 
 .slide-padding-x {
@@ -8,6 +21,21 @@
 
 .columns > * {
   min-width: 0;
+}
+
+/* Shared caption style for every chart component. */
+.chart-title {
+  color: var(--c-ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.chart-note {
+  margin: 0;
+  color: var(--c-muted);
+  font-size: 0.74rem;
+  line-height: 1.35;
 }
 
 .slidev-code,

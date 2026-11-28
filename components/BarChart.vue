@@ -29,6 +29,11 @@ const props = defineProps({
   labelWidth: {
     type: String,
     default: '7.5rem'
+  },
+  size: {
+    type: String,
+    default: 'md',
+    validator: v => ['md', 'lg'].includes(v)
   }
 })
 
@@ -70,11 +75,17 @@ const bars = computed(() =>
       text: `${format(item.value)}${props.unit ? ` ${props.unit}` : ''}`,
       barStyle: { left: `${left}%`, width: `${width}%` },
       valueStyle: negative
-        ? { right: `${100 - left}%`, paddingRight: '0.4rem' }
-        : { left: `${left + width}%`, paddingLeft: '0.4rem' }
+        ? { right: `${100 - left}%`, paddingRight: '0.45rem' }
+        : { left: `${left + width}%`, paddingLeft: '0.45rem' }
     }
   })
 )
+
+// Room for the value label next to the longest bar.
+const valueRoom = computed(() => {
+  const longest = Math.max(...bars.value.map(bar => bar.text.length))
+  return `${(longest * (props.size === 'lg' ? 0.56 : 0.5) + 0.7).toFixed(2)}rem`
+})
 
 const ariaLabel = computed(
   () =>
@@ -83,28 +94,35 @@ const ariaLabel = computed(
 </script>
 
 <template>
-  <figure class="bar-chart" role="img" :aria-label="ariaLabel">
-    <figcaption v-if="title" class="bar-title">{{ title }}</figcaption>
-    <div
-      v-for="bar in bars"
-      :key="bar.label"
-      class="bar-row"
-      :style="{ gridTemplateColumns: `${labelWidth} 1fr` }"
-    >
-      <div class="bar-label" :class="{ 'is-muted': bar.muted }">
-        {{ bar.label }}
-        <span v-if="bar.sub" class="bar-sub">{{ bar.sub }}</span>
-      </div>
-      <div class="bar-track" :class="{ 'has-negative': hasNegative }">
-        <div class="bar-inner">
-          <div class="bar-zero" :style="{ left: `${zero}%` }" />
-          <div
-            class="bar"
-            :class="{ 'is-negative': bar.negative, 'is-muted': bar.muted }"
-            :style="bar.barStyle"
-            :title="`${bar.label}: ${bar.text}`"
-          />
-          <span class="bar-value" :style="bar.valueStyle">{{ bar.text }}</span>
+  <figure class="bar-chart" :class="`is-${size}`" role="img" :aria-label="ariaLabel">
+    <figcaption v-if="title" class="chart-title">{{ title }}</figcaption>
+    <div class="bar-rows">
+      <div
+        v-for="bar in bars"
+        :key="bar.label"
+        class="bar-row"
+        :style="{ gridTemplateColumns: `${labelWidth} 1fr` }"
+      >
+        <div class="bar-label" :class="{ 'is-muted': bar.muted }">
+          {{ bar.label }}
+          <span v-if="bar.sub" class="bar-sub">{{ bar.sub }}</span>
+        </div>
+        <div
+          class="bar-track"
+          :style="{ paddingRight: valueRoom, paddingLeft: hasNegative ? valueRoom : '0' }"
+        >
+          <div class="bar-inner">
+            <div class="bar-zero" :style="{ left: `${zero}%` }" />
+            <div
+              class="bar"
+              :class="{ 'is-negative': bar.negative, 'is-muted': bar.muted }"
+              :style="bar.barStyle"
+              :title="`${bar.label}: ${bar.text}`"
+            />
+            <span class="bar-value" :class="{ 'is-muted': bar.muted }" :style="bar.valueStyle">{{
+              bar.text
+            }}</span>
+          </div>
         </div>
       </div>
     </div>
@@ -115,90 +133,95 @@ const ariaLabel = computed(
 .bar-chart {
   display: flex;
   flex-direction: column;
-  gap: 0.45rem;
+  gap: 0.5rem;
   margin: 0;
+  --bar-height: 1.15rem;
+  --row-gap: 0.5rem;
+  --label-size: 0.84rem;
+  --value-size: 0.82rem;
 }
 
-.bar-title {
-  margin-bottom: 0.15rem;
-  color: #4a6f94;
-  font-size: 0.8rem;
-  font-weight: 600;
+.bar-chart.is-lg {
+  --bar-height: 1.9rem;
+  --row-gap: 0.85rem;
+  --label-size: 0.95rem;
+  --value-size: 0.95rem;
+}
+
+.bar-rows {
+  display: flex;
+  flex-direction: column;
 }
 
 .bar-row {
   display: grid;
   align-items: center;
-  column-gap: 0.75rem;
+  column-gap: 0.7rem;
 }
 
 .bar-label {
   display: flex;
   flex-direction: column;
-  color: #10245e;
-  font-size: 0.82rem;
+  color: var(--c-ink);
+  font-size: var(--label-size);
   font-weight: 600;
   line-height: 1.2;
-  text-align: right;
 }
 
 .bar-label.is-muted {
-  color: #6b7280;
+  color: var(--c-muted);
   font-weight: 500;
 }
 
 .bar-sub {
-  color: #6b7280;
-  font-size: 0.68rem;
+  color: var(--c-muted);
+  font-size: 0.82em;
   font-weight: 400;
-}
-
-.bar-track {
-  padding-inline: 0.1rem 4.75rem;
-}
-
-.bar-track.has-negative {
-  padding-left: 4.75rem;
 }
 
 .bar-inner {
   position: relative;
-  height: 1.5rem;
+  height: calc(var(--bar-height) + var(--row-gap));
 }
 
 .bar-zero {
   position: absolute;
-  top: -0.2rem;
-  bottom: -0.2rem;
+  top: 0;
+  bottom: 0;
   width: 1px;
   background: #9ca3af;
 }
 
 .bar {
   position: absolute;
-  top: 0.2rem;
-  bottom: 0.2rem;
-  border-radius: 0 4px 4px 0;
-  background: #0066b3;
+  top: calc(var(--row-gap) / 2);
+  bottom: calc(var(--row-gap) / 2);
+  border-radius: 0 3px 3px 0;
+  background: var(--c-blue);
 }
 
 .bar.is-negative {
-  border-radius: 4px 0 0 4px;
-  background: #f79646;
+  border-radius: 3px 0 0 3px;
+  background: var(--c-orange);
 }
 
 .bar.is-muted {
-  background: #c5ccd6;
+  background: var(--c-neutral);
 }
 
 .bar-value {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  color: #10245e;
-  font-size: 0.78rem;
-  font-weight: 600;
+  color: var(--c-ink);
+  font-size: var(--value-size);
+  font-weight: 700;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
+}
+
+.bar-value.is-muted {
+  color: #4b5563;
+  font-weight: 500;
 }
 </style>

@@ -55,7 +55,7 @@ provide('footnotes', footnotes)
       <slot />
     </div>
 
-    <FootnoteList :divider-length="25" />
+    <FootnoteList />
 
     <Footer
       :presentation="frontmatter?.presentation"

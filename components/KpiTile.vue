@@ -39,40 +39,40 @@ defineProps({
   display: flex;
   flex-direction: column;
   gap: 0.1rem;
-  padding: 0.55rem 0.8rem 0.6rem;
-  border-left: 3px solid #0066b3;
-  background: #f3f5f8;
-}
-
-.kpi-tile.is-negative {
-  border-left-color: #f79646;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--c-neutral);
 }
 
 .kpi-label {
-  color: #4a6f94;
-  font-size: 0.72rem;
+  color: var(--c-slate);
+  font-size: 0.76rem;
   font-weight: 600;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
+  line-height: 1.25;
 }
 
 .kpi-value {
-  color: #10245e;
-  font-size: 1.65rem;
+  color: var(--c-ink);
+  font-size: 1.7rem;
   font-weight: 800;
   line-height: 1.15;
+  letter-spacing: -0.01em;
   font-variant-numeric: tabular-nums;
 }
 
+.kpi-tile.is-negative .kpi-value {
+  color: var(--c-orange-ink);
+}
+
 .kpi-unit {
-  margin-left: 0.25rem;
-  font-size: 0.95rem;
+  margin-left: 0.3rem;
+  font-size: 0.9rem;
   font-weight: 600;
+  letter-spacing: 0;
 }
 
 .kpi-note {
-  color: #6b7280;
-  font-size: 0.72rem;
+  color: var(--c-muted);
+  font-size: 0.76rem;
   line-height: 1.3;
 }
 </style>
