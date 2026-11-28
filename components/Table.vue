@@ -1,5 +1,5 @@
 <script setup>
-import { ref } from 'vue'
+import { nextTick, onMounted, ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 let clicks
@@ -85,12 +85,42 @@ const getColumnWidth = (index, header) => {
 }
 
 const isRich = cell => cell !== null && typeof cell === 'object'
+
+// Figure columns are centred under their header, while the figures inside stay
+// right-aligned to each other: every value of a column sits in a box as wide as
+// the widest value of that column.
+// Words in such a column (e.g. "Kooperation") are simply centred.
+const isFigureCol = index => index > 0 && alignOf(index) === 'right'
+const isFigure = cell =>
+  typeof cell === 'string' && /^[\d\s.,:/%€Ø+\-−–]+$/.test(cell.replace(/<[^>]*>/g, ''))
+const tableEl = ref(null)
+
+const alignFigureColumns = () => {
+  const root = tableEl.value
+  if (!root) return
+  const boxes = [...root.querySelectorAll('.figure-box')]
+  boxes.forEach(box => (box.style.minWidth = ''))
+  const widest = {}
+  boxes.forEach(box => {
+    const col = box.dataset.col
+    widest[col] = Math.max(widest[col] ?? 0, box.offsetWidth)
+  })
+  boxes.forEach(box => (box.style.minWidth = `${widest[box.dataset.col]}px`))
+}
+
+onMounted(async () => {
+  await nextTick()
+  alignFigureColumns()
+  await document.fonts?.ready
+  alignFigureColumns()
+})
 const barWidth = cell => `${Math.max(0, Math.min(1, cell.bar)) * 100}%`
 </script>
 
 <template>
   <figure class="table-figure">
     <table
+      ref="tableEl"
       class="data-table"
       :class="`is-${size}`"
       :style="rowPadding ? { '--cell-y': rowPadding } : undefined"
@@ -108,7 +138,10 @@ const barWidth = cell => `${Math.max(0, Math.min(1, cell.bar)) * 100}%`
             v-for="(header, index) in headers"
             :key="index"
             scope="col"
-            :class="[`is-${alignOf(index)}`, { 'is-own': index === highlightCol }]"
+            :class="[
+              isFigureCol(index) ? 'is-center' : `is-${alignOf(index)}`,
+              { 'is-own': index === highlightCol }
+            ]"
           >
             {{ getHeaderText(header) }}
           </th>
@@ -126,7 +159,10 @@ const barWidth = cell => `${Math.max(0, Math.min(1, cell.bar)) * 100}%`
           <td
             v-for="(cell, cellIndex) in row"
             :key="cellIndex"
-            :class="[`is-${alignOf(cellIndex)}`, { 'is-own': cellIndex === highlightCol }]"
+            :class="[
+              isFigureCol(cellIndex) && !isRich(cell) ? 'is-center' : `is-${alignOf(cellIndex)}`,
+              { 'is-own': cellIndex === highlightCol }
+            ]"
           >
             <span v-if="isRich(cell)" class="rich">
               <span v-if="cell.dots != null" class="dots" aria-hidden="true">
@@ -137,6 +173,12 @@ const barWidth = cell => `${Math.max(0, Math.min(1, cell.bar)) * 100}%`
               </span>
               <span v-if="cell.text" v-html="cell.text" />
             </span>
+            <span
+              v-else-if="isFigureCol(cellIndex) && isFigure(cell)"
+              class="figure-box"
+              :data-col="cellIndex"
+              v-html="cell"
+            />
             <span v-else v-html="cell" />
           </td>
         </tr>
@@ -225,6 +267,12 @@ tbody tr.is-total td {
 
 tbody tr.highlighted td {
   background: #fff7ed;
+}
+
+.figure-box {
+  display: inline-block;
+  text-align: right;
+  white-space: nowrap;
 }
 
 .rich {

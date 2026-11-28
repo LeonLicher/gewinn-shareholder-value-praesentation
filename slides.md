@@ -783,29 +783,40 @@ chapter: 6
 source: 'TOPSIM-Sammelberichte P1–P3, Unternehmen 1, TNB16 (Geschäftsberichte der Branche)'
 ---
 
-<Table
-  :headers="['P3', 'U1', 'U2', 'U3', 'U4', 'U5']"
-  :rows="[
-    ['Umsatz [Mio. €]', '306,25', '371,23', '358,60', '405,72', '361,34'],
-    ['Betriebsergebnis [Mio. €]', '39,49', '37,48', '36,44', '44,25', '37,68'],
-    ['EBIT-Marge [%]', '12,90', '10,10', '10,16', '10,91', '10,43'],
-    ['Periodenüberschuss [Mio. €]', '24,37', '22,32', '21,30', '26,54', '21,62'],
-    ['Überschuss kumuliert P1–P3 [Mio. €]', '48,61', '68,10', '82,04', '86,57', '93,38'],
-    ['Umsatzrendite [%]', '7,96', '6,01', '5,94', '6,54', '5,98'],
-    ['Aktienkurs [€]', '457,34', '472,91', '423,39', '452,48', '407,93'],
-    ['F&amp;E-Aufwand [% vom Umsatz]', '10,22', '16,24', '8,89', '10,98', '8,43'],
-    ['Anlagevermögen [Mio. €]', '60,20', '114,20', '110,80', '66,70', '132,10'],
-    ['Fertige Erzeugnisse [Mio. €]', '0,00', '13,36', '23,29', '57,95', '33,77'],
-    ['Kassenbestand [Mio. €]', '37,92', '8,82', '12,02', '1,00', '2,64'],
-    ['Verbindlichkeiten [Mio. €]', '50,00', '85,00', '85,00', '68,27', '105,00']
-  ]"
-  :columnWidths="['35%', '13%', '13%', '13%', '13%', '13%']"
-  :highlight-col="1"
-  size="sm"
-  row-padding="0.2rem"
-/>
+<Columns columns="1fr 1fr" gap="3rem">
+  <Table
+    :headers="['Ergebnis [Mio. €]', 'U1', 'U2', 'U3', 'U4', 'U5']"
+    :rows="[
+      ['Umsatz', '306,25', '371,23', '358,60', '405,72', '361,34'],
+      ['Betriebsergebnis', '39,49', '37,48', '36,44', '44,25', '37,68'],
+      ['EBIT-Marge [%]', '12,90', '10,10', '10,16', '10,91', '10,43'],
+      ['Periodenüberschuss', '24,37', '22,32', '21,30', '26,54', '21,62'],
+      ['Überschuss P1–P3', '48,61', '68,10', '82,04', '86,57', '93,38'],
+      ['Umsatzrendite [%]', '7,96', '6,01', '5,94', '6,54', '5,98']
+    ]"
+    :columnWidths="['35%', '13%', '13%', '13%', '13%', '13%']"
+    :highlight-col="1"
+    size="sm"
+    row-padding="0.5rem"
+  />
+  <Table
+    :headers="['Bilanz [Mio. €]', 'U1', 'U2', 'U3', 'U4', 'U5']"
+    :rows="[
+      ['Anlagevermögen', '60,20', '114,20', '110,80', '66,70', '132,10'],
+      ['Fertige Erzeugnisse', '0,00', '13,36', '23,29', '57,95', '33,77'],
+      ['Kassenbestand', '37,92', '8,82', '12,02', '1,00', '2,64'],
+      ['Verbindlichkeiten', '50,00', '85,00', '85,00', '68,27', '105,00'],
+      ['Aktienkurs [€]', '457,34', '472,91', '423,39', '452,48', '407,93'],
+      ['F&amp;E-Quote [%]', '10,22', '16,24', '8,89', '10,98', '8,43']
+    ]"
+    :columnWidths="['35%', '13%', '13%', '13%', '13%', '13%']"
+    :highlight-col="1"
+    size="sm"
+    row-padding="0.5rem"
+  />
+</Columns>
 
-<p class="chart-note">Umsatzrendite U2–U5 und kumulierte Überschüsse selbst berechnet.</p>
+<p class="chart-note">Überschuss P1–P3 kumuliert und Umsatzrendite U2–U5 selbst berechnet. F&amp;E-Quote = F&amp;E-Aufwand in % vom Umsatz.</p>
 
 ---
 title: Anhang B – Kennzahlen und Cashflow
