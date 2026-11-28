@@ -570,108 +570,98 @@ chapter: 4
 ---
 
 ---
-title: Was hat uns die Expansion bisher gebracht?
+title: Haben wir unsere Ziele erreicht?
 chapter: 4
+source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01, TNB03, TNB04, TNB06 und TNB16'
 ---
 
-<Columns columns="1fr 1fr" gap="3rem">
-  <BarChart
-    title="Absatz in P3 [Stück]"
-    size="lg"
-    :decimals="0"
-    label-width="6.2rem"
-    :items="[
-      { label: 'Europa', value: 391134 },
-      { label: 'Nordamerika', value: 94871 },
-      { label: 'Südamerika', value: 104374 }
-    ]"
-  />
-  <BarChart
-    title="Regionsergebnis in P3 [Mio. €]"
-    size="lg"
-    signed
-    label-width="6.2rem"
-    :items="[
-      { label: 'Europa', value: 49.17 },
-      { label: 'Nordamerika', value: -9.85 },
-      { label: 'Südamerika', value: 0.17 }
-    ]"
-  />
-</Columns>
+<Table
+  :headers="['Ziel', 'Was gut lief', 'Was nicht gut lief', 'Urteil']"
+  :rows="[
+    ['<b>Unternehmenswert</b>', 'Aktienkurs +33,5&nbsp;% auf 457,34&nbsp;€, Platz&nbsp;2', 'Kumulierter Überschuss 48,61&nbsp;Mio.&nbsp;€, Platz&nbsp;5', 'teilweise'],
+    ['<b>Profitables Wachstum</b>', 'Absatz +43,1&nbsp;%, ein Drittel im Ausland', 'Ausland −9,68&nbsp;Mio.&nbsp;€, Absatz Europa −7,9&nbsp;%', 'teilweise'],
+    ['<b>Kosteneffizienz</b>', 'Herstellkosten −8,2&nbsp;%, Auslastung 91,5&nbsp;%', 'Werk fast voll, Fehlmenge Südamerika', 'erreicht'],
+    ['<b>Finanzielle Stabilität</b>', 'Kein Überziehungskredit, Rating A', 'Kapital kaum eingesetzt, EK-Quote 69,4&nbsp;%', 'teilweise']
+  ]"
+  :columnWidths="['20%', '35%', '35%', '10%']"
+  :align="['left', 'left', 'left', 'left']"
+  :highlight-col="3"
+  size="md"
+  row-padding="0.9rem"
+/>
 
-<Callout title="Rund ein Drittel des Absatzes kam aus den Auslandsmärkten" class="mt-auto">
-  Südamerika war mit dem Vertriebspartner knapp profitabel. Nordamerika blieb im Minus.
-  Europa trug weiterhin den größten Teil des Ergebnisses.
+<Callout title="Effizient und solide, aber zu langsam gewachsen" class="mt-auto">
+  Das Ergebnis von P3 tragen Europa und der einmalige Lagerabbau. Die Auslandsmärkte verdienen noch kein Geld.
 </Callout>
 
 <!--
 Sprechzeit: ca. 1:00 Min.
 
-Frage des Aufsichtsrats: Haben wir unser Ziel erreicht, profitabel zu wachsen?
+Frage des Aufsichtsrats: Was ist aus unseren Zielen geworden?
 
-- Beide Auslandsmärkte tragen inzwischen zum Absatz bei. Zusammen waren es 199.245 von 590.379 Geräten in P3. Der Einstieg über einen Vertriebspartner in Südamerika war mit +0,17 Mio. € knapp profitabel. In Nordamerika stieg der Absatz auf 94.871 Geräte, das Regionsergebnis blieb mit −9,85 Mio. € im Minus. Darin sind 12,50 Mio. € Projektkosten enthalten.
-- Europa war trotz rückläufigen Absatzes seit P1 mit 49,17 Mio. € weiterhin die wichtigste Ertragsquelle. Unser Zwischenfazit: Die Expansion hat neue Nachfrage erschlossen. Der Ergebnisbeitrag der beiden Auslandsmärkte war in Summe noch negativ.
-- Übergang: „Was hätten wir bei den beiden Markteintritten anders planen können?“
-- Quellen: Sammelbericht P3, TNB01, TNB03, TNB04 und TNB11. Der Absatzanteil ist aus den regionalen Absatzmengen berechnet.
+- Wir gehen die vier Ziele von Folie 1 durch: Was lief gut, was nicht?
+- Unternehmenswert: Der Aktienkurs stieg um 33,5 % auf 457,34 €, Platz 2. Er bewertet vor allem unsere Zukunftsaussichten. Beim kumulierten Überschuss P1–P3 liegen wir mit 48,61 Mio. € aber nur auf Platz 5 (U5: 93,38 Mio. €), weil P1 und P2 schwach waren.
+- Profitables Wachstum: Absatz von 412.506 auf 590.379 Geräte, 199.245 davon in Nord- und Südamerika. Wir können also im Ausland verkaufen. Verdient haben wir dort noch nichts: Nordamerika −9,85, Südamerika +0,17, zusammen −9,68 Mio. €. Und Europa verliert seit P1 Absatz (424.593 → 391.134).
+- Kosteneffizienz: erreicht. Herstellkosten seit P0 von 246,75 auf 226,50 € je Gerät, Auslastung von 77 auf 91,5 %. Die Kehrseite: Das Werk ist fast voll, in Südamerika konnten wir 11.174 Geräte nicht liefern.
+- Finanzielle Stabilität: Kein Überziehungskredit, Rating von BBB auf A. Aber wir setzen unser Kapital kaum ein: EK-Quote 69,4 %, nur 50 Mio. € Kredit, 37,92 Mio. € Kasse.
+- Fazit: Der Überschuss von 24,37 Mio. € (Plan 17,00) enthält einen Einmaleffekt, den Verkauf von 87.379 Geräten aus dem Lager. Das wiederholt sich in P4 nicht.
+- Übergang: „Woran liegt das? Wir sehen drei Probleme mit einer gemeinsamen Ursache.“
+- Quellen: Sammelberichte P0 und P3, TNB01, TNB03, TNB04, TNB06; Rang kumulierter Überschuss aus TNB16 P1–P3 selbst berechnet.
 -->
 
 ---
-title: Was hätten wir anders planen müssen?
+title: Wo liegen unsere Probleme?
 chapter: 4
+source: 'TOPSIM-Sammelberichte P2 und P3, Unternehmen 1, TNB01, TNB03, TNB06, TNB16 und TNB2 (Marktforschung)'
 ---
 
 <Columns columns="1fr 1fr" gap="3rem">
-  <div class="flex flex-col gap-4">
-    <SectionTitle>Nordamerika beim Einstieg in P2</SectionTitle>
-    <BarChart
-      size="lg"
-      :max="120000"
-      :decimals="0"
-      unit="Stück"
-      label-width="4.6rem"
-      :items="[
-        { label: 'Plan', value: 65000 },
-        { label: 'Absatz', value: 20261, highlight: true }
-      ]"
-    />
-    <Text>
-      <b>Nachfrage überschätzt</b>
-      <SubText>Wenig Marktwissen, hohe Eintrittsbarrieren und Anlaufkosten für den eigenen Vertrieb. 47.739 Geräte blieben im Lager.</SubText>
-    </Text>
-  </div>
-  <div class="flex flex-col gap-4">
-    <SectionTitle>Südamerika beim Einstieg in P3</SectionTitle>
-    <BarChart
-      size="lg"
-      :max="120000"
-      :decimals="0"
-      unit="Stück"
-      label-width="4.6rem"
-      :items="[
-        { label: 'Potenzial', value: 115548 },
-        { label: 'Absatz', value: 104374, highlight: true }
-      ]"
-    />
-    <Text>
-      <b>Zu wenig Ware</b>
-      <SubText>Die Vertriebskooperation erschloss den Markt. Für 11.174 weitere Geräte fehlte die Ware.</SubText>
-    </Text>
-  </div>
+  <NumberedList title="Drei Probleme">
+    <li>
+      <b>Zu wenig Absatz</b>
+      <SubText>Umsatz auf Platz 5. In Nordamerika liegt unser Index bei 21, bei U2 bei 98. In P2 verkauften wir dort 20.261 statt 65.000 Geräte.</SubText>
+    </li>
+    <li>
+      <b>Kapazität am Limit</b>
+      <SubText>Werk zu 91,5&nbsp;% ausgelastet, Lager leer. In Südamerika fehlten 11.174 Geräte.</SubText>
+    </li>
+    <li>
+      <b>Kapital nicht eingesetzt</b>
+      <SubText>Höchste Kasse, niedrigste Schulden und kleinstes Anlagevermögen der Branche.</SubText>
+    </li>
+  </NumberedList>
+
+  <Table
+    :headers="['P3', 'U1', 'U2–U5']"
+    :rows="[
+      ['Umsatz [Mio. €]', '306,25', '358,60–405,72'],
+      ['Anlagevermögen [Mio. €]', '60,20', '66,70–132,10'],
+      ['Kassenbestand [Mio. €]', '37,92', '1,00–12,02'],
+      ['Verbindlichkeiten [Mio. €]', '50,00', '68,27–105,00'],
+      ['Index Nordamerika', '21', 'U2: 98']
+    ]"
+    :columnWidths="['46%', '20%', '34%']"
+    :highlight-col="1"
+    size="md"
+    row-padding="0.7rem"
+  />
 </Columns>
 
-<Callout title="Lehre für P4" class="mt-auto">
-  Nachfrage, Liefermenge und Vertriebsaufwand je Markt gemeinsam planen.
+<Callout title="Gemeinsame Ursache: Wir sind zu vorsichtig expandiert" class="mt-auto">
+  Wir haben zu wenig in Marktaufbau und Kapazität investiert. Das brachte kurzfristig Marge und Cashflow, aber zu wenig Wachstum.
 </Callout>
 
 <!--
-Sprechzeit: ca. 1:10 Min.
+Sprechzeit: ca. 1:00 Min.
 
-Frage des Aufsichtsrats: Wo lag unser Fehler?
+Frage des Aufsichtsrats: Wo liegt das Problem?
 
-- Nordamerika P2: 65.000 Geräte geplant, 68.000 geliefert, 20.261 verkauft. Bei wenig Marktwissen und Marktbarrieren von −30 hätten wir den erreichbaren Absatz vorsichtiger einschätzen und Liefermenge und Vertriebsaufwand daran ausrichten müssen. Der eigene Vertrieb, Werbung und Marktforschung kosteten bereits Geld. Der Regionalverlust von 14,80 Mio. € entspricht rund 730 € je verkauftem Gerät, einschließlich Anlaufkosten und umgelegter Gemeinkosten.
-- Südamerika P3: Mit dem Vertriebspartner erreichten wir 104.374 Verkäufe. Das Potenzial laut Marktforschung lag bei 115.548 Geräten. Die Differenz von 11.174 zeigt, dass wir bei der Lieferplanung auch einen stärkeren Nachfragefall brauchen.
-- Übergang: „In Nordamerika hatten wir beim Einstieg zu viel Ware, in Südamerika in P3 zu wenig. Deshalb leiten wir die Liefermengen künftig vom erwarteten Absatz ab.“
-- Quellen: Sammelbericht P2, TNB03, TNB04, TNB06 und TNB19. Sammelbericht P3, TNB02, TNB03 und TNB06.
+- Problem 1, Absatz: Mit 306,25 Mio. € haben wir den kleinsten Umsatz der Branche. Der Absatz hängt am Competitiveness-Index. In Nordamerika sind wir mit Index 3 gestartet, weil wir kaum Marktwissen hatten und die Barrieren bei −30 lagen. Deshalb haben wir in P2 nur 20.261 von 65.000 geplanten Geräten verkauft, 47.739 blieben im Lager. Jetzt liegen wir bei 21, U2 bei 98 und verkauft 445.210 Geräte.
+- Problem 2, Kapazität: Das Werk in Deutschland lief mit 91,5 % fast voll. Das Lager ist nach P3 leer. In Südamerika hätten wir 11.174 Geräte mehr verkaufen können, rund 5,4 Mio. € Umsatz (Durchschnittspreis rund 485 €).
+- Problem 3, Kapital: Kasse 37,92 Mio. € (Wettbewerber 1–12), Verbindlichkeiten 50 Mio. € (Wettbewerber 68–105), Anlagevermögen 60,20 Mio. € (Wettbewerber 67–132). Wir haben am wenigsten investiert.
+- Gemeinsame Ursache: Wir sind zu vorsichtig eingestiegen. Das zeigt sich in der besten EBIT-Marge der Branche (12,90 %), aber auch im kleinsten Umsatz. Für den Unternehmenswert über mehrere Perioden reicht das nicht.
+- Übergang: „Im Ausblick zeigen wir, wie wir bei allen drei Problemen gegensteuern.“
+- Quellen: Sammelbericht P2, TNB03, TNB06, TNB19, Marktforschung Nordamerika. Sammelbericht P3, TNB01, TNB03, TNB06, TNB16, Marktforschung Nordamerika und Südamerika. Umsatzwert der Fehlmenge selbst berechnet (Umsatz Südamerika 50,62 Mio. € / 104.374 Geräte).
 -->
 
 ---
@@ -681,95 +671,177 @@ chapter: 5
 ---
 
 ---
-title: Wie planen wir P4?
+title: Wie steigern wir den Absatz?
 chapter: 5
+source: 'TOPSIM-Sammelbericht P3, Unternehmen 1, TNB03, TNB11 und TNB2 (Marktforschung) · Projektangebote P4 · Testrunde P2 (Werkauftrag) · Ziel: eigene Planung'
 ---
 
-<Columns columns="1.1fr 1fr" gap="2rem">
-  <NumberedList title="Von der Nachfrage zur Liefermenge">
+<Columns columns="0.9fr 1.1fr" gap="3rem">
+  <TrendChart
+    title="Competitiveness-Index Nordamerika"
+    :decimals="0"
+    height="11rem"
+    target-label="Kanada ausgelastet"
+    :max="100"
+    :points="[
+      { label: 'P2', value: 3 },
+      { label: 'P3', value: 21 },
+      { label: 'Ziel', sub: 'so schnell wie möglich', value: 100, target: 70 }
+    ]"
+    note="Grenzwert 100 · zum Vergleich U2 in P3: 98"
+  />
+
+  <BulletedList title="Hebel in Nordamerika ab P4">
     <li>
-      <b>Absatz je Region in Szenarien schätzen</b>
-      <SubText>Aus vorsichtiger, mittlerer und hoher Nachfrage die Liefermengen ableiten.</SubText>
+      <b>Wie in P3 alle drei Projekte</b>
+      <SubText>Universität, PR und Top-Arbeitgeber für 8,0&nbsp;Mio.&nbsp;€ in P4. Die Projekte aus P3 brachten +13 Indexpunkte.</SubText>
     </li>
     <li>
-      <b>Europas Versorgung sichern</b>
-      <SubText>Liefermenge für unseren wichtigsten Ertragsmarkt zuerst einplanen.</SubText>
+      <b>Marktbarrieren abbauen</b>
+      <SubText>Der Werkauftrag senkte sie in der Testrunde um 10 Punkte. Mit Top&#8209;Arbeitgeber (bis zu 10) sinken sie von −25 auf bis zu −5.</SubText>
     </li>
     <li>
-      <b>Zusätzliche Geräte nach Deckungsbeitrag verteilen</b>
-      <SubText>Je Stück Erlös abzüglich variabler Kosten, Fracht und gegebenenfalls Provision vergleichen.</SubText>
+      <b>Werbung und Vertrieb ausbauen</b>
+      <SubText>In P3 lagen wir weit hinter U2: Werbung 5 statt 11&nbsp;Mio.&nbsp;€, 25 statt 130 Vertriebsmitarbeitende.</SubText>
     </li>
-  </NumberedList>
-  <div class="flex flex-col gap-5">
-    <SectionTitle>Warum die Lieferplanung in P4 enger wird</SectionTitle>
-    <SplitBar
-      title="Woher der Absatz in P3 kam"
-      total="590.379 Geräte verkauft"
-      :marker="{ value: 550000, label: 'Werkskapazität 550.000 je Periode' }"
-      :segments="[
-        { label: 'Laufende Fertigung', value: 503000 },
-        { label: 'Aus dem Anfangslager', value: 87379, tone: 'soft' }
-      ]"
-    />
-    <KpiTile class="mt-3" label="Lager am Ende von P3" value="0" unit="Geräte" note="Der Anfangsbestand ist aufgebraucht." />
-  </div>
+  </BulletedList>
 </Columns>
 
-<!--
-Sprechzeit: ca. 1:05 Min.
-
-Frage des Aufsichtsrats: Was ändern wir konkret?
-
-- Den Ausgangspunkt bildet der erwartete Absatz. Je Region prüfen wir Kundenpräferenzen, Konkurrenz und unseren Marketing-Mix und rechnen einen vorsichtigen, mittleren und hohen Fall. Daraus leiten wir ab, welche Menge wir wo bereitstellen müssen. Europas Liefermengen planen wir zuerst ein. Für zusätzliche Geräte vergleichen wir den Deckungsbeitrag je Stück nach variablen Kosten, Fracht und gegebenenfalls Provision. In Südamerika bleibt der bestehende Vertriebspartner unser Absatzkanal.
-- In P3 haben uns 87.379 Geräte aus dem Anfangslager geholfen. Der Bestand ist aufgebraucht. Wenn wir den P3-Absatz halten oder steigern wollen, brauchen wir daher mehr laufende Fertigung oder Zukauf.
-- Quellen: Sammelbericht P3, TNB02, TNB04, TNB06 und TNB07. Deckungsbeitrag und Szenarien sind die vorgeschlagene Planungsmethode für P4.
--->
-
----
-title: Wie bauen wir Nordamerika weiter aus?
-chapter: 5
----
-
-<Columns columns="1fr 1fr 1fr" gap="2.25rem">
-  <OptionCard
-    kicker="Option 1"
-    title="Aus Deutschland liefern"
-    :items="[
-      { label: 'Vorteil', text: 'Vorhandenes Werk nutzen' },
-      { label: 'Worauf es ankommt', text: 'Belegt Kapazität in Deutschland. In P3 kostete die Fracht 17 € je Gerät.' }
-    ]"
-  />
-  <OptionCard
-    kicker="Option 2"
-    title="Vor Ort fertigen lassen"
-    :items="[
-      { label: 'Vorteil', text: 'Zusätzliche Geräte für eine Periode zukaufen' },
-      { label: 'Worauf es ankommt', text: 'Einkaufspreis und Mindestabnahme müssen zur erwarteten Nachfrage passen.' }
-    ]"
-  />
-  <OptionCard
-    kicker="Option 3"
-    title="Eigenes Werk bauen"
-    :items="[
-      { label: 'Vorteil', text: 'Marktbarrieren senken und Kapazität aufbauen' },
-      { label: 'Worauf es ankommt', text: 'Investition, Anlauf und laufende Fixkosten müssen sich tragen.' }
-    ]"
-  />
-</Columns>
-
-<Callout title="Empfehlung für P4" class="mt-auto">
-  Lokale Fertigung gegen die Weiterbelieferung aus Deutschland rechnen und den eigenen Vertrieb beibehalten.
-  Ein eigenes Werk kommt bei belastbarer Nachfrage, ausreichender Auslastung und gesicherter Finanzierung in die engere Wahl.
+<Callout title="Ziel: den Index so schnell wie möglich Richtung 100 bringen" class="mt-auto">
+  Ein Indexpunkt brachte in P3 rund 4.400 Geräte: Ab 70 ist Kanada ausgelastet, 100 entspräche rund 444.000.
 </Callout>
 
 <!--
-Sprechzeit: ca. 1:15 Min.
+Sprechzeit: ca. 1:00 Min.
 
-Frage des Aufsichtsrats: Welche Option empfehlen wir?
+Frage des Aufsichtsrats: Wie lösen Sie das Absatzproblem?
 
-- Deutschland weiter nutzen oder vor Ort fertigen lassen: Für P4 vergleichen wir bei gleichen Absatzszenarien die Kosten, die Auswirkungen auf die deutsche Kapazität und das Risiko unverkaufter Ware. Eine lokale Fertigungskooperation kann eine Periode lang zusätzliche Geräte bereitstellen. Einkaufspreis und Mindestabnahme entscheiden, ob sie sich lohnt. Der eigene Vertrieb bleibt bei beiden Optionen bestehen.
-- Eigenes Werk: Lokale Produktion kann die Marktbarrieren senken, die in P3 bei −25 lagen, und unser deutsches Werk entlasten. Der Bau kommt in die engere Wahl, wenn die erwartete Nachfrage die Anlauf- und Fixkosten trägt und die Finanzierung auch im schwächeren Szenario reicht. Bei Rückfragen: Kanada kostet laut Marktforschung 62,0 Mio. € bei 300.000 Geräten Maschinenkapazität, USA 98,5 Mio. € bei 390.000. Beide Optionen haben eine Periode Vorlauf.
-- Quellen: Sammelbericht P3, TNB02, TNB03, TNB04, TNB07, TNB12 und TOPSIM-Teilnehmerhandbuch. Die Optionen für P4 sind Empfehlungen auf Basis des Stands P3.
+- Kernbotschaft: Wir müssen den Absatz steigern, und der Absatz folgt dem Competitiveness-Index. Den Index haben wir von 3 auf 21 gebracht. Unser Ziel: so schnell wie möglich Richtung 100, dem Grenzwert. U2 liegt schon bei 98. Weil Projekte über mehrere Perioden wirken und das Spiel bis P9 läuft, zahlt sich jeder früh gewonnene Punkt in jeder Folgeperiode aus. Deshalb investieren wir jetzt und nicht erst später.
+- Index 100 heißt: Image 100, Marktwissen 100 und keine Marktbarrieren mehr. Darum ist der Barrierenabbau so wichtig.
+- Die Markierung bei 70: Ab diesem Wert reicht die Nachfrage, um das Werk Kanada mit 300.000 Geräten voll auszulasten.
+- Index = 0,5 × Image + 0,5 × Marktwissen + Marktbarrieren. P3: 0,5 × 58 + 0,5 × 35 − 25 = 21,5.
+- Projekte P4 (Projektangebote P4): Universität (Marktwissen, 2,5 Mio. € je Periode P4–P6), PR-Abteilung (Image, 2,0 Mio. € je Periode P4–P6), Top-Arbeitgeber (Marktbarrieren, 3,5 Mio. € einmalig). Laut Angebot bis zu +15 Punkte für Image und Marktwissen und bis zu 10 Punkte weniger Barrieren. Dazu 4,0 Mio. € zweite Rate für den begleiteten Markteinstieg aus P3. Die drei P3-Projekte brachten +9 Image, +7 Marktwissen und 5 Punkte weniger Barrieren (TNB11).
+- Marktbarrieren: Sie sind unser größter Bremsklotz. Solange sie bei −25 bleiben, kommen wir selbst mit Image und Marktwissen 100 nicht über Index 75. Lokale Produktion senkt laut Teilnehmerhandbuch die Barrieren. In der Testrunde hat der Werkauftrag für Kanada die Barrieren schon in der Bauperiode um 10 Punkte gesenkt (−30 → −20), bevor das Werk produziert hat. Dazu kommt die Top-Arbeitgeber-Initiative, laut Angebot bis zu 10 Punkte. Zusammen von −25 auf bis zu −5. Die Wirkung im echten Spiel sehen wir erst im P4-Bericht.
+- Werbung und Vertrieb: In P3 hatte U2 11 Mio. € Werbung und 130 Vertriebsmitarbeitende, wir 5 Mio. € und 25.
+- Rechnung zum Callout: 94.871 Geräte bei Index 21,47 ergeben rund 4.400 Geräte je Indexpunkt (mit Markterwartung P4: 4.441). 70 × 4.441 = rund 310.000, 100 × 4.441 = rund 444.000. Das ist eine Rechenreferenz, keine Prognose. Konkurrenz und Marktvolumen können sich ändern. Über 300.000 Geräte hinaus liefern wir aus Deutschland oder Südamerika zu.
+- Übergang: „Wenn der Absatz wächst, brauchen wir die Geräte dafür.“
+-->
+
+---
+title: Woher kommen die Geräte?
+chapter: 5
+source: 'TOPSIM-Sammelbericht P3, Unternehmen 1, TNB02, TNB06, TNB07 und TNB20 · Mengen P4 und Stückkosten: eigene Planung'
+---
+
+<Columns columns="1.1fr 0.9fr" gap="3rem">
+  <div class="flex flex-col gap-8">
+    <SplitBar
+      title="P3 (Ist)"
+      total="590.379 Geräte verkauft"
+      :max="770000"
+      :marker="{ value: 550000, label: 'Kapazität Werk Deutschland' }"
+      :segments="[
+        { label: 'Fertigung Deutschland', value: 503000 },
+        { label: 'Aus dem Lager', value: 87379, tone: 'neutral' }
+      ]"
+    />
+    <SplitBar
+      title="P4 (eigene Planung)"
+      total="770.000 Geräte verfügbar"
+      :max="770000"
+      :marker="{ value: 550000, label: 'Kapazität Werk Deutschland' }"
+      :segments="[
+        { label: 'Werk Deutschland', value: 550000 },
+        { label: 'Fertigungskooperation 2 Südamerika', value: 220000 }
+      ]"
+    />
+  </div>
+
+  <div class="flex flex-col gap-4">
+    <SectionTitle>Ab P5: eigenes Werk in Kanada</SectionTitle>
+    <SubText>62&nbsp;Mio.&nbsp;€ Investition, 300.000 Geräte Kapazität, 10&nbsp;Mio.&nbsp;€ Fixkosten je Periode. Beauftragt in P4.</SubText>
+    <BarChart
+      title="Fixkosten und Abschreibung je Gerät [€]"
+      label-width="8.4rem"
+      :items="[
+        { label: '170.000 Geräte', value: 80.88 },
+        { label: '250.000 Geräte', value: 55.0 },
+        { label: '300.000 Geräte', value: 45.83, highlight: true }
+      ]"
+    />
+  </div>
+</Columns>
+
+<Callout title="P4 mit der Kooperation überbrücken, ab P5 das eigene Werk schnell auslasten" class="mt-auto">
+  Ohne Zukauf hätten wir in P4 weniger Geräte als in P3 verkauft. Kanada lohnt sich erst nahe der Vollauslastung.
+</Callout>
+
+<!--
+Sprechzeit: ca. 1:00 Min.
+
+Frage des Aufsichtsrats: Haben Sie genug Kapazität?
+
+- Oben P3: 590.379 Geräte verkauft, davon 503.000 aus der Fertigung und 87.379 aus dem Lager. Das Lager ist jetzt leer. Das Werk Deutschland schafft höchstens 550.000 Geräte, also 40.379 weniger als in P3 verkauft.
+- Unten P4: Deutschland läuft voll, dazu kommt die Fertigungskooperation 2 in Südamerika mit 220.000 Geräten zu 224 € je Gerät. Sie ist sofort verfügbar, läuft eine Periode und ist günstiger als unsere Herstellkosten (226,50 €) plus Fracht aus Europa (21 €). Die Mindestabnahme ist fix. Was Südamerika nicht abnimmt, liefern wir nach Nordamerika (16 € Fracht).
+- Rechts Kanada: Grundstück 7 + Gebäude 35 + Maschinen 20 = 62 Mio. €, eine Periode Vorlauf, Produktion ab P5. Fixkosten 10 Mio. € plus 3,75 Mio. € Abschreibung = 13,75 Mio. € je Periode. Je mehr Geräte, desto geringer der Fixkostenanteil: 80,88 € bei 170.000, 45,83 € bei 300.000 (Fixkostendegression).
+- Kritisch: Im Anlauf kostet ein Gerät aus Kanada in unserem Modell rund 359 € (Einstellung und Training von bis zu 380 Mitarbeitenden). Fertigungspartner in Nordamerika bieten 243–253 €. Kostengleichheit erst bei rund 280.000–300.000 Geräten. Deshalb muss der Absatz aus der vorigen Folie kommen.
+- Übergang: „Das Werk müssen wir finanzieren, und das wollen wir bewusst mit Fremdkapital tun.“
+-->
+
+---
+title: Wie finanzieren wir das Wachstum?
+chapter: 5
+source: 'TOPSIM-Sammelbericht P3, Unternehmen 1, TNB01, TNB02, TNB04, TNB16 und TNB18 · Kreditrahmen und Anlaufkosten: eigene Planung'
+---
+
+<Columns columns="0.95fr 1.05fr" gap="3rem">
+  <BarChart
+    title="Konzern P3: Rendite und Kapitalkosten [%]"
+    size="lg"
+    unit="%"
+    label-width="9rem"
+    :items="[
+      { label: 'Rendite (ROCE)', value: 20.47, highlight: true },
+      { label: 'Hürde: WACC', value: 7.98 },
+      { label: 'Kreditzins P4', value: 3.25 }
+    ]"
+  />
+
+  <NumberedList title="Warum wir Fremdkapital aufnehmen">
+    <li>
+      <b>Das Geschäft verdient mehr, als das Kapital kostet</b>
+      <SubText>20,47&nbsp;% Rendite gegen 7,98&nbsp;% Kapitalkosten und 3,25&nbsp;% Kreditzins. Das hebt die Eigenkapitalrendite (Leverage-Effekt).</SubText>
+    </li>
+    <li>
+      <b>Die Kasse reicht nicht für das Werk</b>
+      <SubText>62&nbsp;Mio.&nbsp;€ werden bei Eröffnung in P5 fällig, Kasse Ende P3: 37,92&nbsp;Mio.&nbsp;€. Geplant sind rund 25–30&nbsp;Mio.&nbsp;€ Kredit.</SubText>
+    </li>
+    <li>
+      <b>Wir haben Spielraum</b>
+      <SubText>EK-Quote 69,4&nbsp;%, Rating A, die niedrigsten Schulden der Branche.</SubText>
+    </li>
+  </NumberedList>
+</Columns>
+
+<Callout title="Risiko: Die 20,47 % verdient Europa, nicht Nordamerika" class="mt-auto">
+  Nordamerika liegt bei −9,85&nbsp;Mio.&nbsp;€, Kanada ist im Anlauf teurer als ein Partner. Ab P5 fallen rund 14,7&nbsp;Mio.&nbsp;€ Werkfixkosten und Zinsen je Periode an, auch wenn der Absatz ausbleibt.
+</Callout>
+
+<!--
+Sprechzeit: ca. 1:00 Min.
+
+Frage des Aufsichtsrats: Warum verschulden Sie sich, wenn Sie Geld verdienen?
+
+- Gerade weil wir operativ gut verdienen. Unser eingesetztes Kapital verzinst sich mit 20,47 % (ROCE P3, Return on Capital Employed). Ein langfristiger Kredit kostet in P4 3,5 % minus 0,25 Pp. für Rating A = 3,25 %, nach 35 % Steuer rund 2,1 %.
+- Die eigentliche Hürde ist nicht der Kreditzins, sondern der WACC von 7,98 %: Auch unsere Eigenkapitalgeber erwarten eine Rendite, und mit mehr Schulden steigt ihr Risiko. Wert schaffen wir nur, wenn das neue Geschäft mehr als 7,98 % verdient (EVA P3: 15,66 Mio. €).
+- Leverage-Effekt: EK-Rendite = Gesamtkapitalrendite + (Gesamtkapitalrendite − Fremdkapitalzins) × FK/EK. Solange die Rendite über dem Zins liegt, steigt die EK-Rendite mit jedem Euro Fremdkapital. Unsere EK-Rendite lag in P3 bei 27,40 % (Vorperiode 16,85 %).
+- Finanzierungsbedarf: Das Werk wird bei Eröffnung in P5 bezahlt (62 Mio. €). Die Kasse lag Ende P3 bei 37,92 Mio. €. Unsere Modellrechnung ergibt einen Kreditbedarf von rund 25–30 Mio. €, je nach Absatz in P4. Ohne Kredit droht ein Überziehungskredit zu 10 %.
+- Spielraum: EK-Quote 69,4 %, Verbindlichkeiten 50 Mio. € (Wettbewerber 68–105 Mio. €), Rating A. Ungenutztes Geld bringt in Wertpapieren nur 2,5 %.
+- Risiko einordnen: Die 20,47 % sind ein Konzerndurchschnitt, und den verdient Europa (Regionsergebnis 49,17 Mio. € bei einem Betriebsergebnis von 39,49 Mio. €). Der Kredit fließt aber nach Nordamerika, und dort liegt das Regionsergebnis bei −9,85 Mio. €. Für den Hebel zählt die Rendite des neuen Geschäfts, nicht der Durchschnitt.
+- Fixkosten ab P5: Werk Kanada 10 Mio. € Fixkosten + 3,75 Mio. € Abschreibung + rund 1 Mio. € Zinsen (30 Mio. € × 3,25 %) = rund 14,7 Mio. € je Periode. Sie fallen unabhängig von der Absatzmenge an. Im Anlauf kostet ein Gerät aus Kanada in unserem Modell rund 359 €, ein Fertigungspartner in Nordamerika 243–253 €.
+- Das meint „der Hebel wirkt in beide Richtungen“: Steigt der Absatz, verteilen sich die Fixkosten auf mehr Geräte und die EK-Rendite steigt. Bleibt er aus, drücken dieselben Fixkosten das Ergebnis. Deshalb hängt alles an der Steigerung des Index auf der Folie „Wie steigern wir den Absatz?“.
+- Abschluss: „Unsere Strategie: Absatz über den Index steigern, Kapazität mit Kooperation und eigenem Werk sichern, das Wachstum mit günstigem Fremdkapital finanzieren. Vielen Dank.“
+- Quellen: Sammelbericht P3, TNB01 (Zinssätze, Rating), TNB04 (Regionsergebnisse), TNB16 (Branchenvergleich), TNB18 (EK-Rendite, ROCE, WACC, EVA), TNB02 (Werk Kanada). Kreditrahmen und Stückkosten im Anlauf aus eigener Planung.
 -->
 
 ---
