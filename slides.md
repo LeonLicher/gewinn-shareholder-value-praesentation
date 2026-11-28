@@ -555,7 +555,7 @@ chapter: 3
 Sprecher: Matteo Krandick · ca. 2 Min.
 
 - Umsatz +37 % gegenüber P2 (223,68 → 306,25) durch die zwei Auslandsmärkte. Verlauf P0–P3: Umsatz 210,38 → 220,79 → 223,68 → 306,25 Mio. €; Umsatzrendite 9,92 → 4,72 → 6,18 → 7,96 %.
-- Aktienkurse der Branche in P3: U2 472,91 · U1 457,34 · U4 452,48 · U3 423,39 · U5 407,93 € (Tabelle in Anhang A).
+- Aktienkurse der Branche in P3: U2 472,91 · U1 457,34 · U4 452,48 · U3 423,39 · U5 407,93 € (Tabelle in Anhang A2).
 - Branchenvergleich P3 (TNB16): Überschuss U4 26,54 (Platz 1), U1 24,37 (Platz 2). EBIT-Marge U1 12,90 % = Platz 1. Umsatz U1 306,25 = Platz 5 → wir verdienen pro Euro Umsatz am meisten.
 - Bilanz: kein Überziehungskredit, nur der langfristige Kredit (50 Mio. €), Rating von BBB auf A verbessert (Zinsen −0,25 Pp. in P4).
 - Wertorientiert: EVA 15,66 Mio. € (Vorperiode 4,83), ROCE 20,47 %, WACC 7,98 % (TNB18).
@@ -849,16 +849,15 @@ layout: closing
 ---
 
 ---
-title: Anhang A – Branchenvergleich P3
+title: Anhang A1 – Ergebnis im Branchenvergleich P3
 subtitle: Geschäftsberichte der Branche (TNB16)
 chapter: 6
 source: 'TOPSIM-Sammelberichte P1–P3, Unternehmen 1, TNB16 (Geschäftsberichte der Branche)'
 ---
 
-<Columns columns="1fr 1fr" gap="3rem">
-  <Table
-    :headers="['Ergebnis [Mio. €]', 'U1', 'U2', 'U3', 'U4', 'U5']"
-    :rows="[
+<Table
+  :headers="['Ergebnis [Mio. €]', 'U1', 'U2', 'U3', 'U4', 'U5']"
+  :rows="[
       ['Umsatz', '306,25', '371,23', '358,60', '405,72', '361,34'],
       ['Betriebsergebnis', '39,49', '37,48', '36,44', '44,25', '37,68'],
       ['EBIT-Marge [%]', '12,90', '10,10', '10,16', '10,91', '10,43'],
@@ -866,14 +865,24 @@ source: 'TOPSIM-Sammelberichte P1–P3, Unternehmen 1, TNB16 (Geschäftsberichte
       ['Überschuss P1–P3', '48,61', '68,10', '82,04', '86,57', '93,38'],
       ['Umsatzrendite [%]', '7,96', '6,01', '5,94', '6,54', '5,98']
     ]"
-    :columnWidths="['35%', '13%', '13%', '13%', '13%', '13%']"
-    :highlight-col="1"
-    size="sm"
-    row-padding="0.5rem"
-  />
-  <Table
-    :headers="['Bilanz [Mio. €]', 'U1', 'U2', 'U3', 'U4', 'U5']"
-    :rows="[
+  :columnWidths="['30%', '14%', '14%', '14%', '14%', '14%']"
+  :highlight-col="1"
+  size="md"
+  row-padding="0.6rem"
+/>
+
+<p class="chart-note">Überschuss P1–P3 kumuliert und Umsatzrendite U2–U5 selbst berechnet.</p>
+
+---
+title: Anhang A2 – Bilanz im Branchenvergleich P3
+subtitle: Geschäftsberichte der Branche (TNB16)
+chapter: 6
+source: 'TOPSIM-Sammelbericht P3, Unternehmen 1, TNB16 (Geschäftsberichte der Branche)'
+---
+
+<Table
+  :headers="['Bilanz [Mio. €]', 'U1', 'U2', 'U3', 'U4', 'U5']"
+  :rows="[
       ['Anlagevermögen', '60,20', '114,20', '110,80', '66,70', '132,10'],
       ['Fertige Erzeugnisse', '0,00', '13,36', '23,29', '57,95', '33,77'],
       ['Kassenbestand', '37,92', '8,82', '12,02', '1,00', '2,64'],
@@ -881,14 +890,13 @@ source: 'TOPSIM-Sammelberichte P1–P3, Unternehmen 1, TNB16 (Geschäftsberichte
       ['Aktienkurs [€]', '457,34', '472,91', '423,39', '452,48', '407,93'],
       ['F&amp;E-Quote [%]', '10,22', '16,24', '8,89', '10,98', '8,43']
     ]"
-    :columnWidths="['35%', '13%', '13%', '13%', '13%', '13%']"
-    :highlight-col="1"
-    size="sm"
-    row-padding="0.5rem"
-  />
-</Columns>
+  :columnWidths="['30%', '14%', '14%', '14%', '14%', '14%']"
+  :highlight-col="1"
+  size="md"
+  row-padding="0.6rem"
+/>
 
-<p class="chart-note">Überschuss P1–P3 kumuliert und Umsatzrendite U2–U5 selbst berechnet. F&amp;E-Quote = F&amp;E-Aufwand in % vom Umsatz.</p>
+<p class="chart-note">F&amp;E-Quote = F&amp;E-Aufwand in % vom Umsatz.</p>
 
 ---
 title: Anhang B – Kennzahlen und Cashflow
