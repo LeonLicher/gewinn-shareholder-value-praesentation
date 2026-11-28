@@ -2,7 +2,7 @@
 theme: default
 highlighter: shiki
 favicon: /images/favicon.png
-title: Aufsichtsratssitzung Unternehmen 1
+title: Aufsichtsratssitzung
 lang: de
 defaults:
   useChapterHeading: true
@@ -14,7 +14,7 @@ fonts:
   mono: 'Fira Code'
   weights: '400,600,700'
 presentationInfo:
-  title: 'Aufsichtsratssitzung U1'
+  title: 'Aufsichtsratssitzung'
   subtitle: 'Ziele, Strategien und Ergebnisse bis Periode 3'
   semester: 'WiSe 2026/27 · Unternehmensführung · Unternehmen 1'
   authors:
@@ -556,51 +556,112 @@ chapter: 4
 ---
 
 ---
-title: Zusammenfassung
-subtitle: Was gut lief – und wo wir nachsteuern müssen
+title: Was hat uns die Expansion bisher gebracht?
 chapter: 4
 ---
 
 <Columns columns="1fr 1fr" gap="2rem">
-  <BulletedList title="Was gut lief">
-    <li>
-      <b>Expansion schafft Absatz</b>
-      <SubText>+199.245 Stück aus Nord- und Südamerika; Konzernabsatz 590.379 Stück</SubText>
-    </li>
-    <li>
-      <b>Lager abgebaut, Werk ausgelastet</b>
-      <SubText>Endbestand 0, Auslastung 91 %, Herstellkosten 226,50 €/Stück</SubText>
-    </li>
-    <li>
-      <b>Wende in P3</b>
-      <SubText>Überschuss 24,37 statt 17,00 Mio. € Plan; Aktienkurs von Platz 5 auf 2; Rating A</SubText>
-    </li>
-  </BulletedList>
+  <div>
+    <SectionTitle>Absatz in P3 [Stück]</SectionTitle>
+    <BarChart
+      :decimals="0"
+      label-width="6.4rem"
+      :items="[
+        { label: 'Europa', value: 391134 },
+        { label: 'Nordamerika', value: 94871 },
+        { label: 'Südamerika', value: 104374 }
+      ]"
+    />
+  </div>
+  <div>
+    <SectionTitle>Regionsergebnis in P3 [Mio. €]</SectionTitle>
+    <BarChart
+      signed
+      label-width="6.4rem"
+      :items="[
+        { label: 'Europa', value: 49.17 },
+        { label: 'Nordamerika', value: -9.85 },
+        { label: 'Südamerika', value: 0.17 }
+      ]"
+    />
+  </div>
+</Columns>
 
-  <BulletedList title="Wo wir nachsteuern">
+<Text title="Rund ein Drittel des Absatzes kam aus den Auslandsmärkten" class="mt-3">
+  Südamerika war mit dem Vertriebspartner knapp profitabel. Nordamerika blieb im Minus.
+  Europa trug weiterhin den größten Teil des Ergebnisses.
+</Text>
+
+<!--
+Sprechzeit: ca. 1:00 Min.
+
+Frage des Aufsichtsrats: Haben wir unser Ziel erreicht, profitabel zu wachsen?
+
+- Beide Auslandsmärkte tragen inzwischen zum Absatz bei. Zusammen waren es 199.245 von 590.379 Geräten in P3. Der Einstieg über einen Vertriebspartner in Südamerika war mit +0,17 Mio. € knapp profitabel. In Nordamerika stieg der Absatz auf 94.871 Geräte, das Regionsergebnis blieb mit −9,85 Mio. € im Minus. Darin sind 12,50 Mio. € Projektkosten enthalten.
+- Europa war trotz rückläufigen Absatzes seit P1 mit 49,17 Mio. € weiterhin die wichtigste Ertragsquelle. Unser Zwischenfazit: Die Expansion hat neue Nachfrage erschlossen. Der Ergebnisbeitrag der beiden Auslandsmärkte war in Summe noch negativ.
+- Übergang: „Was hätten wir bei den beiden Markteintritten anders planen können?“
+- Quellen: Sammelbericht P3, TNB01, TNB03, TNB04 und TNB11. Der Absatzanteil ist aus den regionalen Absatzmengen berechnet.
+-->
+
+---
+title: Was hätten wir anders planen müssen?
+chapter: 4
+---
+
+<Columns columns="1.15fr 1fr" gap="2rem">
+  <div class="flex flex-col gap-5">
+    <div>
+      <SectionTitle>Nordamerika beim Einstieg in P2</SectionTitle>
+      <BarChart
+        :max="120000"
+        :decimals="0"
+        unit="Stück"
+        label-width="5rem"
+        :items="[
+          { label: 'Plan', value: 65000 },
+          { label: 'Absatz', value: 20261, highlight: true }
+        ]"
+      />
+    </div>
+    <div>
+      <SectionTitle>Südamerika beim Einstieg in P3</SectionTitle>
+      <BarChart
+        :max="120000"
+        :decimals="0"
+        unit="Stück"
+        label-width="5rem"
+        :items="[
+          { label: 'Potenzial', value: 115548 },
+          { label: 'Absatz', value: 104374, highlight: true }
+        ]"
+      />
+    </div>
+  </div>
+  <BulletedList title="Wo die Planung danebenlag">
     <li>
-      <b>Nordamerika bleibt defizitär</b>
-      <SubText>−9,85 Mio. €; Index 21 gegenüber 98 bei U2</SubText>
+      <b>Nachfrage in Nordamerika überschätzt</b>
+      <SubText>Wenig Marktwissen, hohe Eintrittsbarrieren und Anlaufkosten für den eigenen Vertrieb. 47.739 Geräte blieben im Lager.</SubText>
     </li>
     <li>
-      <b>Europa-Absatz rückläufig</b>
-      <SubText>−7,9 % seit P1 in unserer wichtigsten Ertragsquelle</SubText>
-    </li>
-    <li>
-      <b>Kumuliert noch Letzter</b>
-      <SubText>48,61 Mio. € Überschuss P1–P3 – Rückstand aus P1/P2 aufholen</SubText>
+      <b>Zu wenig Ware für Südamerika</b>
+      <SubText>Die Vertriebskooperation erschloss den Markt. Für 11.174 weitere Geräte fehlte die Ware.</SubText>
     </li>
   </BulletedList>
 </Columns>
 
-<!--
-Sprecher: Matteo Krandick · ca. 1,5 Min.
+<Text title="Lehre für P4" class="mt-3">
+  Nachfrage, Liefermenge und Vertriebsaufwand je Markt gemeinsam planen.
+</Text>
 
-- Nord- und Südamerika zusammen: 94.871 + 104.374 = 199.245 Stück.
-- Der Lagerabbau hat das Ergebnis in P3 gestützt; dieser Effekt wiederholt sich nicht. Ab P4 muss der Auslandsabsatz vollständig aus der laufenden Produktion kommen.
-- Technologisch liegen wir eine Stufe hinter U2 (5/4).
-- Planung: In P1/P2 wurde zu viel produziert (Lager stieg auf 87.379 Stück), in P3 fehlten 11.174 Stück in Südamerika, und 24.245 Stück wurden automatisch umverteilt.
-- Kumulierter Überschuss P1–P3: U1 48,61 · U2 68,10 · U3 82,04 · U4 86,57 · U5 93,38 Mio. €.
+<!--
+Sprechzeit: ca. 1:10 Min.
+
+Frage des Aufsichtsrats: Wo lag unser Fehler?
+
+- Nordamerika P2: 65.000 Geräte geplant, 68.000 geliefert, 20.261 verkauft. Bei wenig Marktwissen und Marktbarrieren von −30 hätten wir den erreichbaren Absatz vorsichtiger einschätzen und Liefermenge und Vertriebsaufwand daran ausrichten müssen. Der eigene Vertrieb, Werbung und Marktforschung kosteten bereits Geld. Der Regionalverlust von 14,80 Mio. € entspricht rund 730 € je verkauftem Gerät, einschließlich Anlaufkosten und umgelegter Gemeinkosten.
+- Südamerika P3: Mit dem Vertriebspartner erreichten wir 104.374 Verkäufe. Das Potenzial laut Marktforschung lag bei 115.548 Geräten. Die Differenz von 11.174 zeigt, dass wir bei der Lieferplanung auch einen stärkeren Nachfragefall brauchen.
+- Übergang: „In Nordamerika hatten wir beim Einstieg zu viel Ware, in Südamerika in P3 zu wenig. Deshalb leiten wir die Liefermengen künftig vom erwarteten Absatz ab.“
+- Quellen: Sammelbericht P2, TNB03, TNB04, TNB06 und TNB19. Sammelbericht P3, TNB02, TNB03 und TNB06.
 -->
 
 ---
@@ -610,38 +671,104 @@ chapter: 5
 ---
 
 ---
-title: Ausblick ab Periode 4
-subtitle: Was wir ab Periode 4 prüfen und steuern
+title: Wie planen wir P4?
 chapter: 5
 ---
 
-<div class="grid grid-cols-3 gap-4">
-  <DefinitionBox title="Europa absichern">
-    <b>Absatzrückgang stoppen</b><br />
-    Upgrade bei Ökologie prüfen: Kunden gewichten sie hoch, der Restmarkt liegt bei Ø 4/4.<br /><br />
-    Preis und Vertrieb als Premiumanbieter halten.
-  </DefinitionBox>
-  <DefinitionBox title="Südamerika verstetigen">
-    <b>Ergebnisbeitrag ausbauen</b><br />
-    Liefermenge an die Nachfrage anpassen (P3: 11.174 Stück Fehlmenge).<br /><br />
-    Vor Ablauf der Kooperation entscheiden: verlängern oder eigener Vertrieb?
-  </DefinitionBox>
-  <DefinitionBox title="Nordamerika: eigenes Werk?">
-    <b>Kriterien festlegen</b><br />
-    Nachfrage: heute rund 95.000 Stück, Werk USA ausgelegt auf 390.000.<br /><br />
-    Auslastung: Werk Deutschland bei 91 %.<br /><br />
-    Liquidität: Kasse 37,92 Mio. €, Werk USA rund 98,5 Mio. €.
-  </DefinitionBox>
-</div>
+<Columns columns="1.1fr 1fr" gap="2rem">
+  <NumberedList title="Von der Nachfrage zur Liefermenge">
+    <li>
+      <b>Absatz je Region in Szenarien schätzen</b>
+      <SubText>Aus vorsichtiger, mittlerer und hoher Nachfrage die Liefermengen ableiten.</SubText>
+    </li>
+    <li>
+      <b>Europas Versorgung sichern</b>
+      <SubText>Liefermenge für unseren wichtigsten Ertragsmarkt zuerst einplanen.</SubText>
+    </li>
+    <li>
+      <b>Zusätzliche Geräte nach Deckungsbeitrag verteilen</b>
+      <SubText>Je Stück Erlös abzüglich variabler Kosten, Fracht und gegebenenfalls Provision vergleichen.</SubText>
+    </li>
+  </NumberedList>
+  <div>
+    <SectionTitle>Warum die Lieferplanung in P4 enger wird</SectionTitle>
+    <Table
+      class="supply-balance"
+      :headers="['Versorgung in P3', 'Geräte']"
+      :columnWidths="['73%', '27%']"
+      :rows="[
+        ['Laufende Fertigung', '503.000'],
+        ['Aus dem Anfangslager verkauft', '+87.379'],
+        ['Absatz insgesamt', '590.379']
+      ]"
+    />
+    <div class="mt-4 grid grid-cols-2 gap-3">
+      <KpiTile label="Lager am Ende von P3" value="0" unit="Geräte" />
+      <KpiTile label="Werkskapazität" value="550.000" unit="Stück" note="je Periode in Deutschland" />
+    </div>
+  </div>
+</Columns>
+
+<style scoped>
+.supply-balance :deep(tr) {
+  background: transparent;
+  border-bottom: 1px solid #d8e2eb;
+}
+.supply-balance :deep(th),
+.supply-balance :deep(td) {
+  border-inline: 0;
+  padding: 0.4rem 0.6rem;
+}
+.supply-balance :deep(:is(th, td):last-child) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.supply-balance :deep(tbody tr:last-child) {
+  background: #edf4fa;
+  color: #003978;
+  font-weight: 700;
+  border-bottom: 0;
+}
+</style>
 
 <!--
-Sprecher: Matteo Krandick · ca. 1,5 Min.
+Sprechzeit: ca. 1:05 Min.
 
-- Europa: Ökologie-Stufe 4 kostet einmalig 6,40 Mio. € fix plus 3 €/Stück mehr variabel (21 statt 18 €). Technologie 5: 10,10 Mio. € fix, 40 statt 35 €/Stück (TNB20).
-- Südamerika: Kooperationen laufen laut Marktforschung zwei Perioden. Vertrieb ist dort das wichtigste Kaufkriterium → eigener Vertrieb (Eröffnung 3,0 Mio. €, Fixkosten 2,2 Mio. €) als Option.
-- Nordamerika: Werk USA laut Marktforschung 8 + 64 + 26,5 = 98,5 Mio. € Investition, 13,5 Mio. € Fixkosten je Periode, Vorlaufzeit 1 Periode; Werk Kanada 62,0 Mio. €, 10,0 Mio. € Fixkosten. Ein Werk lohnt erst bei deutlich höherem Absatz – sonst Fixkostenfalle.
-- Das Werk Deutschland hat eine Maschinenkapazität von 550.000 Stück. Bei weiterem Wachstum wird die Kapazität zum Engpass → dann Werksausbau oder Auslandswerk.
-- Ab P4 ist zusätzlich der Markteintritt in Afrika möglich (Einführung, Folie 52).
+Frage des Aufsichtsrats: Was ändern wir konkret?
+
+- Den Ausgangspunkt bildet der erwartete Absatz. Je Region prüfen wir Kundenpräferenzen, Konkurrenz und unseren Marketing-Mix und rechnen einen vorsichtigen, mittleren und hohen Fall. Daraus leiten wir ab, welche Menge wir wo bereitstellen müssen. Europas Liefermengen planen wir zuerst ein. Für zusätzliche Geräte vergleichen wir den Deckungsbeitrag je Stück nach variablen Kosten, Fracht und gegebenenfalls Provision. In Südamerika bleibt der bestehende Vertriebspartner unser Absatzkanal.
+- In P3 haben uns 87.379 Geräte aus dem Anfangslager geholfen. Der Bestand ist aufgebraucht. Wenn wir den P3-Absatz halten oder steigern wollen, brauchen wir daher mehr laufende Fertigung oder Zukauf.
+- Quellen: Sammelbericht P3, TNB02, TNB04, TNB06 und TNB07. Deckungsbeitrag und Szenarien sind die vorgeschlagene Planungsmethode für P4.
+-->
+
+---
+title: Wie bauen wir Nordamerika weiter aus?
+chapter: 5
+---
+
+<Table
+  :headers="['Option', 'Vorteil', 'Worauf es ankommt']"
+  :columnWidths="['26%', '32%', '42%']"
+  :rows="[
+    ['<b>Aus Deutschland liefern</b>', 'Vorhandenes Werk nutzen', 'Belegt Kapazität in Deutschland. In P3 kostete die Fracht 17 € je Gerät.'],
+    ['<b>Vor Ort fertigen lassen</b>', 'Zusätzliche Geräte für eine Periode zukaufen', 'Einkaufspreis und Mindestabnahme müssen zur erwarteten Nachfrage passen.'],
+    ['<b>Eigenes Werk bauen</b>', 'Marktbarrieren senken und Kapazität aufbauen', 'Investition, Anlauf und laufende Fixkosten müssen sich tragen.']
+  ]"
+/>
+
+<Text title="Empfehlung für P4" class="mt-3">
+  Lokale Fertigung gegen die Weiterbelieferung aus Deutschland rechnen und den eigenen Vertrieb beibehalten.
+  Ein eigenes Werk kommt bei belastbarer Nachfrage, ausreichender Auslastung und gesicherter Finanzierung in die engere Wahl.
+</Text>
+
+<!--
+Sprechzeit: ca. 1:15 Min.
+
+Frage des Aufsichtsrats: Welche Option empfehlen wir?
+
+- Deutschland weiter nutzen oder vor Ort fertigen lassen: Für P4 vergleichen wir bei gleichen Absatzszenarien die Kosten, die Auswirkungen auf die deutsche Kapazität und das Risiko unverkaufter Ware. Eine lokale Fertigungskooperation kann eine Periode lang zusätzliche Geräte bereitstellen. Einkaufspreis und Mindestabnahme entscheiden, ob sie sich lohnt. Der eigene Vertrieb bleibt bei beiden Optionen bestehen.
+- Eigenes Werk: Lokale Produktion kann die Marktbarrieren senken, die in P3 bei −25 lagen, und unser deutsches Werk entlasten. Der Bau kommt in die engere Wahl, wenn die erwartete Nachfrage die Anlauf- und Fixkosten trägt und die Finanzierung auch im schwächeren Szenario reicht. Bei Rückfragen: Kanada kostet laut Marktforschung 62,0 Mio. € bei 300.000 Geräten Maschinenkapazität, USA 98,5 Mio. € bei 390.000. Beide Optionen haben eine Periode Vorlauf.
+- Quellen: Sammelbericht P3, TNB02, TNB03, TNB04, TNB07, TNB12 und TOPSIM-Teilnehmerhandbuch. Die Optionen für P4 sind Empfehlungen auf Basis des Stands P3.
 -->
 
 ---
