@@ -221,6 +221,68 @@ Spaltenzuordnung U3–U5 in Südamerika aus der Spaltenlage der Werbungs- und Ab
 Umsatzrenditen von U2–U5 selbst berechnet (Überschuss / Umsatz).
 Rangfolge P3: Aktienkurs **Platz 2** (hinter U2), Überschuss **Platz 2** (hinter U4), Betriebsergebnis Platz 2, EBIT-Marge und Umsatzrendite **Platz 1**, Umsatz Platz 5.
 
+## Ergänzungen für Ziele, strategische Analyse, Produkt, Europa und Werk (P0–P3)
+
+### Planwerte (TNB19) und Zielhierarchie
+
+| | P1 | P2 | P3 |
+| --- | ---: | ---: | ---: |
+| Plan-Überschuss [Mio. €] | 15,00 | 20,00 | 17,00 |
+| Geplanter Absatz Europa [Geräte] | 444.000 | 430.000 | 405.000 |
+| Ist Absatz Europa [Geräte] | 424.593 | 400.261 | 391.134 |
+| Abweichung Europa [Geräte] | −19.407 | −29.739 | −13.866 |
+| Geplanter Absatz Nordamerika / Südamerika | – | 65.000 / – | 75.000 / 80.000 |
+
+Plan-Überschuss kumuliert P1–P3: 52,00 Mio. € (Ist 48,61). Absatz P3: Plan 560.000 (ohne den unklaren Asien-Pazifik-Wert), Ist 590.379; Ausland Plan 155.000, Ist 199.245.
+
+### Ausgangslage P0 (Sammelbericht P0, Einführung Folie „Ausgangssituation“)
+
+- Kundenpräferenzen Europa (TNB2, Bericht 3): Technologie hoch, Ökologie hoch, Vertrieb mittel, Preis niedrig, Werbung niedrig.
+- U1 P0: Preis 510 €, Werbung 6,70 Mio. €, 130 Vertriebsmitarbeitende, Stufe 1/1, Image 92, Marktwissen 93, Index 92, Marktanteil 17,61 %.
+- Restmarkt Europa P0: Ø Preis 510 €, Werbung 6,80 Mio. €, 128 Vertriebsmitarbeitende, Ø Stufe 1/2, Index 90, Anteil 82,39 % (5 Anbieter).
+- Werk: Kapazität 550.000, Fertigung 425.000 → rund 125.000 Geräte frei.
+- Grundmarktvolumen P0 laut Einführung [Mio. €]: Europa 1.195, Nordamerika 1.082, Südamerika 998, Zentralasien 1.343, Asien-Pazifik 1.171 (Ausland zusammen 4.594). Anbieter im Restmarkt: 5 / 4 / 4 / 3 / 3.
+- Erste Berichte der Auslandsmärkte: Nordamerika (Bericht aus P2, Vorperiode P1): Volumen 1.116,19 Mio. €, Restmarkt Ø 3/2, Preis 521 €, Werbung 9,80 Mio. €. Südamerika (Bericht aus P3, Vorperiode P2): Volumen 1.057,12 Mio. €, Restmarkt Ø 2/2, Preis 489 €, Werbung 8,50 Mio. €, 181 Vertriebsmitarbeitende. U2 in Nordamerika P2: Index 96.
+
+### Produktentwicklung
+
+| | P0 | P1 | P2 | P3 |
+| --- | ---: | ---: | ---: | ---: |
+| U1 Technologie/Ökologie | 1/1 | 3/3 | 4/3 | 4/3 |
+| Restmarkt Europa Ø Technologie/Ökologie (TNB2) | 1/2 | 2/3 | 3/3 | 4/4 |
+| Variable F&E-Kosten [€/Gerät] (TNB04/TNB10) | 32 | 48 | 53 | 53 |
+| Fixkosten Technologie 5 + Ökologie 4 bei Upgrade in dieser Periode [Mio. €] | – | 23,40 | 20,70 | 18,40 |
+
+- TNB20 im Bericht einer Periode nennt die Kosten für die Entscheidung der **nächsten** Periode (geprüft: Tabelle P0 Technologie 2 + 3 = 8,70 + 10,50 = 19,20 = Ist P1). Upgrade in P4 laut Bericht P3: Technologie 5 10,10 + Ökologie 4 6,40 = 16,50 Mio. €; variabel Technologie 5 40 € (+5), Ökologie 4 21 € (+3).
+- Fixe F&E-Kosten P1–P3: 32,80 + 11,10 + 0 = 43,90 Mio. €.
+- Marktanteil Europa laut Marktforschung P0 17,61 %, P1 17,60 %.
+
+### Europa
+
+| | P0 | P1 | P2 | P3 |
+| --- | ---: | ---: | ---: | ---: |
+| Regionsergebnis je Gerät [€] (TNB04) | 82,66 | 42,47 | 95,10 | 125,71 |
+| Marktanteil U1 [%] (TNB2; P2 aus TNB01) | 17,61 | 17,60 | 16,60 | 16,06 |
+| Marktanteil U2 + U4 [%] | – | – | 6,18 (Differenz) | 8,92 |
+| Marktanteil Restmarkt [%] | 82,39 | 82,40 | 77,22 | 75,02 |
+
+- Veränderung P1 → P3: U1 −1,54 Pp., U2 + U4 +8,92 Pp., Restmarkt −7,38 Pp.
+- U2 Europa P3: Image 51, Marktwissen 33, Marktbarrieren −10, Umsatz 79,85 Mio. €. U4: Image 27, Marktwissen 52, Marktbarrieren −23, Umsatz 32,09 Mio. €.
+- Regionsergebnis Europa P3 (TNB04): Umsatz 205,35 − Umsatzkosten 89,01 − Vertrieb/Werbung/Marktforschung 21,53 (9,63 + 3,30 + 6,70 + 1,90) − Transport, Zoll, Lager 3,80 (3,52 + 0,28) − variable F&E 20,73 (13,69 + 7,04) − Gemeinkosten anteilig 21,10 = 49,17 Mio. € (Rundungsdifferenz 0,01).
+- Europa = 125 % des Betriebsergebnisses (49,17 / 39,49). Ausland P3: −9,85 + 0,17 = −9,68 Mio. €.
+
+### Werk Deutschland (TNB07, TNB08)
+
+| | P0 | P1 | P2 | P3 |
+| --- | ---: | ---: | ---: | ---: |
+| Fertigung [Geräte] | 425.000 | 460.000 | 460.000 | 503.000 |
+| Auslastung Werk [%] | 77,27 | 83,64 | 83,64 | 91,45 |
+| Herstellkosten [€/Gerät] | 246,75 | 238,77 | 241,35 | 226,50 |
+| Produktivität [Geräte/MA] | 706,31 | 769,52 | 816,63 | 847,76 |
+| Materialkosten [Mio. €] | 37,40 | 40,48 | 41,86 | 42,25 |
+
+- Werksfixkosten 18 Mio. € je Periode → 42,35 €/Gerät (P0), 35,79 €/Gerät (P3). Material je Gerät 88,00 € (P0) → 84,00 € (P3).
+
 ## Auffälligkeiten / offene Punkte
 
 - (Zurückgestellt) In den regionalen Planwerten P3 (TNB19) steht für Asien-Pazifik ein geplanter Absatz von 95.000 Stück, obwohl wir dort nicht aktiv sind. Unklar, nicht auf den Folien.

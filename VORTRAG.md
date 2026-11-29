@@ -6,19 +6,19 @@
 
 | Sprecher | Inhaltsfolien | Thema | Zeit |
 | --- | --- | --- | --- |
-| Leon Licher | Titel, Inhaltsverzeichnis, 1–3 | Ziele, Produktentwicklung, Europa | ca. 5 Min. |
-| Matteo Krandick | 4–5 | Nordamerika: Eintritt P2, Anpassung P3 | ca. 3 Min. |
-| Daniel Fischer | 6–8 | Südamerika, Versorgung, regionale Bilanz | ca. 5 Min. |
-| Mathis Arends | 9–14 | Konzernergebnis, Zusammenfassung, Ausblick | ca. 6½ Min., davon ca. 4½ Min. für die Folien 10–14 |
+| Leon Licher | Titel, Inhaltsverzeichnis, 1–9 | Ziele (Zielhierarchie), strategische Analyse (Ausgangslage, SWOT, Expansionspfad), Produktentwicklung, Europa | ca. 5 Min. (je Folie 30–40 Sek., Budget in den Sprechernotizen) |
+| Matteo Krandick | 10–11 | Nordamerika: Eintritt P2, Anpassung P3 | ca. 3 Min. |
+| Daniel Fischer | 12–15 | Südamerika, Versorgung, Werk Deutschland (Kosten und Auslastung), regionale Bilanz | ca. 5 Min. |
+| Mathis Arends | 16–21 | Konzernergebnis, Zusammenfassung, Ausblick | ca. 6½ Min., davon ca. 4½ Min. für die Folien 17–21 |
 
-Bei der ersten Nordamerika-Folie übernimmt Matteo. Bei der ersten Südamerika-Folie übernimmt Daniel. Beim Konzernergebnis übernimmt Mathis. Die Nummern zählen die 14 Inhaltsfolien.
+Bei der ersten Nordamerika-Folie übernimmt Matteo. Bei der ersten Südamerika-Folie übernimmt Daniel. Beim Konzernergebnis übernimmt Mathis. Die Nummern zählen die 21 Inhaltsfolien.
 
 Personen 2–4 sind frei zugeordnet und können getauscht werden.
 
 ## Roter Faden
 
 1. **Ziele:** Unternehmenswert steigern durch profitables Wachstum, ohne die Finanzierung zu überdehnen.
-2. **Strategien:** Starkes Produkt und Premiumposition in Europa, dazu zwei Auslandsmärkte mit wenig Kapital. Nordamerika erschließen wir mit eigenem Vertrieb, Südamerika über einen Partner. Beliefert wird alles aus dem Werk Deutschland.
+2. **Strategien:** Aus Ausgangslage und SWOT folgen drei Stoßrichtungen: ① Produkt aufrüsten, ② Europa verteidigen, ③ freie Kapazität exportieren. Starkes Produkt und Premiumposition in Europa, dazu zwei Auslandsmärkte mit wenig Kapital. Nordamerika erschließen wir mit eigenem Vertrieb, Südamerika über einen Partner. Beliefert wird alles aus dem Werk Deutschland.
 3. **Ergebnisse:** Überschuss 24,37 Mio. € statt geplanter 17,00 Mio. €, Umsatzrendite auf Platz 1 der Branche, Aktienkurs auf Platz 2. Nordamerika liegt noch im Minus (Projekte).
 4. **Zusammenfassung:** Zielbilanz: Kosteneffizienz erreicht, die übrigen Ziele teilweise. Drei Probleme mit einer Ursache: zu wenig Absatz (Umsatz Platz 5, Index Nordamerika 21 gegen 98 bei U2), Kapazität am Limit (Werk 91,5 %, Lager leer, Fehlmenge Südamerika) und ungenutztes Kapital (höchste Kasse, niedrigste Schulden). Wir sind zu vorsichtig expandiert.
 5. **Ausblick:** Je Problem eine Gegensteuerung. Absatz: alle drei Projekte, Werk Kanada gegen die Marktbarrieren, mehr Werbung und Vertrieb. Ziel: den Index so schnell wie möglich Richtung 100 bringen (ab 70 ist Kanada ausgelastet). Kapazität: P4 mit der Fertigungskooperation 2 (220.000 Geräte) überbrücken, ab P5 Werk Kanada (300.000 Geräte) schnell auslasten. Finanzierung: ROCE 20,47 % gegen 3,25 % Kreditzins, deshalb rund 25–30 Mio. € Kredit zum Werkstart (Leverage-Effekt).
@@ -34,6 +34,9 @@ Personen 2–4 sind frei zugeordnet und können getauscht werden.
 - *Lohnt sich das Werk überhaupt?* Erst nahe Vollauslastung. Fixkosten und Abschreibung (13,75 Mio. €) sind bei 170.000 Geräten 80,88 €, bei 300.000 Geräten 45,83 € je Gerät. Im Anlauf liegt das Gerät in unserem Modell bei rund 359 €, über den NA-Fertigungspartnern (243–253 €). Der Barrierenabbau soll den Absatz in Nordamerika steigern.
 - *Wie finanzieren Sie das Werk?* Bezahlt wird bei Eröffnung in P5. Kasse Ende P3 37,92 Mio. €. Geplant ist ein langfristiger Kredit von rund 25–30 Mio. € in P5 (Rating A: −0,25 Pp. Zins).
 - *Was, wenn Sie die 220.000 Geräte aus Südamerika nicht verkaufen?* Die Mindestabnahme ist fix. Was über die Nachfrage in Südamerika hinausgeht, liefern wir nach Nordamerika (16 €/Stück). Unverkaufte Geräte gehen ins Lager.
+- *Warum haben Sie den Europa-Absatz jede Periode zu hoch geplant?* Plan P1 444.000, P2 430.000, P3 405.000 Geräte; Ist jeweils 13.866–29.739 darunter. Wir haben den Plan aus der Vorperiode fortgeschrieben und den Markteintritt von U2/U4 sowie das Aufholen des Restmarkts unterschätzt. Künftig: Marktvolumen × erwarteter Marktanteil.
+- *Warum haben Sie in P3 nicht weiter geforscht?* Ergebnis vor Position: keine Fixkosten (P2: 11,10 Mio. €). Nachteil: Ökologie in Europa jetzt hinter dem Restmarkt (3 gegen Ø 4). Aufholen wird billiger: Ökologie 4 kostet in P4 6,40 Mio. € fix (P2 wären es 7,80 gewesen) plus 3 €/Gerät.
+- *Woher stammen die Zahlen zu den Auslandsmärkten in der SWOT?* Marktvolumen P0 aus der Einführung (Folie „Ausgangssituation“). Präferenzen und Restmarkt jeweils aus dem ersten gekauften Bericht (Nordamerika P2, Südamerika P3), weil wir in P0 nur die Marktforschung Europa hatten.
 - *Warum ist der Europa-Absatz gesunken?* Seit P1 von 424.593 auf 391.134 Stück. Gründe: Preiserhöhung auf 532 € in P2, U2 und U4 sind ab P2 in Europa aktiv, der Restmarkt hat technisch auf Ø 4/4 aufgeholt, und das Marktvolumen sinkt seit P2 leicht.
 - *Warum lag der Überschuss so deutlich über Plan?* Absatz in Nord- und Südamerika weit über Plan (94.871 statt 75.000 bzw. 104.374 statt 80.000 Stück). Dazu kam der vollständige Lagerabbau ohne Abwertung und der Verzicht auf Forschungs-Upgrades in P3.
 - *Wie nachhaltig ist das Ergebnis?* Der Lagerabbau (87.379 Stück) war ein Einmaleffekt. Ab P4 müssen wir den Absatz aus laufender Fertigung oder Zukauf decken. Das deutsche Werk war in P3 bereits zu 91 % ausgelastet.

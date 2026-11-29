@@ -39,7 +39,9 @@ const steps = computed(() => {
     const from = item.total || index === 0 ? 0 : running
     const to = item.total ? running : running + item.value
     if (!item.total) running = to
-    const shown = item.total ? to : item.value
+    // A total may carry the reported value, so rounding in the steps does not
+    // show up as a 0,01 difference to the source.
+    const shown = item.total ? (item.value ?? to) : item.value
     let tone = 'neutral'
     if (item.total) tone = to < 0 ? 'accent' : 'primary'
     else if (item.highlight) tone = 'accent'
