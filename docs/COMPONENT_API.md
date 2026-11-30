@@ -84,6 +84,11 @@ Use these existing layouts and components before considering new design primitiv
 - SVG flow diagram: one source box → several target boxes, link width proportional to `volume`.
 - Props: `source: { title, lines: string[] }` (last line rendered bold as total), `targets: Array<{ title, value, note?, link, linkSub?, volume }>`, `crossLinks?: Array<{ from, to, label }>` (vertical arrow between target indices).
 
+### `GoalTree`
+- Goal hierarchy: top goal with its metrics, tree lines, sub-goals side by side. No frames or colored edges.
+- Props: `root: { title, kicker?, text? }` (required), `rootMetrics?: Array<{ label, start?, target }>`, `goals: Array<{ title, kicker?, text?, metrics: Array<{ label, start?, target }> }>` (required), `startLabel?` (default `Ist P0`), `targetLabel?` (default `Ziel`).
+- `target` is the goal direction as a word (steigern, senken, halten). Plan and actual values belong in the results and summary chapters.
+
 ### `BulletedList`
 - Props: `title?: string`
 - Slot: list items (`<li>` expected)

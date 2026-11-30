@@ -69,12 +69,10 @@ const quadrants = computed(() => [
   gap: 0.3rem;
   padding: 0.42rem 0.8rem 0.48rem;
   border-radius: 6px;
-  border-left: 3px solid var(--c-blue);
   background: var(--c-tint);
 }
 
 .quadrant.is-negative {
-  border-left-color: var(--c-orange);
   background: #fdf3ea;
 }
 

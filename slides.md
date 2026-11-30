@@ -58,71 +58,68 @@ Kurz: Wir berichten dem Aufsichtsrat zum Stand nach Periode 3. Fünf Kapitel, wi
 title: Ziele
 subtitle: 'Zielhierarchie: Unternehmenswert durch profitables Wachstum steigern'
 chapter: 1
-source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01, TNB06, TNB07 und TNB19 (Planwerte)'
+source: 'TOPSIM-Sammelbericht P0, Unternehmen 1, TNB01, TNB06 und TNB07 sowie Schreiber (2026), Einführung, Folie 21 (Bewertungskriterien)'
 ---
 
 <GoalTree
   :root="{
-    kicker: 'Oberziel · Finanzieller Erfolg',
+    kicker: 'Oberziel',
     title: 'Unternehmenswert steigern',
-    text: 'Aktienkurs und kumulierten Jahresüberschuss erhöhen. Die drei Unterziele zahlen darauf ein.'
+    text: 'Aktienkurs und kumulierten Jahresüberschuss erhöhen'
   }"
   :root-metrics="[
-    { label: 'Aktienkurs [€]', plan: '↑ ggü. 342,53', actual: '457,34' },
-    { label: 'Periodenüberschuss P3 [Mio. €]', plan: '17,00', actual: '24,37' },
-    { label: 'Überschuss kumuliert P1–P3 [Mio. €]', plan: '52,00', actual: '48,61', tone: 'negative' }
+    { label: 'Aktienkurs [€]', start: '342,53', target: 'steigern' },
+    { label: 'Jahresüberschuss [Mio. €]', start: '20,86', target: 'steigern' }
   ]"
   :goals="[
     {
-      kicker: 'Unterziel 1 · Markterfolg',
+      kicker: 'Unterziel 1',
       title: 'Profitables Wachstum',
       text: 'Neue Märkte erschließen, ohne Europa zu schwächen',
       metrics: [
-        { label: 'Absatz P3 [Geräte]', plan: '560.000', actual: '590.379' },
-        { label: 'davon Europa', plan: '405.000', actual: '391.134', tone: 'negative' },
-        { label: 'davon Ausland', plan: '155.000', actual: '199.245' }
+        { label: 'Absatz gesamt [Geräte]', start: '412.506', target: 'steigern' },
+        { label: 'Absatz Ausland [Geräte]', start: '0', target: 'aufbauen' },
+        { label: 'Marktanteil Europa [%]', start: '17,61', target: 'halten' }
       ]
     },
     {
-      kicker: 'Unterziel 2 · Kosten',
+      kicker: 'Unterziel 2',
       title: 'Kosteneffizienz',
-      text: 'Werk Deutschland auslasten, Stückkosten senken',
+      text: 'Werk Deutschland auslasten und Stückkosten senken',
       metrics: [
-        { label: 'Herstellkosten [€/Gerät]', plan: '↓ ggü. 246,75', actual: '226,50' },
-        { label: 'Auslastung Werk [%]', plan: '↑ ggü. 77,27', actual: '91,45' }
+        { label: 'Herstellkosten [€/Gerät]', start: '246,75', target: 'senken' },
+        { label: 'Auslastung Werk [%]', start: '77,27', target: 'steigern' }
       ]
     },
     {
-      kicker: 'Nebenbedingung · Planungsqualität',
+      kicker: 'Nebenbedingung',
       title: 'Finanzielle Stabilität',
       text: 'Wachsen ohne Überziehungskredit und Fehlmengen',
       metrics: [
-        { label: 'Überziehungskredit [Mio. €]', plan: '0,00', actual: '0,00' },
-        { label: 'Fehlmenge P3 [Geräte]', plan: '0', actual: '11.174', tone: 'negative' },
-        { label: 'Rating', plan: 'BBB halten', actual: 'A' }
+        { label: 'Überziehungskredit [Mio. €]', start: '0,00', target: 'vermeiden' },
+        { label: 'Fehlmenge [Geräte]', start: '0', target: 'vermeiden' },
+        { label: 'Rating', start: 'BBB', target: 'halten' }
       ]
     }
   ]"
-  plan-label="Plan / Ziel"
 />
 
-<p class="chart-note mt-2">Planwerte aus den Entscheidungsprotokollen (TNB19). ↑/↓ = Zielrichtung gegenüber P0, wo wir keinen Planwert festgelegt hatten. Orange = Plan verfehlt. Die Bewertung folgt in der Zusammenfassung.</p>
+<p class="chart-note mt-auto">Die Messgrößen folgen den Bewertungskriterien des Planspiels: finanzieller Erfolg, Markterfolg, Kosten und Planungsqualität. Ob wir die Ziele erreicht haben, bewerten wir in der Zusammenfassung.</p>
 
 <!--
-Sprecher: Leon Licher · ca. 40 Sek.
+Sprecher: Leon Licher, ca. 40 Sek.
 
 Kernsatz: Oben steht der Unternehmenswert. Darunter drei Unterziele, die direkt auf die Bewertungskriterien des Planspiels einzahlen: Markterfolg, Kosten und Planungsqualität.
 
-Logik der Hierarchie (Mittel-Zweck-Beziehung): Mehr Absatz in neuen Märkten lastet das Werk aus → sinkende Stückkosten → höheres Ergebnis → höherer Aktienkurs. Die finanzielle Stabilität ist die Nebenbedingung: Wir wollten wachsen, ohne in den Überziehungskredit (10 % Zins) zu laufen.
+Logik der Hierarchie (Mittel-Zweck-Beziehung): Mehr Absatz in neuen Märkten lastet das Werk aus, das senkt die Stückkosten, das hebt das Ergebnis und damit den Aktienkurs. Die finanzielle Stabilität ist die Nebenbedingung: Wir wollten wachsen, ohne in den Überziehungskredit (10 % Zins) zu laufen.
 
-Zahlen nur kurz anreißen, nicht jede vorlesen:
-- Überschuss P3 24,37 statt 17,00 Mio. € Plan. Kumuliert aber 48,61 statt 52,00 Mio. € (15,00 + 20,00 + 17,00), weil P1 und P2 unter Plan lagen.
-- Absatz P3 590.379 statt 560.000 Geräte. Das Ausland liegt darüber (199.245 statt 155.000), Europa darunter (391.134 statt 405.000).
-- Fehlmenge Südamerika 11.174 Geräte: Dort hätten wir mehr verkaufen können.
+Zur Spalte Ist P0: Das ist unser Ausgangspunkt. Die Zielspalte zeigt die Richtung, in die wir jede Messgröße bewegen wollten. Zahlen nicht vorlesen, nur den Ausgangspunkt anreißen: ein Markt, Werk zu 77 % ausgelastet, kein Auslandsabsatz.
 
-Ehrlich, falls gefragt: Formale Zielwerte gab es nur für den Überschuss und den Absatz je Region (TNB19). Wo kein Plan existierte, steht die Zielrichtung gegenüber P0.
+Bewusst ohne Ist P3: Ob wir die Ziele erreicht haben, zeigen die Ergebnisse (Kapitel 3) und die Bewertung in der Zusammenfassung (Kapitel 4). Hier nur kurz ankündigen.
 
-Quelle: TNB01 (Zeitreihe), TNB06/07 (Fehlmenge, Auslastung), TNB19 (Planwerte P1–P3).
+Ehrlich, falls gefragt: Formale Planwerte gab es nur für den Überschuss und den Absatz je Region (TNB19). Sie stehen auf den Folien Konzernergebnis, Regionale Bilanz und Europa.
+
+Quelle: Sammelbericht P0, TNB01 (Aktienkurs, Überschuss, Rating, Überziehungskredit), TNB06/07 (Fehlmenge, Auslastung, Herstellkosten).
 -->
 
 ---
@@ -158,7 +155,7 @@ source: 'TOPSIM-Sammelbericht P0, Unternehmen 1, TNB01, TNB03, TNB07 und TNB2 (M
 
   <div class="grid grid-cols-2 gap-x-6 gap-y-7 content-start">
     <KpiTile label="Marktanteil" value="17,61" unit="%" note="Restmarkt: 5 Anbieter mit zusammen 82,39 %" />
-    <KpiTile label="Competitiveness-Index" value="92" note="Restmarkt Ø 90 · Image 92, Marktwissen 93" />
+    <KpiTile label="Competitiveness-Index" value="92" note="Restmarkt Ø 90<br>Image 92 und Marktwissen 93" />
     <KpiTile label="Umsatzrendite" value="9,92" unit="%" note="Überschuss 20,86 Mio. €" />
     <KpiTile label="Auslastung Werk" value="77,27" unit="%" note="rund 125.000 Geräte Kapazität frei" />
   </div>
@@ -169,7 +166,7 @@ source: 'TOPSIM-Sammelbericht P0, Unternehmen 1, TNB01, TNB03, TNB07 und TNB2 (M
 </Callout>
 
 <!--
-Sprecher: Leon Licher · ca. 30 Sek.
+Sprecher: Leon Licher, ca. 30 Sek.
 
 Kernsatz: Bevor wir Strategien festlegen, schauen wir, was unsere Kunden wollen und wo wir stehen.
 
@@ -185,15 +182,15 @@ Quelle: Sammelbericht P0, TNB2 (Marktforschung Europa), TNB03 (Index-Aufbau), TN
 
 ---
 title: SWOT-Analyse
-subtitle: 'SWOT-Analyse der Ausgangslage – Heimatmarkt Europa und Weltmarkt'
+subtitle: 'SWOT-Analyse der Ausgangslage in Europa und im Weltmarkt'
 chapter: 2
 section: Strategische Analyse
-source: 'TOPSIM-Sammelberichte P0–P2, Unternehmen 1, TNB01, TNB07 und TNB2 (Marktforschung) · Schreiber (2026), Einführung, Folie „Ausgangssituation“'
+source: 'TOPSIM-Sammelberichte P0–P2, Unternehmen 1, TNB01, TNB07 und TNB2 (Marktforschung) sowie Schreiber (2026), Einführung, Folie „Ausgangssituation“'
 ---
 
 <SwotMatrix
-  internal-label="intern · U1"
-  external-label="extern · Märkte"
+  internal-label="intern (U1)"
+  external-label="extern (Märkte)"
   :strengths="[
     { label: 'Starke Stellung im Heimatmarkt', text: 'Marktanteil 17,61 %, Index 92 (Restmarkt Ø 90)' },
     { label: 'Eingespielter eigener Vertrieb', text: '130 Vertriebsmitarbeitende, Bekanntheit 90, Marktwissen 93' },
@@ -207,7 +204,7 @@ source: 'TOPSIM-Sammelberichte P0–P2, Unternehmen 1, TNB01, TNB07 und TNB2 (Ma
   :opportunities="[
     { label: 'Vier Auslandsmärkte, zusammen fast viermal Europa', text: 'Volumen 4.594 Mio. € (Europa: 1.195), je 3–4 Anbieter im Restmarkt' },
     { label: 'Freie Kapazität für den Export', text: 'Rund 125.000 Geräte ohne neue Investition lieferbar' },
-    { label: 'Nordamerika gewichtet Technologie hoch', text: 'Wie Europa – und der Restmarkt dort lag in P1 nur bei Ø 3/2' }
+    { label: 'Nordamerika gewichtet Technologie hoch', text: 'Wie in Europa, dazu lag der Restmarkt dort in P1 nur bei Ø 3/2' }
   ]"
   :threats="[
     { label: 'Der Restmarkt rüstet auf', text: 'Europa: Ø Technologie/Ökologie von 1/2 (P0) auf 2/3 (P1)' },
@@ -217,11 +214,15 @@ source: 'TOPSIM-Sammelberichte P0–P2, Unternehmen 1, TNB01, TNB07 und TNB2 (Ma
 />
 
 <Callout title="Abgeleitete Stoßrichtung" class="mt-auto">
-  <b>①</b> Produkt aufrüsten (P1) · <b>②</b> Europa verteidigen · <b>③</b> freie Kapazität exportieren (P2/P3)
+  <div class="flex gap-12">
+    <span><b>①</b> Produkt aufrüsten (P1)</span>
+    <span><b>②</b> Europa verteidigen</span>
+    <span><b>③</b> Freie Kapazität exportieren (P2/P3)</span>
+  </div>
 </Callout>
 
 <!--
-Sprecher: Leon Licher · ca. 40 Sek.
+Sprecher: Leon Licher, ca. 40 Sek.
 
 Kernsatz: Die SWOT verbindet unsere Ausgangslage in Europa mit dem Weltmarkt. Aus ihr folgen die drei Strategien, die wir gleich zeigen.
 
@@ -277,7 +278,7 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB2 (Marktforschung Euro
           { from: 3, text: 'Pause', sub: 'keine Upgrades', tone: 'neutral' }
         ] },
         { label: 'Europa', sub: 'Heimatmarkt', items: [
-          { from: 0, to: 3, text: 'Eigener Vertrieb · Werk Deutschland', sub: 'Premiumpreis 510–532 €', tone: 'soft' }
+          { from: 0, to: 3, text: 'Eigener Vertrieb und Werk Deutschland', sub: 'Premiumpreis 510–532 €', tone: 'soft' }
         ] },
         { label: 'Nordamerika', sub: 'ab P2', items: [
           { from: 2, to: 3, text: 'Eigener Vertrieb', sub: 'Lieferung aus Deutschland' }
@@ -301,7 +302,7 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB2 (Marktforschung Euro
 </Columns>
 
 <!--
-Sprecher: Leon Licher · ca. 40 Sek.
+Sprecher: Leon Licher, ca. 40 Sek.
 
 Kernsatz: Reihenfolge und Eintrittsform haben wir an den Kundenpräferenzen ausgerichtet. Erst das Produkt, dann die Märkte, deren Kunden unser Produkt honorieren – und zwar ohne eigenes Werk, mit der freien Kapazität aus Deutschland.
 
@@ -339,7 +340,7 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01, TNB04, TNB10, TNB1
       size="md"
     />
     <div class="grid grid-cols-3 gap-6">
-      <KpiTile label="Fixe F&amp;E-Kosten P1–P3" value="43,90" unit="Mio. €" note="32,80 in P1 · 11,10 in P2" />
+      <KpiTile label="Fixe F&amp;E-Kosten P1–P3" value="43,90" unit="Mio. €" note="P1 32,80 und P2 11,10" />
       <KpiTile label="Variable F&amp;E-Kosten" value="+21" unit="€/Gerät" note="32 € (P0) → 53 € (P3)" tone="negative" />
       <KpiTile label="Preis Europa" value="+15" unit="€" note="510 € (P0) → 525 € (P3)" />
     </div>
@@ -352,11 +353,11 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01, TNB04, TNB10, TNB1
     </li>
     <li>
       <b>Der Preis dafür: Überschuss unter Plan</b>
-      <SubText>Überschuss P1 10,42 statt 15,00 Mio. € – Platz 5</SubText>
+      <SubText>In P1 nur 10,42 statt 15,00 Mio. € Überschuss und Platz 5</SubText>
     </li>
     <li>
       <b>P2: Technologie 4 für Nordamerika</b>
-      <SubText>Dort zählt Technologie hoch – Upgrade zum Eintritt</SubText>
+      <SubText>Dort zählt Technologie hoch, deshalb das Upgrade zum Eintritt</SubText>
     </li>
     <li>
       <b>P3: Pause ohne Fixkosten</b>
@@ -365,12 +366,12 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01, TNB04, TNB10, TNB1
   </BulletedList>
 </Columns>
 
-<Callout title="Jede Stufe kostet dauerhaft – auf jedes verkaufte Gerät" class="mt-auto">
+<Callout title="Jede Stufe verteuert dauerhaft jedes verkaufte Gerät" class="mt-auto">
   Die variablen F&amp;E-Kosten stiegen um 21 € je Gerät, den Preis in Europa haben wir nur um 15 € erhöht. Aufgefangen haben das die sinkenden Herstellkosten (−20,25 € je Gerät).
 </Callout>
 
 <!--
-Sprecher: Leon Licher · ca. 35 Sek.
+Sprecher: Leon Licher, ca. 35 Sek.
 
 Kernsatz: Strategie ① – das Produkt nach den Präferenzen aufrüsten. Wir haben früh und kräftig investiert und dann pausiert.
 
@@ -425,7 +426,7 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB2 (Marktforschung Euro
         { label: 'P3', value: 18.4 },
         { label: 'P4', value: 16.5 }
       ]"
-      note="Technologie 5 + Ökologie 4 · zzgl. 8 €/Gerät variabel"
+      note="Technologie 5 und Ökologie 4 zusammen, dazu 8 €/Gerät variabel"
     />
     <BulletedList>
       <li>
@@ -441,11 +442,11 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB2 (Marktforschung Euro
 </Columns>
 
 <Callout title="Die Pause in P3 hat Ergebnis gebracht, aber den Vorsprung gekostet" class="mt-auto">
-  Keine fixen F&amp;E-Kosten (P2: 11,10 Mio. €) – dafür hat der Restmarkt gleichgezogen.
+  Wir haben die fixen F&amp;E-Kosten gespart (P2: 11,10 Mio. €), doch der Restmarkt hat gleichgezogen.
 </Callout>
 
 <!--
-Sprecher: Leon Licher · ca. 35 Sek.
+Sprecher: Leon Licher, ca. 35 Sek.
 
 Kernsatz: Unser Technikvorsprung war nur eine Momentaufnahme. Der Restmarkt Europa ist von Ø 1/2 (P0) auf Ø 4/4 (P3) gestiegen.
 
@@ -469,7 +470,7 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01, TNB03, TNB19 (Plan
 <Columns columns="0.95fr 1.05fr" gap="2.5rem">
   <TrendChart
     type="line"
-    title="Absatz Europa [Geräte] und Plan · unter den Perioden: Preis"
+    title="Absatz Europa [Geräte] mit Plan und Preis je Periode"
     target-label="Plan"
     :decimals="0"
     height="11rem"
@@ -504,7 +505,7 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01, TNB03, TNB19 (Plan
 </Callout>
 
 <!--
-Sprecher: Leon Licher · ca. 35 Sek.
+Sprecher: Leon Licher, ca. 35 Sek.
 
 Kernsatz: Strategie ② – Europa als Premiumanbieter verteidigen. Das ist gelungen: höchster Index im Markt (96) bei einem Preis über dem Restmarkt. Aber der Absatz sinkt, und wir haben das jede Periode unterschätzt.
 
@@ -528,8 +529,8 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01 und TNB2 (Marktfors
 <Columns columns="1.15fr 0.85fr" gap="2.75rem">
   <div class="flex flex-col gap-4">
     <SplitBar
-      title="P1 – vor dem Eintritt von U2 und U4"
-      total="6 Anbieter · 1.238,56 Mio. €"
+      title="P1 vor dem Eintritt von U2 und U4"
+      total="1.238,56 Mio. € bei 6 Anbietern"
       unit="%"
       :decimals="2"
       :segments="[
@@ -539,7 +540,7 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01 und TNB2 (Marktfors
     />
     <SplitBar
       title="P2"
-      total="8 Anbieter · 1.282,99 Mio. €"
+      total="1.282,99 Mio. € bei 8 Anbietern"
       unit="%"
       :decimals="2"
       :segments="[
@@ -550,7 +551,7 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01 und TNB2 (Marktfors
     />
     <SplitBar
       title="P3"
-      total="8 Anbieter · 1.258,10 Mio. €"
+      total="1.258,10 Mio. € bei 8 Anbietern"
       unit="%"
       :decimals="2"
       :segments="[
@@ -575,20 +576,20 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01 und TNB2 (Marktfors
     <BulletedList>
       <li>
         <b>U2: Technikführer ohne Marktzugang</b>
-        <SubText>5/4 zu 530 €, aber Index nur 32 – 150.662 Geräte</SubText>
+        <SubText>Stufe 5/4 zu 530 €, aber nur Index 32 und 150.662 Geräte</SubText>
       </li>
       <li>
         <b>U4: Preiskampf</b>
-        <SubText>483 €, Werbung 0,90 Mio. €, Index 17 – 66.440 Geräte</SubText>
+        <SubText>Preis 483 €, Werbung 0,90 Mio. €, Index 17 und 66.440 Geräte</SubText>
       </li>
     </BulletedList>
   </div>
 </Columns>
 
-<p class="chart-note mt-2">Marktanteile [%]. P0: U1 17,61 %. P2: nur Bericht 1 gekauft – Anteil U1 aus TNB01, U2 + U4 als Differenz zu 100 %.</p>
+<p class="chart-note mt-2">Marktanteile [%]. P0: U1 17,61 %. P2: nur Bericht 1 gekauft, daher Anteil U1 aus TNB01 und U2 + U4 als Differenz zu 100 %.</p>
 
 <!--
-Sprecher: Leon Licher · ca. 30 Sek.
+Sprecher: Leon Licher, ca. 30 Sek.
 
 Kernsatz: Seit P2 sind U2 und U4 in unserem Heimatmarkt. Sie haben zusammen 8,92 % Marktanteil gewonnen – aber fast alles vom Restmarkt.
 
@@ -623,7 +624,7 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01 und TNB04 (Regionse
     />
     <div class="grid grid-cols-2 gap-6">
       <KpiTile label="Regionsergebnis Europa P3" value="49,17" unit="Mio. €" note="125 % des Betriebsergebnisses (39,49)" />
-      <KpiTile label="Auslandsmärkte P3" value="−9,68" unit="Mio. €" note="Nordamerika −9,85 · Südamerika +0,17" tone="negative" />
+      <KpiTile label="Auslandsmärkte P3" value="−9,68" unit="Mio. €" note="Nordamerika −9,85 und Südamerika +0,17" tone="negative" />
     </div>
   </div>
 
@@ -643,11 +644,11 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB01 und TNB04 (Regionse
 </Columns>
 
 <Callout title="Europa verdient je Gerät 52 % mehr als in P0" class="mt-auto">
-  Preis +15 €, Herstellkosten −20,25 €, keine fixen F&amp;E-Kosten – so deckt Europa die Anlaufverluste in Nordamerika.
+  Mit Preis +15 €, Herstellkosten −20,25 € und ohne fixe F&amp;E-Kosten deckt Europa die Anlaufverluste in Nordamerika.
 </Callout>
 
 <!--
-Sprecher: Leon Licher · ca. 35 Sek. – danach Übergabe an Matteo (Nordamerika)
+Sprecher: Leon Licher, ca. 35 Sek., danach Übergabe an Matteo (Nordamerika)
 
 Kernsatz: Europa ist unsere Cash-Cow. Das Regionsergebnis ist größer als das gesamte Betriebsergebnis – die Auslandsmärkte zehren noch davon.
 
