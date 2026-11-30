@@ -87,7 +87,7 @@ Use these existing layouts and components before considering new design primitiv
 ### `GoalTree`
 - Goal hierarchy: top goal with its metrics, tree lines, sub-goals side by side. No frames or colored edges.
 - Props: `root: { title, kicker?, text? }` (required), `rootMetrics?: Array<{ label, start?, target }>`, `goals: Array<{ title, kicker?, text?, metrics: Array<{ label, start?, target }> }>` (required), `startLabel?` (default `Ist P0`), `targetLabel?` (default `Ziel`).
-- `target` is the goal direction as a word (steigern, senken, halten). Plan and actual values belong in the results and summary chapters.
+- `start` and `target` are optional; columns without values are hidden, so label-only metrics render as a plain list. Plan and actual values belong in the results and summary chapters.
 
 ### `BulletedList`
 - Props: `title?: string`

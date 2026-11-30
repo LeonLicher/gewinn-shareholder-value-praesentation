@@ -37,7 +37,12 @@ presentationInfo:
       title: 'Anhang'
       showInOutline: false
 ---
+
 layout: cover
+
+<!--
+WashTech AG
+-->
 
 ---
 layout: team
@@ -58,7 +63,7 @@ Kurz: Wir berichten dem Aufsichtsrat zum Stand nach Periode 3. Fünf Kapitel, wi
 title: Ziele
 subtitle: 'Zielhierarchie: Unternehmenswert durch profitables Wachstum steigern'
 chapter: 1
-source: 'TOPSIM-Sammelbericht P0, Unternehmen 1, TNB01, TNB06 und TNB07 sowie Schreiber (2026), Einführung, Folie 21 (Bewertungskriterien)'
+source: 'Schreiber (2026), Einführung, Folie 21 (Bewertungskriterien)'
 ---
 
 <GoalTree
@@ -68,8 +73,8 @@ source: 'TOPSIM-Sammelbericht P0, Unternehmen 1, TNB01, TNB06 und TNB07 sowie Sc
     text: 'Aktienkurs und kumulierten Jahresüberschuss erhöhen'
   }"
   :root-metrics="[
-    { label: 'Aktienkurs [€]', start: '342,53', target: 'steigern' },
-    { label: 'Jahresüberschuss [Mio. €]', start: '20,86', target: 'steigern' }
+    { label: 'Aktienkurs' },
+    { label: 'Jahresüberschuss kumuliert' }
   ]"
   :goals="[
     {
@@ -77,9 +82,9 @@ source: 'TOPSIM-Sammelbericht P0, Unternehmen 1, TNB01, TNB06 und TNB07 sowie Sc
       title: 'Profitables Wachstum',
       text: 'Neue Märkte erschließen, ohne Europa zu schwächen',
       metrics: [
-        { label: 'Absatz gesamt [Geräte]', start: '412.506', target: 'steigern' },
-        { label: 'Absatz Ausland [Geräte]', start: '0', target: 'aufbauen' },
-        { label: 'Marktanteil Europa [%]', start: '17,61', target: 'halten' }
+        { label: 'Absatz gesamt' },
+        { label: 'Absatz Ausland' },
+        { label: 'Marktanteil Europa' }
       ]
     },
     {
@@ -87,8 +92,8 @@ source: 'TOPSIM-Sammelbericht P0, Unternehmen 1, TNB01, TNB06 und TNB07 sowie Sc
       title: 'Kosteneffizienz',
       text: 'Werk Deutschland auslasten und Stückkosten senken',
       metrics: [
-        { label: 'Herstellkosten [€/Gerät]', start: '246,75', target: 'senken' },
-        { label: 'Auslastung Werk [%]', start: '77,27', target: 'steigern' }
+        { label: 'Herstellkosten je Gerät' },
+        { label: 'Auslastung Werk' }
       ]
     },
     {
@@ -96,9 +101,9 @@ source: 'TOPSIM-Sammelbericht P0, Unternehmen 1, TNB01, TNB06 und TNB07 sowie Sc
       title: 'Finanzielle Stabilität',
       text: 'Wachsen ohne Überziehungskredit und Fehlmengen',
       metrics: [
-        { label: 'Überziehungskredit [Mio. €]', start: '0,00', target: 'vermeiden' },
-        { label: 'Fehlmenge [Geräte]', start: '0', target: 'vermeiden' },
-        { label: 'Rating', start: 'BBB', target: 'halten' }
+        { label: 'Überziehungskredit' },
+        { label: 'Fehlmengen' },
+        { label: 'Rating' }
       ]
     }
   ]"
@@ -108,18 +113,17 @@ source: 'TOPSIM-Sammelbericht P0, Unternehmen 1, TNB01, TNB06 und TNB07 sowie Sc
 
 <!--
 Sprecher: Leon Licher, ca. 40 Sek.
-
-Kernsatz: Oben steht der Unternehmenswert. Darunter drei Unterziele, die direkt auf die Bewertungskriterien des Planspiels einzahlen: Markterfolg, Kosten und Planungsqualität.
+Fremdkapitalquote Umsatz Ökologielevel Periodenüberschuss/-fehlbetrag Planungsqualität Technologielevel Umsatzrendite Eigenkapital
 
 Logik der Hierarchie (Mittel-Zweck-Beziehung): Mehr Absatz in neuen Märkten lastet das Werk aus, das senkt die Stückkosten, das hebt das Ergebnis und damit den Aktienkurs. Die finanzielle Stabilität ist die Nebenbedingung: Wir wollten wachsen, ohne in den Überziehungskredit (10 % Zins) zu laufen.
 
-Zur Spalte Ist P0: Das ist unser Ausgangspunkt. Die Zielspalte zeigt die Richtung, in die wir jede Messgröße bewegen wollten. Zahlen nicht vorlesen, nur den Ausgangspunkt anreißen: ein Markt, Werk zu 77 % ausgelastet, kein Auslandsabsatz.
+Die Folie zeigt bewusst nur die Messgrößen, keine Zahlen. Falls nach dem Ausgangspunkt gefragt wird (P0): Aktienkurs 342,53 €, Überschuss 20,86 Mio. €, Absatz 412.506 Geräte nur in Europa, Marktanteil 17,61 %, Herstellkosten 246,75 €/Gerät, Auslastung 77,27 %, kein Überziehungskredit, keine Fehlmengen, Rating BBB.
 
 Bewusst ohne Ist P3: Ob wir die Ziele erreicht haben, zeigen die Ergebnisse (Kapitel 3) und die Bewertung in der Zusammenfassung (Kapitel 4). Hier nur kurz ankündigen.
 
 Ehrlich, falls gefragt: Formale Planwerte gab es nur für den Überschuss und den Absatz je Region (TNB19). Sie stehen auf den Folien Konzernergebnis, Regionale Bilanz und Europa.
 
-Quelle: Sammelbericht P0, TNB01 (Aktienkurs, Überschuss, Rating, Überziehungskredit), TNB06/07 (Fehlmenge, Auslastung, Herstellkosten).
+Quelle: Einführung Folie 21 (Bewertungskriterien). Ausgangswerte: Sammelbericht P0, TNB01 (Aktienkurs, Überschuss, Rating, Überziehungskredit), TNB06/07 (Fehlmenge, Auslastung, Herstellkosten).
 -->
 
 ---
@@ -134,6 +138,7 @@ subtitle: 'Ausgangslage P0: Kundenpräferenzen in Europa und unsere Position'
 chapter: 2
 section: Strategische Analyse
 source: 'TOPSIM-Sammelbericht P0, Unternehmen 1, TNB01, TNB03, TNB07 und TNB2 (Marktforschung Europa, Bericht 3)'
+hide: true
 ---
 
 <Columns columns="1.3fr 0.7fr" gap="2.5rem">
@@ -202,7 +207,7 @@ source: 'TOPSIM-Sammelberichte P0–P2, Unternehmen 1, TNB01, TNB07 und TNB2 (Ma
     { label: 'Werk nicht ausgelastet', text: 'Auslastung 77,27 %, Herstellkosten 246,75 €/Gerät' }
   ]"
   :opportunities="[
-    { label: 'Vier Auslandsmärkte, zusammen fast viermal Europa', text: 'Volumen 4.594 Mio. € (Europa: 1.195), je 3–4 Anbieter im Restmarkt' },
+    { label: 'Vier Auslandsmärkte, zusammen fast viermal Europa', text: 'Volumen 4.594 Mio. € (Europa: 1.195)' },
     { label: 'Freie Kapazität für den Export', text: 'Rund 125.000 Geräte ohne neue Investition lieferbar' },
     { label: 'Nordamerika gewichtet Technologie hoch', text: 'Wie in Europa, dazu lag der Restmarkt dort in P1 nur bei Ø 3/2' }
   ]"
@@ -245,7 +250,8 @@ title: Expansionsstrategie
 subtitle: 'Expansionsstrategie: wann wir wohin und wie eingestiegen sind'
 chapter: 2
 section: Strategische Analyse
-source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB2 (Marktforschung Europa, Nordamerika und Südamerika) und TNB19'
+source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB2 (Marktforschung
+  Europa, Nordamerika und Südamerika) und TNB19'
 ---
 
 <Columns columns="0.92fr 1.08fr" gap="2.25rem">
@@ -302,19 +308,37 @@ source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB2 (Marktforschung Euro
 </Columns>
 
 <!--
-Sprecher: Leon Licher, ca. 40 Sek.
+Kernsatz: Reihenfolge und Eintrittsform nach  Kundenpräferenzen ausgerichtet. Erst das Produkt, dann die Märkte, deren Kunden unser Produkt honorieren 
 
-Kernsatz: Reihenfolge und Eintrittsform haben wir an den Kundenpräferenzen ausgerichtet. Erst das Produkt, dann die Märkte, deren Kunden unser Produkt honorieren – und zwar ohne eigenes Werk, mit der freien Kapazität aus Deutschland.
-
-Wie und wann:
 - P1: Produkt auf 3/3 – Voraussetzung für alles Weitere (Europa: Technologie und Ökologie hoch).
 - P2: Nordamerika mit eigenem Vertrieb (25 Personen, Preis 530 €). Präferenzen ähnlich wie Europa: Technologie hoch, Preis niedrig. Deshalb Technologie 4 genau zum Eintritt. Restmarkt dort in P1 nur Ø 3/2.
-- P3: Südamerika über Vertriebskooperation (Alternative 1). Vertrieb ist dort das wichtigste Kriterium, Technologie nur mittel und Ökologie niedrig. Ein eigener Vertrieb hätte Zeit und Fixkosten gekostet, der Partner bringt Marktwissen und Netz sofort mit.
+- P3: Südamerika Vertriebskooperation (Alternative 1).
 - Alle Auslandsmärkte werden aus dem Werk Deutschland beliefert (freie Kapazität rund 125.000 Geräte, Lagerbestand).
 
-Kritisch: In Nordamerika ist Werbung hoch gewichtet – genau dort lagen wir mit 4 bzw. 5 Mio. € weit hinter U2 (11 Mio. €). Details zeigt gleich Matteo.
+Konditionen der Eintrittsformen (Marktforschung Bericht 3: Nordamerika aus Sammelbericht P2, Südamerika aus Sammelbericht P3, jeweils TNB2):
 
-Quelle: TNB2 Marktforschung Europa (P0), Nordamerika (Bericht 3 aus P2, Vorperiode P1), Südamerika (Bericht 3 aus P3, Vorperiode P2); TNB19 Entscheidungsprotokolle.
+Eigener Vertrieb (gewählt für Nordamerika)
+- Nordamerika: Eröffnung 3,50 Mio. € einmalig, Geschäftsausstattung 2,50 Mio. € (Abschreibung über 10 Perioden), Miete 0,75 Mio. € und Fixkosten 3,00 Mio. € je Periode. Dazu eigenes Vertriebspersonal (Gehalt 59,8 TEUR je Person in P2).
+- Südamerika zum Vergleich: Eröffnung 3,00, Ausstattung 2,00, Miete 0,30, Fixkosten 2,20 Mio. €.
+- Ist P3 Nordamerika (TNB04): eigener Vertrieb 4,00 Mio. € (= Miete 0,75 + Fixkosten 3,00 + Abschreibung 0,25) plus Vertriebspersonal 1,87 Mio. €.
+- Eigenschaft: fixe Kosten unabhängig vom Absatz, kein Umsatzanteil an Dritte, Marktwissen wächst über eigenes Personal, aber langsam.
+
+Vertriebskooperation (gewählt für Südamerika, Alternative 1)
+- Eröffnung 3,00 Mio. € (Nordamerika 3,50) einmalig, Laufzeit 2 Perioden, kein eigenes Vertriebspersonal.
+- Provision vom Umsatz: Südamerika 8,5 / 9,5 / 11,0 %, Nordamerika 7,5 / 8,5 / 9,5 % (Alternative 1 / 2 / 3).
+- Der Partner bringt sofort Marktwissen mit: Südamerika 30 / 35 / 40, Nordamerika 35 / 40 / 45.
+- Wir haben Alternative 1 gewählt: niedrigste Provision (8,5 %), dafür das geringste Marktwissen (30).
+- Ist P3 Südamerika (TNB04): Vertriebskooperation 5,30 Mio. € (50,81 € je Gerät).
+- Eigenschaft: Kosten steigen mit dem Umsatz, schneller Start ohne Fixkosten für Personal, aber auf 2 Perioden gebunden.
+
+Eigenes Werk (nicht gewählt)
+- Vorlaufzeit 1 Periode: Ein Werk liefert erst in der Periode nach der Entscheidung.
+- Nordamerika: USA 390.000 Geräte, Investition 98,50 Mio. € (Grundstück 8,00, Gebäude 64,00, Maschinen 26,50), Fixkosten 13,50 Mio. € je Periode. Kanada 300.000 Geräte, Investition 62,00 Mio. € (7,00 + 35,00 + 20,00), Fixkosten 10,00 Mio. €.
+- Südamerika: Brasilien 320.000 Geräte, Investition 74,50 Mio. € (5,00 + 45,00 + 24,50), Fixkosten 10,50 Mio. €. Chile 400.000 Geräte, Investition 65,00 Mio. € (4,00 + 32,00 + 29,00), Fixkosten 12,50 Mio. €.
+- Vorteil laut Einführung: Lokale Produktion baut Marktbarrieren ab und spart Transport und Zoll (P3: Nordamerika 19,91 €, Südamerika 29,66 € je Gerät).
+- Zum Vergleich Fertigungskooperation (sofort verfügbar, 1 Periode, Mindestabnahme): Einkaufspreis Nordamerika 243 bis 253 €, Südamerika 224 bis 231 € je Gerät. Unsere Herstellkosten in Deutschland P3: 226,50 € plus Transport.
+
+Warum so entschieden: Werk Deutschland hatte rund 125.000 Geräte frei, ein Auslandswerk hätte 62 bis 98,50 Mio. € gebunden und erst eine Periode später geliefert. In Südamerika zählt der Vertrieb hoch, deshalb ein Partner mit sofortigem Marktwissen statt eigenem Aufbau. In Nordamerika wollten wir den Markt dauerhaft selbst bearbeiten, ohne Umsatzanteil an einen Partner.
 -->
 
 ---
@@ -390,6 +414,7 @@ subtitle: 'Produktentwicklung im Wettbewerb: Der Restmarkt holt auf'
 chapter: 2
 section: Produkt und Europa
 source: 'TOPSIM-Sammelberichte P0–P3, Unternehmen 1, TNB2 (Marktforschung Europa und Nordamerika) und TNB20 (Kosten der F&E-Stufen)'
+hide: true
 ---
 
 <Columns columns="1.1fr 0.9fr" gap="2.5rem">

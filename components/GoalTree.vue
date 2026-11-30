@@ -1,16 +1,18 @@
 <script setup>
-defineProps({
+import { computed } from 'vue'
+
+const props = defineProps({
   // { title, text?, kicker? } – the top goal.
   root: {
     type: Object,
     required: true
   },
-  // Metrics of the top goal: [{ label, start?, target }]
+  // Metrics of the top goal: [{ label, start?, target? }]. Columns without values are hidden.
   rootMetrics: {
     type: Array,
     default: () => []
   },
-  // [{ title, kicker?, text?, metrics: [{ label, start?, target }] }]
+  // [{ title, kicker?, text?, metrics: [{ label, start?, target? }] }]
   goals: {
     type: Array,
     required: true
@@ -25,6 +27,16 @@ defineProps({
     default: 'Ziel'
   }
 })
+
+const allMetrics = computed(() => [
+  ...props.rootMetrics,
+  ...props.goals.flatMap(g => g.metrics ?? [])
+])
+const showStart = computed(() => allMetrics.value.some(m => m.start != null))
+const showTarget = computed(() => allMetrics.value.some(m => m.target != null))
+const metricHeading = computed(() =>
+  showStart.value || showTarget.value ? 'Messgröße' : 'Messgrößen'
+)
 </script>
 
 <template>
@@ -38,16 +50,16 @@ defineProps({
       <table v-if="rootMetrics.length" class="metrics">
         <thead>
           <tr>
-            <th>Messgröße</th>
-            <th>{{ startLabel }}</th>
-            <th>{{ targetLabel }}</th>
+            <th>{{ metricHeading }}</th>
+            <th v-if="showStart">{{ startLabel }}</th>
+            <th v-if="showTarget">{{ targetLabel }}</th>
           </tr>
         </thead>
         <tbody>
           <tr v-for="m in rootMetrics" :key="m.label">
             <td v-html="m.label" />
-            <td class="num" v-html="m.start ?? ''" />
-            <td class="target" v-html="m.target" />
+            <td v-if="showStart" class="num" v-html="m.start ?? ''" />
+            <td v-if="showTarget" class="target" v-html="m.target ?? ''" />
           </tr>
         </tbody>
       </table>
@@ -67,16 +79,16 @@ defineProps({
         <table class="metrics">
           <thead>
             <tr>
-              <th>Messgröße</th>
-              <th>{{ startLabel }}</th>
-              <th>{{ targetLabel }}</th>
+              <th>{{ metricHeading }}</th>
+              <th v-if="showStart">{{ startLabel }}</th>
+              <th v-if="showTarget">{{ targetLabel }}</th>
             </tr>
           </thead>
           <tbody>
             <tr v-for="m in goal.metrics" :key="m.label">
               <td v-html="m.label" />
-              <td class="num" v-html="m.start ?? ''" />
-              <td class="target" v-html="m.target" />
+              <td v-if="showStart" class="num" v-html="m.start ?? ''" />
+              <td v-if="showTarget" class="target" v-html="m.target ?? ''" />
             </tr>
           </tbody>
         </table>
